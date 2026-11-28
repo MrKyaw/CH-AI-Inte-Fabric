@@ -4,7 +4,7 @@ Generated; edit the source or generator, then regenerate.
 
 Purpose: the behavior defined by this source file.
 
-SHA-256: `24d100b3d9c2b584bacbde975a1db9aa02e9f757cf4d6ca832617ecda56db64b` · 43 source lines.
+SHA-256: `f66390c58b5b8faa78849968bdcd25410c8818445e4d9700bc8da35cba7d49f3` · 44 source lines.
 
 [Source](../../../../.github/workflows/ci.yml) · [Walkthrough index](../../index.md)
 
@@ -211,12 +211,20 @@ Set `- run` to `uv run python tools/documentation.py check` in `with`.
 ### Line 26
 
 ```text
+      - run: uv run python tools/knowledge_graph.py check
+```
+
+Set `- run` to `uv run python tools/knowledge_graph.py check` in `with`.
+
+### Line 27
+
+```text
       - run: uv export --locked --all-extras --no-dev --format requirements-txt --no-hashes --no-emit-project --output-file /tmp/fabric-requirements.txt
 ```
 
 Set `- run` to `uv export --locked --all-extras --no-dev --format requirements-txt --no-hashes --no-emit-project --output-file /tmp/fabric-requirements.txt` in `with`.
 
-### Line 27
+### Line 28
 
 ```text
       - run: uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirements.txt
@@ -224,7 +232,7 @@ Set `- run` to `uv export --locked --all-extras --no-dev --format requirements-t
 
 Set `- run` to `uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirements.txt` in `with`.
 
-### Line 28
+### Line 29
 
 ```text
       - run: uv build
@@ -232,7 +240,7 @@ Set `- run` to `uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirem
 
 Set `- run` to `uv build` in `with`.
 
-### Line 29
+### Line 30
 
 ```text
       - run: |
@@ -240,7 +248,7 @@ Set `- run` to `uv build` in `with`.
 
 Set `- run` to `|` in `with`.
 
-### Line 30
+### Line 31
 
 ```text
           uv venv /tmp/fabric-clean
@@ -248,7 +256,7 @@ Set `- run` to `|` in `with`.
 
 Continue the `with` configuration expression `uv venv /tmp/fabric-clean`.
 
-### Line 31
+### Line 32
 
 ```text
           uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl
@@ -256,7 +264,7 @@ Continue the `with` configuration expression `uv venv /tmp/fabric-clean`.
 
 Continue the `with` configuration expression `uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl`.
 
-### Line 32
+### Line 33
 
 ```text
           /tmp/fabric-clean/bin/python - <<'PY'
@@ -264,7 +272,7 @@ Continue the `with` configuration expression `uv pip install --python /tmp/fabri
 
 Continue the `with` configuration expression `/tmp/fabric-clean/bin/python - <<'PY'`.
 
-### Line 33
+### Line 34
 
 ```text
           import importlib.util
@@ -272,7 +280,7 @@ Continue the `with` configuration expression `/tmp/fabric-clean/bin/python - <<'
 
 Continue the `with` configuration expression `import importlib.util`.
 
-### Line 34
+### Line 35
 
 ```text
           from ai_fabric import FabricClient, FabricConfig
@@ -280,7 +288,7 @@ Continue the `with` configuration expression `import importlib.util`.
 
 Continue the `with` configuration expression `from ai_fabric import FabricClient, FabricConfig`.
 
-### Line 35
+### Line 36
 
 ```text
           assert importlib.util.find_spec("numpy") is None
@@ -288,7 +296,7 @@ Continue the `with` configuration expression `from ai_fabric import FabricClient
 
 Continue the `with` configuration expression `assert importlib.util.find_spec("numpy") is None`.
 
-### Line 36
+### Line 37
 
 ```text
           with FabricClient(FabricConfig(database="default")) as client:
@@ -296,7 +304,7 @@ Continue the `with` configuration expression `assert importlib.util.find_spec("n
 
 Begin the `with FabricClient(FabricConfig(database="default")) as client` configuration group.
 
-### Line 37
+### Line 38
 
 ```text
               assert client.query("SELECT 1").rows == ((1,),)
@@ -304,7 +312,7 @@ Begin the `with FabricClient(FabricConfig(database="default")) as client` config
 
 Continue the `with FabricClient(FabricConfig(database="default")) as client` configuration expression `assert client.query("SELECT 1").rows == ((1,),)`.
 
-### Line 38
+### Line 39
 
 ```text
           PY
@@ -312,7 +320,7 @@ Continue the `with FabricClient(FabricConfig(database="default")) as client` con
 
 Continue the `with FabricClient(FabricConfig(database="default")) as client` configuration expression `PY`.
 
-### Line 39
+### Line 40
 
 ```text
       - run: uv run fabric init
@@ -320,7 +328,7 @@ Continue the `with FabricClient(FabricConfig(database="default")) as client` con
 
 Set `- run` to `uv run fabric init` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 40
+### Line 41
 
 ```text
       - run: docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api
@@ -328,7 +336,7 @@ Set `- run` to `uv run fabric init` in `with FabricClient(FabricConfig(database=
 
 Set `- run` to `docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 41
+### Line 42
 
 ```text
       - run: uv run python tools/verify_workflow.py
@@ -336,7 +344,7 @@ Set `- run` to `docker compose -f infra/compose.yaml --profile workflows up --bu
 
 Set `- run` to `uv run python tools/verify_workflow.py` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 42
+### Line 43
 
 ```text
       - if: always()
@@ -344,7 +352,7 @@ Set `- run` to `uv run python tools/verify_workflow.py` in `with FabricClient(Fa
 
 Set `- if` to `always()` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 43
+### Line 44
 
 ```text
         run: docker compose -f infra/compose.yaml --profile streaming --profile workflows --profile telemetry down

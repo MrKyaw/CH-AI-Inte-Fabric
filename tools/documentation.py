@@ -37,6 +37,7 @@ EXCLUDED_PARTS = {
     ".runtime",
     "htmlcov",
     "source-walkthrough",
+    "graphify-out",
 }
 SUFFIXES = {".py", ".sql", ".sh", ".toml", ".yaml", ".yml", ".json", ".xml"}
 FILENAMES = {
@@ -45,6 +46,7 @@ FILENAMES = {
     ".python-version",
     ".gitignore",
     ".dockerignore",
+    ".graphifyignore",
     "CODEOWNERS",
     "py.typed",
     ".env.example",
@@ -294,8 +296,12 @@ def explain_config(path: Path, line: str, context: str) -> tuple[str, str]:
                 context,
             )
         return "Complete the JSON array/object structure consumed by the integration.", context
-    if path.name in {".gitignore", ".dockerignore"}:
-        owner = "version control" if path.name == ".gitignore" else "the container build context"
+    if path.name in {".gitignore", ".dockerignore", ".graphifyignore"}:
+        owner = {
+            ".gitignore": "version control",
+            ".dockerignore": "the container build context",
+            ".graphifyignore": "the Graphify corpus",
+        }[path.name]
         return f"Exclude paths matching `{stripped}` from {owner}.", context
     if path.name == ".python-version":
         return f"Select Python `{stripped}` for the project environment.", context

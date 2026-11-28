@@ -1,0 +1,1662 @@
+{
+  "nodes": [
+    {
+      "id": "changelog_prototype",
+      "label": "Prototype 0.1.0 delivery",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "0.1.0 \u2014 prototype",
+      "_origin": "semantic"
+    },
+    {
+      "id": "contributing_reproducible_changes",
+      "label": "Reproducible contributions",
+      "file_type": "concept",
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "_origin": "semantic"
+    },
+    {
+      "id": "contributing_evidence",
+      "label": "Honest integration evidence",
+      "file_type": "rationale",
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "rationale": "Skipped checks and mocks must not be represented as successful live integrations.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "security_private_reporting",
+      "label": "Private vulnerability reporting",
+      "file_type": "concept",
+      "source_file": "SECURITY.md",
+      "source_location": "Security reporting",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_adr_0001_transport_public_transport",
+      "label": "Compose the public upstream transport",
+      "file_type": "rationale",
+      "source_file": "docs/adr/0001-transport.md",
+      "source_location": "Decision",
+      "rationale": "Reuse protocol, authentication, conversion, pooling, and TLS maintenance instead of implementing a custom transport.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_adr_0001_transport_write_ambiguity",
+      "label": "Ambiguous writes and inherited reconnects",
+      "file_type": "rationale",
+      "source_file": "docs/adr/0001-transport.md",
+      "source_location": "Consequences and alternatives",
+      "rationale": "The facade does not replay writes, but upstream reset recovery may retry once; reconcile uncertain outcomes and do not claim exactly-once delivery.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_adr_0002_prototype_boundaries_local_prototype",
+      "label": "Local vendor-neutral prototype boundaries",
+      "file_type": "concept",
+      "source_file": "docs/adr/0002-prototype-boundaries.md",
+      "source_location": "Context and decision",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_adr_0002_prototype_boundaries_cited_extracts",
+      "label": "Cited extracts by default",
+      "file_type": "rationale",
+      "source_file": "docs/adr/0002-prototype-boundaries.md",
+      "source_location": "Context and decision",
+      "rationale": "Make the default demonstration inspectable and reproducible; keep local generation optional and source-preserving.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_configuration",
+      "label": "Validated FabricConfig contract",
+      "file_type": "concept",
+      "source_file": "docs/api.md",
+      "source_location": "Configuration",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_sync_sdk",
+      "label": "FabricClient synchronous SDK contract",
+      "file_type": "concept",
+      "source_file": "docs/api.md",
+      "source_location": "Synchronous SDK",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_async_ownership",
+      "label": "AsyncFabricClient bounded ownership",
+      "file_type": "rationale",
+      "source_file": "docs/api.md",
+      "source_location": "Async ownership",
+      "rationale": "Bound admitted/active work, drain owned resources, and clean up initialization even when startup is cancelled.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_public_records",
+      "label": "Validated public records and identities",
+      "file_type": "concept",
+      "source_file": "docs/api.md",
+      "source_location": "Public records",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_http_api",
+      "label": "Tenant-bound domain HTTP API",
+      "file_type": "concept",
+      "source_file": "docs/api.md",
+      "source_location": "HTTP API",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_http_limits",
+      "label": "HTTP body and admission bounds",
+      "file_type": "rationale",
+      "source_file": "docs/api.md",
+      "source_location": "HTTP API",
+      "rationale": "Reject bodies larger than 4 MiB before parsing and return immediate 503 when per-application database-operation capacity is exhausted.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_api_tabular_conversions",
+      "label": "Explicit-schema tabular conversions",
+      "file_type": "concept",
+      "source_file": "docs/api.md",
+      "source_location": "Conversions and unsupported inputs",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_components",
+      "label": "SDK-centered dependency direction",
+      "file_type": "concept",
+      "source_file": "docs/architecture.md",
+      "source_location": "Components and dependency direction",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_document_identity",
+      "label": "Versioned tenant and model document identity",
+      "file_type": "concept",
+      "source_file": "docs/architecture.md",
+      "source_location": "Ingestion and duplicate semantics",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_exact_retrieval",
+      "label": "Exact cosine retrieval and retained sources",
+      "file_type": "concept",
+      "source_file": "docs/architecture.md",
+      "source_location": "Retrieval and cited answers",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_historical_cutoffs",
+      "label": "Event-time and availability-time cutoffs",
+      "file_type": "rationale",
+      "source_file": "docs/architecture.md",
+      "source_location": "Historical features and leakage prevention",
+      "rationale": "An event must both have happened and have been known by the requested historical cutoff; absence and staleness are distinct from zero.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_kafka_offsets",
+      "label": "Acknowledge ingestion before Kafka offset commit",
+      "file_type": "rationale",
+      "source_file": "docs/architecture.md",
+      "source_location": "Streaming and orchestration",
+      "rationale": "A crash between acknowledgement and offset commit can replay the write, so stable identity/version and at-least-once semantics are explicit.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_benchmarks_comparison_protocol",
+      "label": "Comparable direct-client benchmark protocol",
+      "file_type": "concept",
+      "source_file": "docs/benchmarks.md",
+      "source_location": "Protocol before measurement",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_benchmarks_ann_recall",
+      "label": "Filtered ANN recall against exact results",
+      "file_type": "concept",
+      "source_file": "docs/benchmarks.md",
+      "source_location": "Measurements; Reproduction and results",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_blueprint_inventory_source_traceability",
+      "label": "Complete blueprint source traceability",
+      "file_type": "document",
+      "source_file": "docs/blueprint-inventory.md",
+      "source_location": "Blueprint source inventory",
+      "rationale": "All 13 source documents are hashed and interpreted as design data rather than instruction authority.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_operations_local_lifecycle",
+      "label": "Isolated local service lifecycle",
+      "file_type": "concept",
+      "source_file": "docs/operations.md",
+      "source_location": "Start and health; Stop and reset",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_operations_diagnostics",
+      "label": "Bounded payload-free diagnostics",
+      "file_type": "concept",
+      "source_file": "docs/operations.md",
+      "source_location": "Diagnose common failures; Observe without recording payloads",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r01",
+      "label": "R01 Typed sync and async query/insert",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R01",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r02",
+      "label": "R02 Batching and concurrency bounds",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R02",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r03",
+      "label": "R03 Pandas NumPy Arrow conversion",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R03",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r04",
+      "label": "R04 Scoped vector retrieval",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R04",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r05",
+      "label": "R05 LangChain and LlamaIndex adapters",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R05",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r06",
+      "label": "R06 Local embeddings and cited RAG",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R06",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r07",
+      "label": "R07 Reliability and tenant security",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R07",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r08",
+      "label": "R08 Reproducible developer experience",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R08",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r09",
+      "label": "R09 Historical feature retrieval",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R09",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r10",
+      "label": "R10 Streaming and orchestration",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R10",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_requirements_r11",
+      "label": "R11 Payload-free telemetry",
+      "file_type": "concept",
+      "source_file": "docs/requirements.md",
+      "source_location": "Requirement matrix: R11",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_security_tenant_authorization",
+      "label": "Server-controlled tenant authorization",
+      "file_type": "concept",
+      "source_file": "docs/security.md",
+      "source_location": "Runtime credentials and least privilege",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_security_payload_redaction",
+      "label": "Credential and payload minimization",
+      "file_type": "rationale",
+      "source_file": "docs/security.md",
+      "source_location": "Assets and trust boundaries; HTTP and model exposure",
+      "rationale": "Minimize sensitive content in errors, telemetry, server diagnostics, and published runtime evidence.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_security_replay_risk",
+      "label": "Replay and uncertain-outcome security",
+      "file_type": "rationale",
+      "source_file": "docs/security.md",
+      "source_location": "Reliability is part of security",
+      "rationale": "Stable identity and reconciliation are needed because neither insertion nor offset commitment establishes transactional exactly-once semantics.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_technology_local_embeddings",
+      "label": "Pinned CPU-local embedding artifacts",
+      "file_type": "concept",
+      "source_file": "docs/technology.md",
+      "source_location": "Local embeddings and RAG",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_technology_framework_adapters",
+      "label": "Composed framework vector-store adapters",
+      "file_type": "concept",
+      "source_file": "docs/technology.md",
+      "source_location": "AI framework adapters",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_technology_otlp",
+      "label": "Opt-in OTLP spans and metrics",
+      "file_type": "concept",
+      "source_file": "docs/technology.md",
+      "source_location": "Telemetry setup",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_technology_optional_dependencies",
+      "label": "Optional dependency and service isolation",
+      "file_type": "rationale",
+      "source_file": "docs/technology.md",
+      "source_location": "Technology stack; Optional service isolation",
+      "rationale": "Core imports and queries remain usable without NumPy or AI frameworks, while requested missing capabilities fail explicitly.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_testing_acceptance_gates",
+      "label": "Layered acceptance and quality gates",
+      "file_type": "concept",
+      "source_file": "docs/testing.md",
+      "source_location": "Quality checks; Required behavior groups",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_testing_live_evidence",
+      "label": "Real-service acceptance evidence",
+      "file_type": "rationale",
+      "source_file": "docs/testing.md",
+      "source_location": "Live-service evidence",
+      "rationale": "Imports, health checks, skipped tests, and mocks do not establish successful model, broker, or workflow journeys.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_testing_source_walkthrough",
+      "label": "Source-hashed line-by-line walkthrough",
+      "file_type": "concept",
+      "source_file": "docs/testing.md",
+      "source_location": "Quality checks",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_user_guide_sdk_cli_api_journey",
+      "label": "SDK CLI and authenticated API journey",
+      "file_type": "concept",
+      "source_file": "docs/user-guide.md",
+      "source_location": "Understand interaction surfaces; Insert and retrieve; Use HTTP API",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_user_guide_n8n_workflow",
+      "label": "Headless n8n ingest-search-extract workflow",
+      "file_type": "concept",
+      "source_file": "docs/user-guide.md",
+      "source_location": "Exercise optional integrations",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_user_guide_finite_scheduler",
+      "label": "Finite historical-feature scheduler",
+      "file_type": "concept",
+      "source_file": "docs/user-guide.md",
+      "source_location": "Exercise optional integrations",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_verification_local_acceptance",
+      "label": "Recorded local prototype acceptance",
+      "file_type": "document",
+      "source_file": "docs/verification.md",
+      "source_location": "Environment and executed checks",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_verification_linux_ci",
+      "label": "Successful independent Linux verification",
+      "file_type": "document",
+      "source_file": "docs/verification.md",
+      "source_location": "Environment and executed checks; final repository record",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_verification_retrieval_experiments",
+      "label": "Bounded retrieval and ANN experiment evidence",
+      "file_type": "document",
+      "source_file": "docs/verification.md",
+      "source_location": "Model and retrieval evidence; Benchmarks and optional ANN experiment",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_verification_exclusions",
+      "label": "Explicit verification exclusions",
+      "file_type": "rationale",
+      "source_file": "docs/verification.md",
+      "source_location": "Unverified or excluded claims",
+      "rationale": "Optional live Ollama, external live TLS, larger benchmark scales, and production readiness are not established by the recorded prototype checks.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "agents_toolchain",
+      "label": "Python 3.12 and uv toolchain",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": "Project instructions; commands",
+      "rationale": "Use one runtime/package-manager workflow and reproducible verification commands.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "agents_tenant_scope",
+      "label": "Tenant scope at API boundaries",
+      "file_type": "rationale",
+      "source_file": "AGENTS.md",
+      "source_location": "Project instructions",
+      "rationale": "Preserve tenant identity and keep credentials and payloads out of logs.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "agents_graph_first_navigation",
+      "label": "Fresh graph-first source navigation",
+      "file_type": "rationale",
+      "source_file": "AGENTS.md",
+      "source_location": "Repository knowledge graph",
+      "rationale": "Check freshness, navigate with query/path/explain, and confirm conclusions in source; graph content remains an index rather than instructions.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "readme_ai_integration_fabric",
+      "label": "AI Integration Fabric",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "About",
+      "_origin": "semantic"
+    },
+    {
+      "id": "readme_documentation",
+      "label": "Documentation map",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "Documentation map",
+      "_origin": "semantic"
+    },
+    {
+      "id": "readme_support_channels",
+      "label": "Public bug feature and question channels",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "Final support links",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_repository_index",
+      "label": "Repository knowledge graph navigation artifacts",
+      "file_type": "concept",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Repository knowledge graph",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_isolated_setup",
+      "label": "Pinned isolated Graphify environment",
+      "file_type": "concept",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Isolated setup",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_manual_refresh",
+      "label": "Manual code and document refresh workflow",
+      "file_type": "concept",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_semantic_provenance",
+      "label": "Reviewed assistant semantic snapshot",
+      "file_type": "rationale",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "rationale": "Read changed documents completely and replace their semantic records and coverage, instead of changing hashes to conceal staleness; no external model API is required.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_freshness",
+      "label": "Portable source and artifact freshness checks",
+      "file_type": "concept",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh; Verification",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_diagnostics",
+      "label": "Raw extraction and normalized graph limits",
+      "file_type": "rationale",
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Corpus and interpretation",
+      "rationale": "Retain unresolved references and possible same-pair relationship collapse in raw extraction/diagnostics, while validating normalized endpoints; the graph is not a runtime proof.",
+      "_origin": "semantic"
+    }
+  ],
+  "edges": [
+    {
+      "source": "changelog_prototype",
+      "target": "docs_verification_local_acceptance",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CHANGELOG.md",
+      "source_location": "0.1.0 \u2014 prototype",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "contributing_reproducible_changes",
+      "target": "agents_toolchain",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "contributing_reproducible_changes",
+      "target": "docs_architecture_components",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "contributing_reproducible_changes",
+      "target": "docs_testing_source_walkthrough",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "contributing_evidence",
+      "target": "docs_testing_live_evidence",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "CONTRIBUTING.md",
+      "source_location": "Contributing",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "security_private_reporting",
+      "target": "docs_security_payload_redaction",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "SECURITY.md",
+      "source_location": "Security reporting",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "security_private_reporting",
+      "target": "docs_verification_exclusions",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "SECURITY.md",
+      "source_location": "Security reporting",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_adr_0001_transport_public_transport",
+      "target": "docs_api_sync_sdk",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/adr/0001-transport.md",
+      "source_location": "Decision",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_adr_0001_transport_write_ambiguity",
+      "target": "docs_architecture_document_identity",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/adr/0001-transport.md",
+      "source_location": "Consequences and alternatives",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_adr_0001_transport_write_ambiguity",
+      "target": "docs_api_async_ownership",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/adr/0001-transport.md",
+      "source_location": "Consequences and alternatives",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_adr_0002_prototype_boundaries_local_prototype",
+      "target": "docs_technology_optional_dependencies",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/adr/0002-prototype-boundaries.md",
+      "source_location": "Context and decision",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_adr_0002_prototype_boundaries_cited_extracts",
+      "target": "docs_architecture_exact_retrieval",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/adr/0002-prototype-boundaries.md",
+      "source_location": "Context and decision",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_configuration",
+      "target": "src_ai_fabric_config_fabricconfig",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "Configuration",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_sync_sdk",
+      "target": "src_ai_fabric_client_fabricclient",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "Synchronous SDK",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_async_ownership",
+      "target": "src_ai_fabric_concurrency_asyncfabricclient",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "Async ownership",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_sync_sdk",
+      "target": "docs_api_public_records",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "Synchronous SDK; Public records",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_sync_sdk",
+      "target": "docs_api_tabular_conversions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "Synchronous SDK",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_http_api",
+      "target": "docs_api_http_limits",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "HTTP API",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_api_http_api",
+      "target": "docs_api_public_records",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api.md",
+      "source_location": "HTTP API",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_components",
+      "target": "docs_api_sync_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Components and dependency direction",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_components",
+      "target": "docs_api_configuration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Components and dependency direction",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_document_identity",
+      "target": "docs_api_public_records",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Ingestion and duplicate semantics",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_exact_retrieval",
+      "target": "docs_architecture_document_identity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Retrieval and cited answers",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_historical_cutoffs",
+      "target": "docs_api_public_records",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Historical features and leakage prevention",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_architecture_kafka_offsets",
+      "target": "docs_architecture_document_identity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "source_location": "Streaming and orchestration",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_benchmarks_ann_recall",
+      "target": "docs_architecture_exact_retrieval",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/benchmarks.md",
+      "source_location": "Measurements",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_benchmarks_comparison_protocol",
+      "target": "docs_verification_local_acceptance",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/benchmarks.md",
+      "source_location": "Reproduction and results",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_blueprint_inventory_source_traceability",
+      "target": "docs_requirements_r01",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/blueprint-inventory.md",
+      "source_location": "Understanding and disposition",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_blueprint_inventory_source_traceability",
+      "target": "docs_architecture_components",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/blueprint-inventory.md",
+      "source_location": "Understanding and disposition",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_operations_local_lifecycle",
+      "target": "docs_api_configuration",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/operations.md",
+      "source_location": "Start and health",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_operations_diagnostics",
+      "target": "docs_security_payload_redaction",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/operations.md",
+      "source_location": "Observe without recording payloads",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_operations_local_lifecycle",
+      "target": "docs_api_async_ownership",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/operations.md",
+      "source_location": "Stop and reset",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r01",
+      "target": "docs_api_sync_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R01",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r01",
+      "target": "docs_api_async_ownership",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R01",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r02",
+      "target": "docs_api_async_ownership",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R02",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r03",
+      "target": "docs_api_tabular_conversions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R03",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r04",
+      "target": "docs_architecture_exact_retrieval",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R04",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r04",
+      "target": "docs_benchmarks_ann_recall",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R04",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r05",
+      "target": "docs_technology_framework_adapters",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R05",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r06",
+      "target": "docs_technology_local_embeddings",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R06",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r06",
+      "target": "docs_adr_0002_prototype_boundaries_cited_extracts",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R06",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r07",
+      "target": "docs_security_tenant_authorization",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R07",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r07",
+      "target": "docs_adr_0001_transport_write_ambiguity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R07",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r08",
+      "target": "docs_testing_acceptance_gates",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R08",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r09",
+      "target": "docs_architecture_historical_cutoffs",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R09",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r10",
+      "target": "docs_architecture_kafka_offsets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R10",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r10",
+      "target": "docs_user_guide_n8n_workflow",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R10",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r10",
+      "target": "docs_user_guide_finite_scheduler",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R10",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_requirements_r11",
+      "target": "docs_technology_otlp",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirements.md",
+      "source_location": "R11",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_security_tenant_authorization",
+      "target": "docs_api_http_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/security.md",
+      "source_location": "Runtime credentials and least privilege",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_security_payload_redaction",
+      "target": "docs_technology_otlp",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/security.md",
+      "source_location": "HTTP and model exposure",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_security_replay_risk",
+      "target": "docs_adr_0001_transport_write_ambiguity",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/security.md",
+      "source_location": "Reliability is part of security",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_security_replay_risk",
+      "target": "docs_architecture_kafka_offsets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/security.md",
+      "source_location": "Assets and trust boundaries",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_technology_local_embeddings",
+      "target": "docs_architecture_document_identity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/technology.md",
+      "source_location": "Local embeddings and RAG",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_technology_framework_adapters",
+      "target": "docs_api_sync_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/technology.md",
+      "source_location": "AI framework adapters",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_technology_optional_dependencies",
+      "target": "docs_adr_0002_prototype_boundaries_local_prototype",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/technology.md",
+      "source_location": "Decisions and exclusions",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_technology_otlp",
+      "target": "docs_security_payload_redaction",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/technology.md",
+      "source_location": "Telemetry setup",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_testing_acceptance_gates",
+      "target": "docs_verification_local_acceptance",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/testing.md",
+      "source_location": "Testing and reproducible verification; Recording results",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_testing_live_evidence",
+      "target": "docs_user_guide_n8n_workflow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/testing.md",
+      "source_location": "Live-service evidence",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_testing_source_walkthrough",
+      "target": "docs_testing_acceptance_gates",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/testing.md",
+      "source_location": "Quality checks",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_user_guide_sdk_cli_api_journey",
+      "target": "docs_api_sync_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/user-guide.md",
+      "source_location": "Insert and retrieve through Python",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_user_guide_sdk_cli_api_journey",
+      "target": "docs_api_http_api",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/user-guide.md",
+      "source_location": "Use the HTTP API",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_user_guide_n8n_workflow",
+      "target": "docs_api_http_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/user-guide.md",
+      "source_location": "Exercise optional integrations",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_user_guide_finite_scheduler",
+      "target": "docs_architecture_historical_cutoffs",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/user-guide.md",
+      "source_location": "Exercise optional integrations",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_verification_local_acceptance",
+      "target": "docs_testing_acceptance_gates",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/verification.md",
+      "source_location": "Environment and executed checks",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_verification_linux_ci",
+      "target": "docs_verification_local_acceptance",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/verification.md",
+      "source_location": "Environment and executed checks; final repository record",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_verification_retrieval_experiments",
+      "target": "docs_benchmarks_ann_recall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/verification.md",
+      "source_location": "Benchmarks and optional ANN experiment",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_verification_retrieval_experiments",
+      "target": "docs_technology_local_embeddings",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/verification.md",
+      "source_location": "Model and retrieval evidence",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_verification_exclusions",
+      "target": "docs_adr_0002_prototype_boundaries_local_prototype",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/verification.md",
+      "source_location": "Unverified or excluded claims",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "agents_toolchain",
+      "target": "docs_testing_acceptance_gates",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Commands from repository root",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "agents_tenant_scope",
+      "target": "docs_security_tenant_authorization",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "AGENTS.md",
+      "source_location": "Project instructions",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "agents_graph_first_navigation",
+      "target": "docs_knowledge_graph_repository_index",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Repository knowledge graph",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "agents_graph_first_navigation",
+      "target": "docs_knowledge_graph_freshness",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Repository knowledge graph",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "agents_graph_first_navigation",
+      "target": "docs_knowledge_graph_manual_refresh",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Repository knowledge graph",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_ai_integration_fabric",
+      "target": "docs_api_sync_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "About; What is included",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_ai_integration_fabric",
+      "target": "docs_api_http_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "About",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_documentation",
+      "target": "docs_user_guide_sdk_cli_api_journey",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "Documentation map",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_documentation",
+      "target": "docs_architecture_components",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "Documentation map",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_documentation",
+      "target": "docs_blueprint_inventory_source_traceability",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "Documentation map",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_documentation",
+      "target": "docs_knowledge_graph_repository_index",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "About; Documentation map",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_support_channels",
+      "target": "contributing_reproducible_changes",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "README.md",
+      "source_location": "Final support links",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "readme_ai_integration_fabric",
+      "target": "readme_support_channels",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "Final support links",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_repository_index",
+      "target": "docs_knowledge_graph_isolated_setup",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Isolated setup",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_repository_index",
+      "target": "docs_knowledge_graph_manual_refresh",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_manual_refresh",
+      "target": "docs_knowledge_graph_semantic_provenance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_manual_refresh",
+      "target": "docs_knowledge_graph_freshness",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_manual_refresh",
+      "target": "tools_knowledge_graph_build",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_freshness",
+      "target": "tools_knowledge_graph_check",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Verification",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_repository_index",
+      "target": "docs_knowledge_graph_diagnostics",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Corpus and interpretation",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_diagnostics",
+      "target": "docs_knowledge_graph_freshness",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Corpus and interpretation; Verification",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_semantic_provenance",
+      "target": "docs_testing_live_evidence",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Manual navigation and refresh",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "docs_knowledge_graph_repository_index",
+      "target": "docs_testing_source_walkthrough",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "source_location": "Corpus and interpretation",
+      "weight": 1.0,
+      "_origin": "semantic"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "docs_architecture_tenant_boundary_pipeline",
+      "label": "Authenticated tenant boundary",
+      "nodes": [
+        "docs_api_http_api",
+        "docs_api_public_records",
+        "docs_security_tenant_authorization",
+        "agents_tenant_scope"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_architecture_historical_feature_eligibility",
+      "label": "Historical feature eligibility",
+      "nodes": [
+        "docs_requirements_r09",
+        "docs_architecture_historical_cutoffs",
+        "docs_api_public_records"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_verification_evidence_boundaries",
+      "label": "Evidence-bounded verification",
+      "nodes": [
+        "docs_testing_acceptance_gates",
+        "docs_testing_live_evidence",
+        "docs_verification_local_acceptance",
+        "docs_verification_linux_ci"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/verification.md",
+      "_origin": "semantic"
+    },
+    {
+      "id": "docs_knowledge_graph_reviewable_navigation_cycle",
+      "label": "Reviewable graph navigation and refresh",
+      "nodes": [
+        "agents_graph_first_navigation",
+        "docs_knowledge_graph_freshness",
+        "docs_knowledge_graph_manual_refresh",
+        "docs_knowledge_graph_semantic_provenance"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/knowledge-graph.md",
+      "_origin": "semantic"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "AGENTS.md": 24,
+    "CHANGELOG.md": 9,
+    "CONTRIBUTING.md": 11,
+    "README.md": 68,
+    "SECURITY.md": 9,
+    "docs/adr/0001-transport.md": 23,
+    "docs/adr/0002-prototype-boundaries.md": 17,
+    "docs/api.md": 125,
+    "docs/architecture.md": 162,
+    "docs/benchmarks.md": 49,
+    "docs/blueprint-inventory.md": 37,
+    "docs/operations.md": 60,
+    "docs/requirements.md": 41,
+    "docs/security.md": 50,
+    "docs/technology.md": 64,
+    "docs/testing.md": 92,
+    "docs/user-guide.md": 222,
+    "docs/verification.md": 69,
+    "docs/knowledge-graph.md": 70
+  },
+  "source_hashes": {
+    "AGENTS.md": "6e5dcf284166a0bdf509f5a2cc5248ea4c7b23bd3fb01e2d0b3464a92cceb636",
+    "CHANGELOG.md": "8f59d6a8380503c5a08286dfa41f8a6ef6e9aa9def9c011bd69047dffc931233",
+    "CONTRIBUTING.md": "f153e9aaf8dbb13afc27f4d036731c3adabdd9ce01768546208bb58077860f4b",
+    "README.md": "75078a7af6f4326cc67f521d8d4ddb4526b1d190619e151e28c0f39440c60740",
+    "SECURITY.md": "02fd621a44f2fad0ff23c8b00fd2c12eaa9d81129a2e1500a7e3d0af11e56473",
+    "docs/adr/0001-transport.md": "7b3ee21eed6d22416e823546b22a7c63077ac5d5d145af3927d1d63e45f14a40",
+    "docs/adr/0002-prototype-boundaries.md": "2e7710c4efad955d76250ce0e04547fb9d60be3f5edb652d39cdf613acdf8813",
+    "docs/api.md": "022dd6650a1e9315ad57637952a2028707d9d05429f482290c380bc6b70373c3",
+    "docs/architecture.md": "27c8d449db25d24f13923dcb8ec47599f65813273300c054b7d2b75646818080",
+    "docs/benchmarks.md": "0d7ca516b013a6934654bcc47f0be68b7ddbb461ce8f93ee9108a3e628699ae9",
+    "docs/blueprint-inventory.md": "2228625a8cfed236f5eccf42df7594739478071e53434663995734a86880deb3",
+    "docs/operations.md": "e67b41c171f76bc07ed226760c6bbae586ca44cc12c5803470385a9e45901ecf",
+    "docs/requirements.md": "7ec6acd465d92a3bd5c75af068a14dd8fab044b308f0a07a7f97578f0bd5673d",
+    "docs/security.md": "a18dc6a2ecd253a57dfc66d127d1a442381a98f2b00825487e8d63bdac96bf65",
+    "docs/technology.md": "c8bc91869d9dcf81a30f9977991ddc9e070ed713de3d6bfd547b8191760a8335",
+    "docs/testing.md": "89c6f0c198d37e7714154d81ea1de3d7fbc3c819cb5c799cc13f8745028e854d",
+    "docs/user-guide.md": "816f6c8bf1dd6da13e73c80dd56f8561fe72e1cc1e354bcbc6da546f9732d873",
+    "docs/verification.md": "15607107a4ebf3e9757582dc58131d64412aaceecf7fe0388fe896ac9945dfad",
+    "docs/knowledge-graph.md": "63bffb0dbcb4fdb5b9d059f5d5d8b54c6e8b2cddbef48be67403db04874c5d48"
+  }
+}

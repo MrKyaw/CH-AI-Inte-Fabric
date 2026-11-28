@@ -9,8 +9,9 @@ The automated explanation names syntax, scope, and values. Read it alongside the
 Regenerate with `python tools/documentation.py generate`; verify with `python tools/documentation.py check`.
 
 - [`.dockerignore`](.dockerignore.md) — 11 lines.
-- [`.github/workflows/ci.yml`](.github/workflows/ci.yml.md) — 43 lines.
-- [`.gitignore`](.gitignore.md) — 14 lines.
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml.md) — 44 lines.
+- [`.gitignore`](.gitignore.md) — 25 lines.
+- [`.graphifyignore`](.graphifyignore.md) — 13 lines.
 - [`.python-version`](.python-version.md) — 1 lines.
 - [`CODEOWNERS`](CODEOWNERS.md) — 3 lines.
 - [`Dockerfile`](Dockerfile.md) — 9 lines.
@@ -59,5 +60,7 @@ Regenerate with `python tools/documentation.py generate`; verify with `python to
 - [`tests/unit/test_core.py`](tests/unit/test_core.py.md) — 378 lines.
 - [`tests/unit/test_documentation.py`](tests/unit/test_documentation.py.md) — 43 lines.
 - [`tests/unit/test_http_limits.py`](tests/unit/test_http_limits.py.md) — 85 lines.
-- [`tools/documentation.py`](tools/documentation.py.md) — 441 lines.
+- [`tests/unit/test_knowledge_graph.py`](tests/unit/test_knowledge_graph.py.md) — 74 lines.
+- [`tools/documentation.py`](tools/documentation.py.md) — 447 lines.
+- [`tools/knowledge_graph.py`](tools/knowledge_graph.py.md) — 257 lines.
 - [`tools/verify_workflow.py`](tools/verify_workflow.py.md) — 94 lines.

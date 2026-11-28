@@ -1,8 +1,14 @@
 # AI Integration Fabric
 
+## About
+
 A typed Python SDK, CLI, and HTTP API for analytical ingestion, vector retrieval, cited retrieval-augmented answers, and historical feature access. The project composes an existing database driver; it does not introduce a database engine or wire protocol.
 
 The user-facing product and package names are vendor-neutral. The underlying ClickHouse database and `clickhouse-connect` driver remain real, documented dependencies. This independent project has no vendor affiliation.
+
+**Documentation:** [User guide](docs/user-guide.md) · [Repository knowledge graph](docs/knowledge-graph.md)
+
+**Topics:** `python` · `sdk` · `fastapi` · `rag` · `vector-search` · `feature-store` · `langchain` · `llamaindex` · `kafka` · `opentelemetry` · `graphify` · `ai-integration`
 
 ## Start here
 
@@ -34,6 +40,7 @@ Continue with the [user walkthrough](docs/user-guide.md). The [verification repo
 | Understand components and data flow | [Architecture](docs/architecture.md) |
 | Understand technology choices and integration boundaries | [Technology and integrations](docs/technology.md) |
 | Use configuration, SDK, CLI, and API | [API and contracts](docs/api.md) |
+| Explore source and documentation relationships | [Repository knowledge graph](docs/knowledge-graph.md) |
 | Understand each source line | [Generated source walkthrough](docs/source-walkthrough/index.md) |
 | Trace the complete blueprint | [Source inventory](docs/blueprint-inventory.md) and [requirements matrix](docs/requirements.md) |
 | Run checks and interpret evidence | [Testing](docs/testing.md), [benchmarks](docs/benchmarks.md), [verification](docs/verification.md) |
@@ -55,3 +62,7 @@ uv build
 Service/model checks have explicit prerequisites; see [testing](docs/testing.md). A test that is not run is not a pass. Coverage is an exercised-code measure, not a guarantee of correctness.
 
 Licensed under [Apache-2.0](LICENSE). See [SECURITY.md](SECURITY.md) for vulnerability reporting.
+
+⭐ Star this repo if you find it useful!
+
+[Report Bug](https://github.com/MrKyaw/CH-AI-Inte-Fabric/issues/new?labels=bug) · [Request Feature](https://github.com/MrKyaw/CH-AI-Inte-Fabric/issues/new?labels=enhancement) · [Ask Question](https://github.com/MrKyaw/CH-AI-Inte-Fabric/issues/new?labels=question)

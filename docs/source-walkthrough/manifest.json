@@ -8,13 +8,18 @@
     },
     {
       "source": ".github/workflows/ci.yml",
-      "sha256": "24d100b3d9c2b584bacbde975a1db9aa02e9f757cf4d6ca832617ecda56db64b",
-      "lines": 43
+      "sha256": "f66390c58b5b8faa78849968bdcd25410c8818445e4d9700bc8da35cba7d49f3",
+      "lines": 44
     },
     {
       "source": ".gitignore",
-      "sha256": "4a92dbc519131797adfe358a1e5c15dbaa954308ee0ab9d3d26d5db27fa3d73e",
-      "lines": 14
+      "sha256": "983b9e0ca8200edb806ea29051fc108f3400787bc6fbbf6a5a86e2544a0605d1",
+      "lines": 25
+    },
+    {
+      "source": ".graphifyignore",
+      "sha256": "3e3ad9a65e3e1e2cf578ecfa8465c5b72eca414b22592a7a2046c1f74cb51583",
+      "lines": 13
     },
     {
       "source": ".python-version",
@@ -257,9 +262,19 @@
       "lines": 85
     },
     {
+      "source": "tests/unit/test_knowledge_graph.py",
+      "sha256": "ccaae2d0ce6c248bddb8852826e7b9ca639843c70eab6722769e33532b0c9927",
+      "lines": 74
+    },
+    {
       "source": "tools/documentation.py",
-      "sha256": "faa86fcfc0121fb2ea63bba89d78234f5fb427a520b61e708115b17b086776d7",
-      "lines": 441
+      "sha256": "729cf85621a7535432fadf9c0b96f3da9916b560e81cd9ecdb9b5ec21d3c4e23",
+      "lines": 447
+    },
+    {
+      "source": "tools/knowledge_graph.py",
+      "sha256": "bcdd634062c6af1e62764b595ca0a86c1075cb47fc520be48b7aaaeb09c7ba96",
+      "lines": 257
     },
     {
       "source": "tools/verify_workflow.py",

@@ -1,0 +1,17 @@
+{
+  "graphify_version": "0.9.109",
+  "normalized_nodes": 628,
+  "normalized_edges": 1366,
+  "indexed_sources": 67,
+  "semantic_documents": 19,
+  "query": true,
+  "path": true,
+  "explain": true,
+  "browser": {
+    "loaded": true,
+    "search": true,
+    "selected": true,
+    "source": true
+  },
+  "scope": "manual repository knowledge graph and metadata/footer update; raw extraction limitations documented"
+}

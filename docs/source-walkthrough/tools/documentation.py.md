@@ -4,7 +4,7 @@ Generated; edit the source or generator, then regenerate.
 
 Purpose: source-linked explanation generation and drift detection.
 
-SHA-256: `faa86fcfc0121fb2ea63bba89d78234f5fb427a520b61e708115b17b086776d7` · 441 source lines.
+SHA-256: `729cf85621a7535432fadf9c0b96f3da9916b560e81cd9ecdb9b5ec21d3c4e23` · 447 source lines.
 
 [Source](../../../tools/documentation.py) · [Walkthrough index](../index.md)
 
@@ -182,7 +182,7 @@ Set `OUTPUT` from `ROOT / "docs" / "source-walkthrough"`. At module initializati
 EXCLUDED_PARTS = {
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".git",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".venv",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".uv-cache",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".cache",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".pytest_cache",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".ruff_cache",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".mypy_cache",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "__pycache__",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "dist",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "build",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "node_modules",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "artifacts",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "results",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".artifacts",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     ".runtime",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "htmlcov",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 39
 
@@ -318,9 +318,17 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
     "source-walkthrough",
 ```
 
-Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough", }`. At module initialization.
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
 
 ### Line 40
+
+```text
+    "graphify-out",
+```
+
+Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cache",     ".pytest_cache",     ".ruff_cache",     ".mypy_cache",     "__pycache__",     "dist",     "build",     "node_modules",     "artifacts",     "results",     ".artifacts",     ".runtime",     "htmlcov",     "source-walkthrough",     "graphify-out", }`. At module initialization.
+
+### Line 41
 
 ```text
 }
@@ -328,7 +336,7 @@ Set `EXCLUDED_PARTS` from `{     ".git",     ".venv",     ".uv-cache",     ".cac
 
 Close the multi-line expression for the surrounding statement. At module initialization.
 
-### Line 41
+### Line 42
 
 ```text
 SUFFIXES = {".py", ".sql", ".sh", ".toml", ".yaml", ".yml", ".json", ".xml"}
@@ -336,87 +344,95 @@ SUFFIXES = {".py", ".sql", ".sh", ".toml", ".yaml", ".yml", ".json", ".xml"}
 
 Set `SUFFIXES` from `{".py", ".sql", ".sh", ".toml", ".yaml", ".yml", ".json", ".xml"}`. At module initialization.
 
-### Line 42
+### Line 43
 
 ```text
 FILENAMES = {
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 43
+### Line 44
 
 ```text
     "Dockerfile",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 44
+### Line 45
 
 ```text
     "Makefile",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 45
+### Line 46
 
 ```text
     ".python-version",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 46
+### Line 47
 
 ```text
     ".gitignore",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 47
+### Line 48
 
 ```text
     ".dockerignore",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 48
+### Line 49
+
+```text
+    ".graphifyignore",
+```
+
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+
+### Line 50
 
 ```text
     "CODEOWNERS",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 49
+### Line 51
 
 ```text
     "py.typed",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 50
+### Line 52
 
 ```text
     ".env.example",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 51
+### Line 53
 
 ```text
     ".gitattributes",
 ```
 
-Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
+Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",     ".gitignore",     ".dockerignore",     ".graphifyignore",     "CODEOWNERS",     "py.typed",     ".env.example",     ".gitattributes", }`. At module initialization.
 
-### Line 52
+### Line 54
 
 ```text
 }
@@ -424,7 +440,7 @@ Set `FILENAMES` from `{     "Dockerfile",     "Makefile",     ".python-version",
 
 Close the multi-line expression for the surrounding statement. At module initialization.
 
-### Line 53
+### Line 55
 
 ```text
 MODULE_INTENT = {
@@ -432,7 +448,7 @@ MODULE_INTENT = {
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 54
+### Line 56
 
 ```text
     "client": "typed database transport and resource ownership",
@@ -440,7 +456,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 55
+### Line 57
 
 ```text
     "config": "validated runtime configuration and safe defaults",
@@ -448,7 +464,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 56
+### Line 58
 
 ```text
     "concurrency": "bounded execution, shutdown, and cancellation",
@@ -456,7 +472,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 57
+### Line 59
 
 ```text
     "errors": "structured failure classification",
@@ -464,7 +480,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 58
+### Line 60
 
 ```text
     "types": "public data contracts",
@@ -472,7 +488,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 59
+### Line 61
 
 ```text
     "models": "public validated records",
@@ -480,7 +496,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 60
+### Line 62
 
 ```text
     "vector": "tenant-scoped similarity retrieval",
@@ -488,7 +504,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 61
+### Line 63
 
 ```text
     "features": "point-in-time feature selection",
@@ -496,7 +512,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 62
+### Line 64
 
 ```text
     "telemetry": "payload-free operation observations",
@@ -504,7 +520,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 63
+### Line 65
 
 ```text
     "api": "HTTP validation and server-controlled tenant identity",
@@ -512,7 +528,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 64
+### Line 66
 
 ```text
     "http_limits": "the request-byte boundary before JSON parsing",
@@ -520,7 +536,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 65
+### Line 67
 
 ```text
     "cli": "explicit command-line workflows",
@@ -528,7 +544,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 66
+### Line 68
 
 ```text
     "embeddings": "local reproducible document representations",
@@ -536,7 +552,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 67
+### Line 69
 
 ```text
     "rag": "retrieval evidence and answer citations",
@@ -544,7 +560,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 68
+### Line 70
 
 ```text
     "streaming": "bounded at-least-once event ingestion",
@@ -552,7 +568,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 69
+### Line 71
 
 ```text
     "kafka": "broker delivery and replay boundaries",
@@ -560,7 +576,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 70
+### Line 72
 
 ```text
     "scheduler": "bounded periodic work",
@@ -568,7 +584,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 71
+### Line 73
 
 ```text
     "langchain": "the pinned LangChain vector-store contract",
@@ -576,7 +592,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 72
+### Line 74
 
 ```text
     "llamaindex": "the pinned LlamaIndex vector-store contract",
@@ -584,7 +600,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 73
+### Line 75
 
 ```text
     "documentation": "source-linked explanation generation and drift detection",
@@ -592,7 +608,7 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Set `MODULE_INTENT` from `{     "client": "typed database transport and resource ownership",     "config": "validated runtime configuration and safe defaults",     "concurrency": "bounded execution, shutdown, and cancellation",     "errors": "structured failure classification",     "types": "public data contracts",     "models": "public validated records",     "vector": "tenant-scoped similarity retrieval",     "features": "point-in-time feature selection",     "telemetry": "payload-free operation observations",     "api": "HTTP validation and server-controlled tenant identity",     "http_limits": "the request-byte boundary before JSON parsing",     "cli": "explicit command-line workflows",     "embeddings": "local reproducible document representations",     "rag": "retrieval evidence and answer citations",     "streaming": "bounded at-least-once event ingestion",     "kafka": "broker delivery and replay boundaries",     "scheduler": "bounded periodic work",     "langchain": "the pinned LangChain vector-store contract",     "llamaindex": "the pinned LlamaIndex vector-store contract",     "documentation": "source-linked explanation generation and drift detection", }`. At module initialization.
 
-### Line 74
+### Line 76
 
 ```text
 }
@@ -600,23 +616,23 @@ Set `MODULE_INTENT` from `{     "client": "typed database transport and resource
 
 Close the multi-line expression for the surrounding statement. At module initialization.
 
-### Line 75
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 76
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 77
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 78
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 79
 
 ```text
 def digest(data: bytes) -> str:
@@ -624,7 +640,7 @@ def digest(data: bytes) -> str:
 
 Define `digest(data: bytes)` with return type `str`.
 
-### Line 78
+### Line 80
 
 ```text
     """Return a stable content identity for generated-document drift checks."""
@@ -632,7 +648,7 @@ Define `digest(data: bytes)` with return type `str`.
 
 Document the purpose and behavior of `digest`.
 
-### Line 79
+### Line 81
 
 ```text
     return hashlib.sha256(data).hexdigest()
@@ -640,23 +656,23 @@ Document the purpose and behavior of `digest`.
 
 Return `hashlib.sha256(data).hexdigest()` to the caller. Within `digest`.
 
-### Line 80
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 81
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 82
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 83
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 84
 
 ```text
 def sources() -> list[Path]:
@@ -664,7 +680,7 @@ def sources() -> list[Path]:
 
 Define `sources()` with return type `list&#91;Path&#93;`.
 
-### Line 83
+### Line 85
 
 ```text
     """Discover authored code/config while excluding dependencies and evidence."""
@@ -672,7 +688,7 @@ Define `sources()` with return type `list&#91;Path&#93;`.
 
 Document the purpose and behavior of `sources`.
 
-### Line 84
+### Line 86
 
 ```text
     result: list[Path] = []
@@ -680,7 +696,7 @@ Document the purpose and behavior of `sources`.
 
 Declare `result` as `list&#91;Path&#93;` with `&#91;&#93;`. Within `sources`.
 
-### Line 85
+### Line 87
 
 ```text
     for directory, subdirs, names in os.walk(ROOT):
@@ -688,7 +704,7 @@ Declare `result` as `list&#91;Path&#93;` with `&#91;&#93;`. Within `sources`.
 
 Process each `directory, subdirs, names` from `os.walk(ROOT)`. Within `sources`.
 
-### Line 86
+### Line 88
 
 ```text
         subdirs[:] = [name for name in subdirs if name not in EXCLUDED_PARTS]
@@ -696,7 +712,7 @@ Process each `directory, subdirs, names` from `os.walk(ROOT)`. Within `sources`.
 
 Set `subdirs&#91;:&#93;` from `&#91;name for name in subdirs if name not in EXCLUDED_PARTS&#93;`. Within `sources`.
 
-### Line 87
+### Line 89
 
 ```text
         for name in names:
@@ -704,7 +720,7 @@ Set `subdirs&#91;:&#93;` from `&#91;name for name in subdirs if name not in EXCL
 
 Process each `name` from `names`. Within `sources`.
 
-### Line 88
+### Line 90
 
 ```text
             path = Path(directory) / name
@@ -712,7 +728,7 @@ Process each `name` from `names`. Within `sources`.
 
 Set `path` from `Path(directory) / name`. Within `sources`.
 
-### Line 89
+### Line 91
 
 ```text
             if (
@@ -720,7 +736,7 @@ Set `path` from `Path(directory) / name`. Within `sources`.
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 90
+### Line 92
 
 ```text
                 (path.suffix in SUFFIXES or path.name in FILENAMES)
@@ -728,7 +744,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 91
+### Line 93
 
 ```text
                 and name
@@ -736,7 +752,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 92
+### Line 94
 
 ```text
                 not in {
@@ -744,7 +760,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 93
+### Line 95
 
 ```text
                     "uv.lock",
@@ -752,7 +768,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 94
+### Line 96
 
 ```text
                     "package-lock.json",
@@ -760,7 +776,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 95
+### Line 97
 
 ```text
                     "coverage.json",
@@ -768,7 +784,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 96
+### Line 98
 
 ```text
                     "coverage.xml",
@@ -776,7 +792,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 97
+### Line 99
 
 ```text
                     "junit.xml",
@@ -784,7 +800,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 98
+### Line 100
 
 ```text
                 }
@@ -792,7 +808,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Close the multi-line expression for the surrounding statement. Within `sources`.
 
-### Line 99
+### Line 101
 
 ```text
                 and (not name.startswith(".env") or name == ".env.example")
@@ -800,7 +816,7 @@ Close the multi-line expression for the surrounding statement. Within `sources`.
 
 Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)                 and name                 not in {                     "uv.lock",                     "package-lock.json",                     "coverage.json",                     "coverage.xml",                     "junit.xml",                 }                 and (not name.startswith(".env") or name == ".env.example")`. Within `sources`.
 
-### Line 100
+### Line 102
 
 ```text
             ):
@@ -808,7 +824,7 @@ Select the branch using `(path.suffix in SUFFIXES or path.name in FILENAMES)    
 
 Close the multi-line expression for the surrounding statement. Within `sources`.
 
-### Line 101
+### Line 103
 
 ```text
                 result.append(path)
@@ -816,7 +832,7 @@ Close the multi-line expression for the surrounding statement. Within `sources`.
 
 Evaluate `result.append(path)` for its documented operation or side effect. Within `sources`.
 
-### Line 102
+### Line 104
 
 ```text
     return sorted(result)
@@ -824,23 +840,23 @@ Evaluate `result.append(path)` for its documented operation or side effect. With
 
 Return `sorted(result)` to the caller. Within `sources`.
 
-### Line 103
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 104
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 105
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 106
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 107
 
 ```text
 def expression(node: ast.AST | None) -> str:
@@ -848,7 +864,7 @@ def expression(node: ast.AST | None) -> str:
 
 Define `expression(node: ast.AST | None)` with return type `str`.
 
-### Line 106
+### Line 108
 
 ```text
     """Describe syntax without executing it or exposing runtime values."""
@@ -856,7 +872,7 @@ Define `expression(node: ast.AST | None)` with return type `str`.
 
 Document the purpose and behavior of `expression`.
 
-### Line 107
+### Line 109
 
 ```text
     if node is None:
@@ -864,7 +880,7 @@ Document the purpose and behavior of `expression`.
 
 Select the branch using `node is None`. Within `expression`.
 
-### Line 108
+### Line 110
 
 ```text
         return "no value"
@@ -872,7 +888,7 @@ Select the branch using `node is None`. Within `expression`.
 
 Return `"no value"` to the caller. Within `expression`.
 
-### Line 109
+### Line 111
 
 ```text
     source = getattr(node, "_fabric_source", None)
@@ -880,7 +896,7 @@ Return `"no value"` to the caller. Within `expression`.
 
 Set `source` from `getattr(node, "_fabric_source", None)`. Within `expression`.
 
-### Line 110
+### Line 112
 
 ```text
     if isinstance(source, str):
@@ -888,7 +904,7 @@ Set `source` from `getattr(node, "_fabric_source", None)`. Within `expression`.
 
 Select the branch using `isinstance(source, str)`. Within `expression`.
 
-### Line 111
+### Line 113
 
 ```text
         return source.replace("\n", " ")
@@ -896,7 +912,7 @@ Select the branch using `isinstance(source, str)`. Within `expression`.
 
 Return `source.replace("\n", " ")` to the caller. Within `expression`.
 
-### Line 112
+### Line 114
 
 ```text
     return ast.unparse(node).replace("\n", " ")
@@ -904,23 +920,23 @@ Return `source.replace("\n", " ")` to the caller. Within `expression`.
 
 Return `ast.unparse(node).replace("\n", " ")` to the caller. Within `expression`.
 
-### Line 113
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 114
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 115
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 116
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 117
 
 ```text
 def python_context(text: str) -> tuple[list[ast.AST], dict[int, str]]:
@@ -928,7 +944,7 @@ def python_context(text: str) -> tuple[list[ast.AST], dict[int, str]]:
 
 Define `python_context(text: str)` with return type `tuple&#91;list&#91;ast.AST&#93;, dict&#91;int, str&#93;&#93;`.
 
-### Line 116
+### Line 118
 
 ```text
     """Index source statements and module/class/function docstring locations."""
@@ -936,7 +952,7 @@ Define `python_context(text: str)` with return type `tuple&#91;list&#91;ast.AST&
 
 Document the purpose and behavior of `python_context`.
 
-### Line 117
+### Line 119
 
 ```text
     tree = ast.parse(text)
@@ -944,7 +960,7 @@ Document the purpose and behavior of `python_context`.
 
 Set `tree` from `ast.parse(text)`. Within `python_context`.
 
-### Line 118
+### Line 120
 
 ```text
     nodes = list(ast.walk(tree))
@@ -952,7 +968,7 @@ Set `tree` from `ast.parse(text)`. Within `python_context`.
 
 Set `nodes` from `list(ast.walk(tree))`. Within `python_context`.
 
-### Line 119
+### Line 121
 
 ```text
     # ast.unparse changes f-string quoting across Python patch releases.
@@ -960,7 +976,7 @@ Set `nodes` from `list(ast.walk(tree))`. Within `python_context`.
 
 Record the implementation rationale or boundary: ast.unparse changes f-string quoting across Python patch releases.
 
-### Line 120
+### Line 122
 
 ```text
     # Located expressions retain their authored spelling on every platform.
@@ -968,7 +984,7 @@ Record the implementation rationale or boundary: ast.unparse changes f-string qu
 
 Record the implementation rationale or boundary: Located expressions retain their authored spelling on every platform.
 
-### Line 121
+### Line 123
 
 ```text
     for node in nodes:
@@ -976,7 +992,7 @@ Record the implementation rationale or boundary: Located expressions retain thei
 
 Process each `node` from `nodes`. Within `python_context`.
 
-### Line 122
+### Line 124
 
 ```text
         source = ast.get_source_segment(text, node)
@@ -984,7 +1000,7 @@ Process each `node` from `nodes`. Within `python_context`.
 
 Set `source` from `ast.get_source_segment(text, node)`. Within `python_context`.
 
-### Line 123
+### Line 125
 
 ```text
         if source is not None:
@@ -992,7 +1008,7 @@ Set `source` from `ast.get_source_segment(text, node)`. Within `python_context`.
 
 Select the branch using `source is not None`. Within `python_context`.
 
-### Line 124
+### Line 126
 
 ```text
             node._fabric_source = source
@@ -1000,7 +1016,7 @@ Select the branch using `source is not None`. Within `python_context`.
 
 Set `node._fabric_source` from `source`. Within `python_context`.
 
-### Line 125
+### Line 127
 
 ```text
     docstrings: dict[int, str] = {}
@@ -1008,7 +1024,7 @@ Set `node._fabric_source` from `source`. Within `python_context`.
 
 Declare `docstrings` as `dict&#91;int, str&#93;` with `{}`. Within `python_context`.
 
-### Line 126
+### Line 128
 
 ```text
     for node in nodes:
@@ -1016,7 +1032,7 @@ Declare `docstrings` as `dict&#91;int, str&#93;` with `{}`. Within `python_conte
 
 Process each `node` from `nodes`. Within `python_context`.
 
-### Line 127
+### Line 129
 
 ```text
         if isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):
@@ -1024,7 +1040,7 @@ Process each `node` from `nodes`. Within `python_context`.
 
 Select the branch using `isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef))`. Within `python_context`.
 
-### Line 128
+### Line 130
 
 ```text
             body = node.body
@@ -1032,7 +1048,7 @@ Select the branch using `isinstance(node, (ast.Module, ast.ClassDef, ast.Functio
 
 Set `body` from `node.body`. Within `python_context`.
 
-### Line 129
+### Line 131
 
 ```text
             if body and isinstance(body[0], ast.Expr):
@@ -1040,7 +1056,7 @@ Set `body` from `node.body`. Within `python_context`.
 
 Select the branch using `body and isinstance(body&#91;0&#93;, ast.Expr)`. Within `python_context`.
 
-### Line 130
+### Line 132
 
 ```text
                 value = body[0].value
@@ -1048,7 +1064,7 @@ Select the branch using `body and isinstance(body&#91;0&#93;, ast.Expr)`. Within
 
 Set `value` from `body&#91;0&#93;.value`. Within `python_context`.
 
-### Line 131
+### Line 133
 
 ```text
                 if isinstance(value, ast.Constant) and isinstance(value.value, str):
@@ -1056,7 +1072,7 @@ Set `value` from `body&#91;0&#93;.value`. Within `python_context`.
 
 Select the branch using `isinstance(value, ast.Constant) and isinstance(value.value, str)`. Within `python_context`.
 
-### Line 132
+### Line 134
 
 ```text
                     start = getattr(body[0], "lineno", 0)
@@ -1064,7 +1080,7 @@ Select the branch using `isinstance(value, ast.Constant) and isinstance(value.va
 
 Set `start` from `getattr(body&#91;0&#93;, "lineno", 0)`. Within `python_context`.
 
-### Line 133
+### Line 135
 
 ```text
                     end = getattr(body[0], "end_lineno", start)
@@ -1072,7 +1088,7 @@ Set `start` from `getattr(body&#91;0&#93;, "lineno", 0)`. Within `python_context
 
 Set `end` from `getattr(body&#91;0&#93;, "end_lineno", start)`. Within `python_context`.
 
-### Line 134
+### Line 136
 
 ```text
                     for line in range(start, (end or start) + 1):
@@ -1080,7 +1096,7 @@ Set `end` from `getattr(body&#91;0&#93;, "end_lineno", start)`. Within `python_c
 
 Process each `line` from `range(start, (end or start) + 1)`. Within `python_context`.
 
-### Line 135
+### Line 137
 
 ```text
                         docstrings[line] = getattr(node, "name", "module")
@@ -1088,7 +1104,7 @@ Process each `line` from `range(start, (end or start) + 1)`. Within `python_cont
 
 Set `docstrings&#91;line&#93;` from `getattr(node, "name", "module")`. Within `python_context`.
 
-### Line 136
+### Line 138
 
 ```text
     return nodes, docstrings
@@ -1096,23 +1112,23 @@ Set `docstrings&#91;line&#93;` from `getattr(node, "name", "module")`. Within `p
 
 Return `nodes, docstrings` to the caller. Within `python_context`.
 
-### Line 137
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 138
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 139
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 140
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 141
 
 ```text
 def explain_python(line: str, number: int, nodes: list[ast.AST], docstrings: dict[int, str]) -> str:
@@ -1120,7 +1136,7 @@ def explain_python(line: str, number: int, nodes: list[ast.AST], docstrings: dic
 
 Define `explain_python(line: str, number: int, nodes: list&#91;ast.AST&#93;, docstrings: dict&#91;int, str&#93;)` with return type `str`.
 
-### Line 140
+### Line 142
 
 ```text
     """Explain the narrowest relevant Python statement and its surrounding scope."""
@@ -1128,7 +1144,7 @@ Define `explain_python(line: str, number: int, nodes: list&#91;ast.AST&#93;, doc
 
 Document the purpose and behavior of `explain_python`.
 
-### Line 141
+### Line 143
 
 ```text
     stripped = line.strip()
@@ -1136,7 +1152,7 @@ Document the purpose and behavior of `explain_python`.
 
 Set `stripped` from `line.strip()`. Within `explain_python`.
 
-### Line 142
+### Line 144
 
 ```text
     if not stripped:
@@ -1144,7 +1160,7 @@ Set `stripped` from `line.strip()`. Within `explain_python`.
 
 Select the branch using `not stripped`. Within `explain_python`.
 
-### Line 143
+### Line 145
 
 ```text
         return "Separate logical steps without changing execution."
@@ -1152,7 +1168,7 @@ Select the branch using `not stripped`. Within `explain_python`.
 
 Return `"Separate logical steps without changing execution."` to the caller. Within `explain_python`.
 
-### Line 144
+### Line 146
 
 ```text
     if stripped.startswith("#"):
@@ -1160,7 +1176,7 @@ Return `"Separate logical steps without changing execution."` to the caller. Wit
 
 Select the branch using `stripped.startswith("#")`. Within `explain_python`.
 
-### Line 145
+### Line 147
 
 ```text
         return "Record the implementation rationale or boundary: " + stripped.lstrip("# ")
@@ -1168,7 +1184,7 @@ Select the branch using `stripped.startswith("#")`. Within `explain_python`.
 
 Return `"Record the implementation rationale or boundary: " + stripped.lstrip("# ")` to the caller. Within `explain_python`.
 
-### Line 146
+### Line 148
 
 ```text
     if number in docstrings:
@@ -1176,7 +1192,7 @@ Return `"Record the implementation rationale or boundary: " + stripped.lstrip("#
 
 Select the branch using `number in docstrings`. Within `explain_python`.
 
-### Line 147
+### Line 149
 
 ```text
         return f"Document the purpose and behavior of `{docstrings[number]}`."
@@ -1184,7 +1200,7 @@ Select the branch using `number in docstrings`. Within `explain_python`.
 
 Return `f"Document the purpose and behavior of `{docstrings&#91;number&#93;}`."` to the caller. Within `explain_python`.
 
-### Line 148
+### Line 150
 
 ```text
     statements = [
@@ -1192,7 +1208,7 @@ Return `f"Document the purpose and behavior of `{docstrings&#91;number&#93;}`."`
 
 Set `statements` from `&#91;         node         for node in nodes         if isinstance(node, (ast.stmt, ast.ExceptHandler))         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)     &#93;`. Within `explain_python`.
 
-### Line 149
+### Line 151
 
 ```text
         node
@@ -1200,7 +1216,7 @@ Set `statements` from `&#91;         node         for node in nodes         if i
 
 Set `statements` from `&#91;         node         for node in nodes         if isinstance(node, (ast.stmt, ast.ExceptHandler))         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)     &#93;`. Within `explain_python`.
 
-### Line 150
+### Line 152
 
 ```text
         for node in nodes
@@ -1208,7 +1224,7 @@ Set `statements` from `&#91;         node         for node in nodes         if i
 
 Set `statements` from `&#91;         node         for node in nodes         if isinstance(node, (ast.stmt, ast.ExceptHandler))         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)     &#93;`. Within `explain_python`.
 
-### Line 151
+### Line 153
 
 ```text
         if isinstance(node, (ast.stmt, ast.ExceptHandler))
@@ -1216,7 +1232,7 @@ Set `statements` from `&#91;         node         for node in nodes         if i
 
 Set `statements` from `&#91;         node         for node in nodes         if isinstance(node, (ast.stmt, ast.ExceptHandler))         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)     &#93;`. Within `explain_python`.
 
-### Line 152
+### Line 154
 
 ```text
         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)
@@ -1224,7 +1240,7 @@ Set `statements` from `&#91;         node         for node in nodes         if i
 
 Set `statements` from `&#91;         node         for node in nodes         if isinstance(node, (ast.stmt, ast.ExceptHandler))         and getattr(node, "lineno", 0) <= number <= (getattr(node, "end_lineno", 0) or 0)     &#93;`. Within `explain_python`.
 
-### Line 153
+### Line 155
 
 ```text
     ]
@@ -1232,7 +1248,7 @@ Set `statements` from `&#91;         node         for node in nodes         if i
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 154
+### Line 156
 
 ```text
     if not statements:
@@ -1240,7 +1256,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `not statements`. Within `explain_python`.
 
-### Line 155
+### Line 157
 
 ```text
         return "Complete Python expression syntax used by the surrounding operation."
@@ -1248,7 +1264,7 @@ Select the branch using `not statements`. Within `explain_python`.
 
 Return `"Complete Python expression syntax used by the surrounding operation."` to the caller. Within `explain_python`.
 
-### Line 156
+### Line 158
 
 ```text
     node = min(
@@ -1256,7 +1272,7 @@ Return `"Complete Python expression syntax used by the surrounding operation."` 
 
 Set `node` from `min(         statements,         key=lambda value: (             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),             -getattr(value, "col_offset", 0),         ),     )`. Within `explain_python`.
 
-### Line 157
+### Line 159
 
 ```text
         statements,
@@ -1264,7 +1280,7 @@ Set `node` from `min(         statements,         key=lambda value: (           
 
 Set `node` from `min(         statements,         key=lambda value: (             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),             -getattr(value, "col_offset", 0),         ),     )`. Within `explain_python`.
 
-### Line 158
+### Line 160
 
 ```text
         key=lambda value: (
@@ -1272,7 +1288,7 @@ Set `node` from `min(         statements,         key=lambda value: (           
 
 Set `node` from `min(         statements,         key=lambda value: (             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),             -getattr(value, "col_offset", 0),         ),     )`. Within `explain_python`.
 
-### Line 159
+### Line 161
 
 ```text
             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),
@@ -1280,7 +1296,7 @@ Set `node` from `min(         statements,         key=lambda value: (           
 
 Set `node` from `min(         statements,         key=lambda value: (             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),             -getattr(value, "col_offset", 0),         ),     )`. Within `explain_python`.
 
-### Line 160
+### Line 162
 
 ```text
             -getattr(value, "col_offset", 0),
@@ -1288,7 +1304,7 @@ Set `node` from `min(         statements,         key=lambda value: (           
 
 Set `node` from `min(         statements,         key=lambda value: (             (getattr(value, "end_lineno", 0) or 0) - getattr(value, "lineno", 0),             -getattr(value, "col_offset", 0),         ),     )`. Within `explain_python`.
 
-### Line 161
+### Line 163
 
 ```text
         ),
@@ -1296,7 +1312,7 @@ Set `node` from `min(         statements,         key=lambda value: (           
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 162
+### Line 164
 
 ```text
     )
@@ -1304,7 +1320,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 163
+### Line 165
 
 ```text
     scope = [
@@ -1312,7 +1328,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Set `scope` from `&#91;         value         for value in nodes         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))         and value.lineno <= number <= (value.end_lineno or value.lineno)     &#93;`. Within `explain_python`.
 
-### Line 164
+### Line 166
 
 ```text
         value
@@ -1320,7 +1336,7 @@ Set `scope` from `&#91;         value         for value in nodes         if isin
 
 Set `scope` from `&#91;         value         for value in nodes         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))         and value.lineno <= number <= (value.end_lineno or value.lineno)     &#93;`. Within `explain_python`.
 
-### Line 165
+### Line 167
 
 ```text
         for value in nodes
@@ -1328,7 +1344,7 @@ Set `scope` from `&#91;         value         for value in nodes         if isin
 
 Set `scope` from `&#91;         value         for value in nodes         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))         and value.lineno <= number <= (value.end_lineno or value.lineno)     &#93;`. Within `explain_python`.
 
-### Line 166
+### Line 168
 
 ```text
         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))
@@ -1336,7 +1352,7 @@ Set `scope` from `&#91;         value         for value in nodes         if isin
 
 Set `scope` from `&#91;         value         for value in nodes         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))         and value.lineno <= number <= (value.end_lineno or value.lineno)     &#93;`. Within `explain_python`.
 
-### Line 167
+### Line 169
 
 ```text
         and value.lineno <= number <= (value.end_lineno or value.lineno)
@@ -1344,7 +1360,7 @@ Set `scope` from `&#91;         value         for value in nodes         if isin
 
 Set `scope` from `&#91;         value         for value in nodes         if isinstance(value, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))         and value.lineno <= number <= (value.end_lineno or value.lineno)     &#93;`. Within `explain_python`.
 
-### Line 168
+### Line 170
 
 ```text
     ]
@@ -1352,7 +1368,7 @@ Set `scope` from `&#91;         value         for value in nodes         if isin
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 169
+### Line 171
 
 ```text
     owner = (
@@ -1360,7 +1376,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno) - value.lineno)         if scope         else None`. Within `explain_python`.
 
-### Line 170
+### Line 172
 
 ```text
         min(scope, key=lambda value: (value.end_lineno or value.lineno) - value.lineno)
@@ -1368,7 +1384,7 @@ Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno
 
 Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno) - value.lineno)         if scope         else None`. Within `explain_python`.
 
-### Line 171
+### Line 173
 
 ```text
         if scope
@@ -1376,7 +1392,7 @@ Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno
 
 Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno) - value.lineno)         if scope         else None`. Within `explain_python`.
 
-### Line 172
+### Line 174
 
 ```text
         else None
@@ -1384,7 +1400,7 @@ Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno
 
 Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno) - value.lineno)         if scope         else None`. Within `explain_python`.
 
-### Line 173
+### Line 175
 
 ```text
     )
@@ -1392,7 +1408,7 @@ Set `owner` from `min(scope, key=lambda value: (value.end_lineno or value.lineno
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 174
+### Line 176
 
 ```text
     context = f" Within `{owner.name}`." if owner else " At module initialization."
@@ -1400,7 +1416,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Set `context` from `f" Within `{owner.name}`." if owner else " At module initialization."`. Within `explain_python`.
 
-### Line 175
+### Line 177
 
 ```text
     if getattr(node, "lineno", 0) != number and stripped.startswith((")", "]", "}")):
@@ -1408,7 +1424,7 @@ Set `context` from `f" Within `{owner.name}`." if owner else " At module initial
 
 Select the branch using `getattr(node, "lineno", 0) != number and stripped.startswith((")", "&#93;", "}"))`. Within `explain_python`.
 
-### Line 176
+### Line 178
 
 ```text
         return "Close the multi-line expression for the surrounding statement." + context
@@ -1416,7 +1432,7 @@ Select the branch using `getattr(node, "lineno", 0) != number and stripped.start
 
 Return `"Close the multi-line expression for the surrounding statement." + context` to the caller. Within `explain_python`.
 
-### Line 177
+### Line 179
 
 ```text
     if stripped.startswith("@"):
@@ -1424,26 +1440,10 @@ Return `"Close the multi-line expression for the surrounding statement." + conte
 
 Select the branch using `stripped.startswith("@")`. Within `explain_python`.
 
-### Line 178
-
-```text
-        return (
-```
-
-Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
-
-### Line 179
-
-```text
-            "Apply a decorator to register or transform the following definition: `"
-```
-
-Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
-
 ### Line 180
 
 ```text
-            + stripped[1:]
+        return (
 ```
 
 Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
@@ -1451,7 +1451,7 @@ Return `"Apply a decorator to register or transform the following definition: `"
 ### Line 181
 
 ```text
-            + "`."
+            "Apply a decorator to register or transform the following definition: `"
 ```
 
 Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
@@ -1459,12 +1459,28 @@ Return `"Apply a decorator to register or transform the following definition: `"
 ### Line 182
 
 ```text
+            + stripped[1:]
+```
+
+Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
+
+### Line 183
+
+```text
+            + "`."
+```
+
+Return `"Apply a decorator to register or transform the following definition: `"             + stripped&#91;1:&#93;             + "`."` to the caller. Within `explain_python`.
+
+### Line 184
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 183
+### Line 185
 
 ```text
     if isinstance(node, ast.Import):
@@ -1472,7 +1488,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.Import)`. Within `explain_python`.
 
-### Line 184
+### Line 186
 
 ```text
         return (
@@ -1480,7 +1496,7 @@ Select the branch using `isinstance(node, ast.Import)`. Within `explain_python`.
 
 Return `"Load dependencies: `" + ", ".join(alias.name for alias in node.names) + "`." + context` to the caller. Within `explain_python`.
 
-### Line 185
+### Line 187
 
 ```text
             "Load dependencies: `" + ", ".join(alias.name for alias in node.names) + "`." + context
@@ -1488,7 +1504,7 @@ Return `"Load dependencies: `" + ", ".join(alias.name for alias in node.names) +
 
 Return `"Load dependencies: `" + ", ".join(alias.name for alias in node.names) + "`." + context` to the caller. Within `explain_python`.
 
-### Line 186
+### Line 188
 
 ```text
         )
@@ -1496,7 +1512,7 @@ Return `"Load dependencies: `" + ", ".join(alias.name for alias in node.names) +
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 187
+### Line 189
 
 ```text
     if isinstance(node, ast.ImportFrom):
@@ -1504,7 +1520,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.ImportFrom)`. Within `explain_python`.
 
-### Line 188
+### Line 190
 
 ```text
         names = ", ".join(alias.name for alias in node.names)
@@ -1512,7 +1528,7 @@ Select the branch using `isinstance(node, ast.ImportFrom)`. Within `explain_pyth
 
 Set `names` from `", ".join(alias.name for alias in node.names)`. Within `explain_python`.
 
-### Line 189
+### Line 191
 
 ```text
         return f"Import `{names}` from `{'.' * node.level}{node.module or ''}`." + context
@@ -1520,7 +1536,7 @@ Set `names` from `", ".join(alias.name for alias in node.names)`. Within `explai
 
 Return `f"Import `{names}` from `{'.' * node.level}{node.module or ''}`." + context` to the caller. Within `explain_python`.
 
-### Line 190
+### Line 192
 
 ```text
     if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
@@ -1528,7 +1544,7 @@ Return `f"Import `{names}` from `{'.' * node.level}{node.module or ''}`." + cont
 
 Select the branch using `isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef))`. Within `explain_python`.
 
-### Line 191
+### Line 193
 
 ```text
         mode = "asynchronous " if isinstance(node, ast.AsyncFunctionDef) else ""
@@ -1536,26 +1552,10 @@ Select the branch using `isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef
 
 Set `mode` from `"asynchronous " if isinstance(node, ast.AsyncFunctionDef) else ""`. Within `explain_python`.
 
-### Line 192
-
-```text
-        return (
-```
-
-Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"with return type `{expression(node.returns)}`."` to the caller. Within `explain_python`.
-
-### Line 193
-
-```text
-            f"Define {mode}`{node.name}({expression(node.args)})` "
-```
-
-Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"with return type `{expression(node.returns)}`."` to the caller. Within `explain_python`.
-
 ### Line 194
 
 ```text
-            f"with return type `{expression(node.returns)}`."
+        return (
 ```
 
 Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"with return type `{expression(node.returns)}`."` to the caller. Within `explain_python`.
@@ -1563,12 +1563,28 @@ Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"wi
 ### Line 195
 
 ```text
+            f"Define {mode}`{node.name}({expression(node.args)})` "
+```
+
+Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"with return type `{expression(node.returns)}`."` to the caller. Within `explain_python`.
+
+### Line 196
+
+```text
+            f"with return type `{expression(node.returns)}`."
+```
+
+Return `f"Define {mode}`{node.name}({expression(node.args)})` "             f"with return type `{expression(node.returns)}`."` to the caller. Within `explain_python`.
+
+### Line 197
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 196
+### Line 198
 
 ```text
     if isinstance(node, ast.ClassDef):
@@ -1576,7 +1592,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.ClassDef)`. Within `explain_python`.
 
-### Line 197
+### Line 199
 
 ```text
         bases = ", ".join(expression(base) for base in node.bases) or "object"
@@ -1584,7 +1600,7 @@ Select the branch using `isinstance(node, ast.ClassDef)`. Within `explain_python
 
 Set `bases` from `", ".join(expression(base) for base in node.bases) or "object"`. Within `explain_python`.
 
-### Line 198
+### Line 200
 
 ```text
         return f"Define `{node.name}` with base contract `{bases}`."
@@ -1592,7 +1608,7 @@ Set `bases` from `", ".join(expression(base) for base in node.bases) or "object"
 
 Return `f"Define `{node.name}` with base contract `{bases}`."` to the caller. Within `explain_python`.
 
-### Line 199
+### Line 201
 
 ```text
     if isinstance(node, ast.Assign):
@@ -1600,7 +1616,7 @@ Return `f"Define `{node.name}` with base contract `{bases}`."` to the caller. Wi
 
 Select the branch using `isinstance(node, ast.Assign)`. Within `explain_python`.
 
-### Line 200
+### Line 202
 
 ```text
         targets = ", ".join(expression(target) for target in node.targets)
@@ -1608,7 +1624,7 @@ Select the branch using `isinstance(node, ast.Assign)`. Within `explain_python`.
 
 Set `targets` from `", ".join(expression(target) for target in node.targets)`. Within `explain_python`.
 
-### Line 201
+### Line 203
 
 ```text
         return f"Set `{targets}` from `{expression(node.value)}`." + context
@@ -1616,7 +1632,7 @@ Set `targets` from `", ".join(expression(target) for target in node.targets)`. W
 
 Return `f"Set `{targets}` from `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
 
-### Line 202
+### Line 204
 
 ```text
     if isinstance(node, ast.AnnAssign):
@@ -1624,26 +1640,10 @@ Return `f"Set `{targets}` from `{expression(node.value)}`." + context` to the ca
 
 Select the branch using `isinstance(node, ast.AnnAssign)`. Within `explain_python`.
 
-### Line 203
-
-```text
-        return (
-```
-
-Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "             f"with `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
-
-### Line 204
-
-```text
-            f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "
-```
-
-Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "             f"with `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
-
 ### Line 205
 
 ```text
-            f"with `{expression(node.value)}`." + context
+        return (
 ```
 
 Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "             f"with `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
@@ -1651,12 +1651,28 @@ Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}`
 ### Line 206
 
 ```text
+            f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "
+```
+
+Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "             f"with `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
+
+### Line 207
+
+```text
+            f"with `{expression(node.value)}`." + context
+```
+
+Return `f"Declare `{expression(node.target)}` as `{expression(node.annotation)}` "             f"with `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
+
+### Line 208
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 207
+### Line 209
 
 ```text
     if isinstance(node, ast.AugAssign):
@@ -1664,26 +1680,10 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.AugAssign)`. Within `explain_python`.
 
-### Line 208
-
-```text
-        return (
-```
-
-Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "             f"and `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
-
-### Line 209
-
-```text
-            f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "
-```
-
-Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "             f"and `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
-
 ### Line 210
 
 ```text
-            f"and `{expression(node.value)}`." + context
+        return (
 ```
 
 Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "             f"and `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
@@ -1691,12 +1691,28 @@ Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` " 
 ### Line 211
 
 ```text
+            f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "
+```
+
+Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "             f"and `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
+
+### Line 212
+
+```text
+            f"and `{expression(node.value)}`." + context
+```
+
+Return `f"Update `{expression(node.target)}` using `{type(node.op).__name__}` "             f"and `{expression(node.value)}`." + context` to the caller. Within `explain_python`.
+
+### Line 213
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 212
+### Line 214
 
 ```text
     if isinstance(node, ast.Return):
@@ -1704,7 +1720,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.Return)`. Within `explain_python`.
 
-### Line 213
+### Line 215
 
 ```text
         return f"Return `{expression(node.value)}` to the caller." + context
@@ -1712,7 +1728,7 @@ Select the branch using `isinstance(node, ast.Return)`. Within `explain_python`.
 
 Return `f"Return `{expression(node.value)}` to the caller." + context` to the caller. Within `explain_python`.
 
-### Line 214
+### Line 216
 
 ```text
     if isinstance(node, ast.Raise):
@@ -1720,26 +1736,10 @@ Return `f"Return `{expression(node.value)}` to the caller." + context` to the ca
 
 Select the branch using `isinstance(node, ast.Raise)`. Within `explain_python`.
 
-### Line 215
-
-```text
-        return (
-```
-
-Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve the failure rather than reporting success." + context` to the caller. Within `explain_python`.
-
-### Line 216
-
-```text
-            f"Stop this path with `{expression(node.exc)}`; "
-```
-
-Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve the failure rather than reporting success." + context` to the caller. Within `explain_python`.
-
 ### Line 217
 
 ```text
-            "preserve the failure rather than reporting success." + context
+        return (
 ```
 
 Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve the failure rather than reporting success." + context` to the caller. Within `explain_python`.
@@ -1747,12 +1747,28 @@ Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve 
 ### Line 218
 
 ```text
+            f"Stop this path with `{expression(node.exc)}`; "
+```
+
+Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve the failure rather than reporting success." + context` to the caller. Within `explain_python`.
+
+### Line 219
+
+```text
+            "preserve the failure rather than reporting success." + context
+```
+
+Return `f"Stop this path with `{expression(node.exc)}`; "             "preserve the failure rather than reporting success." + context` to the caller. Within `explain_python`.
+
+### Line 220
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 219
+### Line 221
 
 ```text
     if isinstance(node, ast.Assert):
@@ -1760,7 +1776,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.Assert)`. Within `explain_python`.
 
-### Line 220
+### Line 222
 
 ```text
         return f"Require `{expression(node.test)}`; a false result fails this assertion." + context
@@ -1768,7 +1784,7 @@ Select the branch using `isinstance(node, ast.Assert)`. Within `explain_python`.
 
 Return `f"Require `{expression(node.test)}`; a false result fails this assertion." + context` to the caller. Within `explain_python`.
 
-### Line 221
+### Line 223
 
 ```text
     if isinstance(node, ast.If):
@@ -1776,7 +1792,7 @@ Return `f"Require `{expression(node.test)}`; a false result fails this assertion
 
 Select the branch using `isinstance(node, ast.If)`. Within `explain_python`.
 
-### Line 222
+### Line 224
 
 ```text
         return f"Select the branch using `{expression(node.test)}`." + context
@@ -1784,7 +1800,7 @@ Select the branch using `isinstance(node, ast.If)`. Within `explain_python`.
 
 Return `f"Select the branch using `{expression(node.test)}`." + context` to the caller. Within `explain_python`.
 
-### Line 223
+### Line 225
 
 ```text
     if isinstance(node, (ast.For, ast.AsyncFor)):
@@ -1792,7 +1808,7 @@ Return `f"Select the branch using `{expression(node.test)}`." + context` to the 
 
 Select the branch using `isinstance(node, (ast.For, ast.AsyncFor))`. Within `explain_python`.
 
-### Line 224
+### Line 226
 
 ```text
         return f"Process each `{expression(node.target)}` from `{expression(node.iter)}`." + context
@@ -1800,7 +1816,7 @@ Select the branch using `isinstance(node, (ast.For, ast.AsyncFor))`. Within `exp
 
 Return `f"Process each `{expression(node.target)}` from `{expression(node.iter)}`." + context` to the caller. Within `explain_python`.
 
-### Line 225
+### Line 227
 
 ```text
     if isinstance(node, ast.While):
@@ -1808,7 +1824,7 @@ Return `f"Process each `{expression(node.target)}` from `{expression(node.iter)}
 
 Select the branch using `isinstance(node, ast.While)`. Within `explain_python`.
 
-### Line 226
+### Line 228
 
 ```text
         return f"Continue only while `{expression(node.test)}` remains true." + context
@@ -1816,7 +1832,7 @@ Select the branch using `isinstance(node, ast.While)`. Within `explain_python`.
 
 Return `f"Continue only while `{expression(node.test)}` remains true." + context` to the caller. Within `explain_python`.
 
-### Line 227
+### Line 229
 
 ```text
     if isinstance(node, (ast.With, ast.AsyncWith)):
@@ -1824,7 +1840,7 @@ Return `f"Continue only while `{expression(node.test)}` remains true." + context
 
 Select the branch using `isinstance(node, (ast.With, ast.AsyncWith))`. Within `explain_python`.
 
-### Line 228
+### Line 230
 
 ```text
         managers = ", ".join(expression(item.context_expr) for item in node.items)
@@ -1832,7 +1848,7 @@ Select the branch using `isinstance(node, (ast.With, ast.AsyncWith))`. Within `e
 
 Set `managers` from `", ".join(expression(item.context_expr) for item in node.items)`. Within `explain_python`.
 
-### Line 229
+### Line 231
 
 ```text
         return f"Enter resource context `{managers}` and run its cleanup on exit." + context
@@ -1840,7 +1856,7 @@ Set `managers` from `", ".join(expression(item.context_expr) for item in node.it
 
 Return `f"Enter resource context `{managers}` and run its cleanup on exit." + context` to the caller. Within `explain_python`.
 
-### Line 230
+### Line 232
 
 ```text
     if isinstance(node, ast.Try):
@@ -1848,7 +1864,7 @@ Return `f"Enter resource context `{managers}` and run its cleanup on exit." + co
 
 Select the branch using `isinstance(node, ast.Try)`. Within `explain_python`.
 
-### Line 231
+### Line 233
 
 ```text
         return "Enter a protected operation with explicit exception or cleanup handling." + context
@@ -1856,7 +1872,7 @@ Select the branch using `isinstance(node, ast.Try)`. Within `explain_python`.
 
 Return `"Enter a protected operation with explicit exception or cleanup handling." + context` to the caller. Within `explain_python`.
 
-### Line 232
+### Line 234
 
 ```text
     if isinstance(node, ast.ExceptHandler):
@@ -1864,7 +1880,7 @@ Return `"Enter a protected operation with explicit exception or cleanup handling
 
 Select the branch using `isinstance(node, ast.ExceptHandler)`. Within `explain_python`.
 
-### Line 233
+### Line 235
 
 ```text
         return f"Handle `{expression(node.type)}` failures in the bounded recovery path." + context
@@ -1872,7 +1888,7 @@ Select the branch using `isinstance(node, ast.ExceptHandler)`. Within `explain_p
 
 Return `f"Handle `{expression(node.type)}` failures in the bounded recovery path." + context` to the caller. Within `explain_python`.
 
-### Line 234
+### Line 236
 
 ```text
     if isinstance(node, ast.Expr):
@@ -1880,26 +1896,10 @@ Return `f"Handle `{expression(node.type)}` failures in the bounded recovery path
 
 Select the branch using `isinstance(node, ast.Expr)`. Within `explain_python`.
 
-### Line 235
-
-```text
-        return (
-```
-
-Return `f"Evaluate `{expression(node.value)}` for its documented operation or side effect."             + context` to the caller. Within `explain_python`.
-
-### Line 236
-
-```text
-            f"Evaluate `{expression(node.value)}` for its documented operation or side effect."
-```
-
-Return `f"Evaluate `{expression(node.value)}` for its documented operation or side effect."             + context` to the caller. Within `explain_python`.
-
 ### Line 237
 
 ```text
-            + context
+        return (
 ```
 
 Return `f"Evaluate `{expression(node.value)}` for its documented operation or side effect."             + context` to the caller. Within `explain_python`.
@@ -1907,12 +1907,28 @@ Return `f"Evaluate `{expression(node.value)}` for its documented operation or si
 ### Line 238
 
 ```text
+            f"Evaluate `{expression(node.value)}` for its documented operation or side effect."
+```
+
+Return `f"Evaluate `{expression(node.value)}` for its documented operation or side effect."             + context` to the caller. Within `explain_python`.
+
+### Line 239
+
+```text
+            + context
+```
+
+Return `f"Evaluate `{expression(node.value)}` for its documented operation or side effect."             + context` to the caller. Within `explain_python`.
+
+### Line 240
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 239
+### Line 241
 
 ```text
     if isinstance(node, ast.Delete):
@@ -1920,7 +1936,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Select the branch using `isinstance(node, ast.Delete)`. Within `explain_python`.
 
-### Line 240
+### Line 242
 
 ```text
         return "Remove the named reference or container member explicitly." + context
@@ -1928,7 +1944,7 @@ Select the branch using `isinstance(node, ast.Delete)`. Within `explain_python`.
 
 Return `"Remove the named reference or container member explicitly." + context` to the caller. Within `explain_python`.
 
-### Line 241
+### Line 243
 
 ```text
     if isinstance(node, ast.Break):
@@ -1936,7 +1952,7 @@ Return `"Remove the named reference or container member explicitly." + context` 
 
 Select the branch using `isinstance(node, ast.Break)`. Within `explain_python`.
 
-### Line 242
+### Line 244
 
 ```text
         return "Stop this loop when its completion or bound has been reached." + context
@@ -1944,7 +1960,7 @@ Select the branch using `isinstance(node, ast.Break)`. Within `explain_python`.
 
 Return `"Stop this loop when its completion or bound has been reached." + context` to the caller. Within `explain_python`.
 
-### Line 243
+### Line 245
 
 ```text
     if isinstance(node, ast.Continue):
@@ -1952,7 +1968,7 @@ Return `"Stop this loop when its completion or bound has been reached." + contex
 
 Select the branch using `isinstance(node, ast.Continue)`. Within `explain_python`.
 
-### Line 244
+### Line 246
 
 ```text
         return "Move to the next loop item without running the remaining body." + context
@@ -1960,7 +1976,7 @@ Select the branch using `isinstance(node, ast.Continue)`. Within `explain_python
 
 Return `"Move to the next loop item without running the remaining body." + context` to the caller. Within `explain_python`.
 
-### Line 245
+### Line 247
 
 ```text
     if isinstance(node, ast.Pass):
@@ -1968,26 +1984,10 @@ Return `"Move to the next loop item without running the remaining body." + conte
 
 Select the branch using `isinstance(node, ast.Pass)`. Within `explain_python`.
 
-### Line 246
-
-```text
-        return (
-```
-
-Return `"Leave this intentionally empty definition or branch without additional behavior."             + context` to the caller. Within `explain_python`.
-
-### Line 247
-
-```text
-            "Leave this intentionally empty definition or branch without additional behavior."
-```
-
-Return `"Leave this intentionally empty definition or branch without additional behavior."             + context` to the caller. Within `explain_python`.
-
 ### Line 248
 
 ```text
-            + context
+        return (
 ```
 
 Return `"Leave this intentionally empty definition or branch without additional behavior."             + context` to the caller. Within `explain_python`.
@@ -1995,12 +1995,28 @@ Return `"Leave this intentionally empty definition or branch without additional 
 ### Line 249
 
 ```text
+            "Leave this intentionally empty definition or branch without additional behavior."
+```
+
+Return `"Leave this intentionally empty definition or branch without additional behavior."             + context` to the caller. Within `explain_python`.
+
+### Line 250
+
+```text
+            + context
+```
+
+Return `"Leave this intentionally empty definition or branch without additional behavior."             + context` to the caller. Within `explain_python`.
+
+### Line 251
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_python`.
 
-### Line 250
+### Line 252
 
 ```text
     return f"Complete `{type(node).__name__}` syntax in the surrounding operation." + context
@@ -2008,23 +2024,23 @@ Close the multi-line expression for the surrounding statement. Within `explain_p
 
 Return `f"Complete `{type(node).__name__}` syntax in the surrounding operation." + context` to the caller. Within `explain_python`.
 
-### Line 251
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
-### Line 252
-
-```text
-
-```
-
-Separate logical steps without changing execution.
-
 ### Line 253
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 254
+
+```text
+
+```
+
+Separate logical steps without changing execution.
+
+### Line 255
 
 ```text
 def explain_config(path: Path, line: str, context: str) -> tuple[str, str]:
@@ -2032,7 +2048,7 @@ def explain_config(path: Path, line: str, context: str) -> tuple[str, str]:
 
 Define `explain_config(path: Path, line: str, context: str)` with return type `tuple&#91;str, str&#93;`.
 
-### Line 254
+### Line 256
 
 ```text
     """Explain configuration in terms of the owning file and active section/key."""
@@ -2040,7 +2056,7 @@ Define `explain_config(path: Path, line: str, context: str)` with return type `t
 
 Document the purpose and behavior of `explain_config`.
 
-### Line 255
+### Line 257
 
 ```text
     stripped = line.strip()
@@ -2048,7 +2064,7 @@ Document the purpose and behavior of `explain_config`.
 
 Set `stripped` from `line.strip()`. Within `explain_config`.
 
-### Line 256
+### Line 258
 
 ```text
     if not stripped:
@@ -2056,7 +2072,7 @@ Set `stripped` from `line.strip()`. Within `explain_config`.
 
 Select the branch using `not stripped`. Within `explain_config`.
 
-### Line 257
+### Line 259
 
 ```text
         return "Separate configuration groups without changing their values.", context
@@ -2064,7 +2080,7 @@ Select the branch using `not stripped`. Within `explain_config`.
 
 Return `"Separate configuration groups without changing their values.", context` to the caller. Within `explain_config`.
 
-### Line 258
+### Line 260
 
 ```text
     if stripped.startswith(("#", "--")):
@@ -2072,7 +2088,7 @@ Return `"Separate configuration groups without changing their values.", context`
 
 Select the branch using `stripped.startswith(("#", "--"))`. Within `explain_config`.
 
-### Line 259
+### Line 261
 
 ```text
         return "Document configuration intent: " + stripped.lstrip("#- "), context
@@ -2080,7 +2096,7 @@ Select the branch using `stripped.startswith(("#", "--"))`. Within `explain_conf
 
 Return `"Document configuration intent: " + stripped.lstrip("#- "), context` to the caller. Within `explain_config`.
 
-### Line 260
+### Line 262
 
 ```text
     if path.suffix == ".toml":
@@ -2088,7 +2104,7 @@ Return `"Document configuration intent: " + stripped.lstrip("#- "), context` to 
 
 Select the branch using `path.suffix == ".toml"`. Within `explain_config`.
 
-### Line 261
+### Line 263
 
 ```text
         if stripped.startswith("["):
@@ -2096,7 +2112,7 @@ Select the branch using `path.suffix == ".toml"`. Within `explain_config`.
 
 Select the branch using `stripped.startswith("&#91;")`. Within `explain_config`.
 
-### Line 262
+### Line 264
 
 ```text
             return f"Select the `{stripped.strip('[]')}` configuration table.", stripped.strip("[]")
@@ -2104,7 +2120,7 @@ Select the branch using `stripped.startswith("&#91;")`. Within `explain_config`.
 
 Return `f"Select the `{stripped.strip('&#91;&#93;')}` configuration table.", stripped.strip("&#91;&#93;")` to the caller. Within `explain_config`.
 
-### Line 263
+### Line 265
 
 ```text
         if "=" in stripped:
@@ -2112,7 +2128,7 @@ Return `f"Select the `{stripped.strip('&#91;&#93;')}` configuration table.", str
 
 Select the branch using `"=" in stripped`. Within `explain_config`.
 
-### Line 264
+### Line 266
 
 ```text
             key, _, value = stripped.partition("=")
@@ -2120,7 +2136,7 @@ Select the branch using `"=" in stripped`. Within `explain_config`.
 
 Set `key, _, value` from `stripped.partition("=")`. Within `explain_config`.
 
-### Line 265
+### Line 267
 
 ```text
             return f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.", context
@@ -2128,7 +2144,7 @@ Set `key, _, value` from `stripped.partition("=")`. Within `explain_config`.
 
 Return `f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.", context` to the caller. Within `explain_config`.
 
-### Line 266
+### Line 268
 
 ```text
     if path.suffix in {".yaml", ".yml"}:
@@ -2136,7 +2152,7 @@ Return `f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.", c
 
 Select the branch using `path.suffix in {".yaml", ".yml"}`. Within `explain_config`.
 
-### Line 267
+### Line 269
 
 ```text
         if ":" in stripped:
@@ -2144,7 +2160,7 @@ Select the branch using `path.suffix in {".yaml", ".yml"}`. Within `explain_conf
 
 Select the branch using `":" in stripped`. Within `explain_config`.
 
-### Line 268
+### Line 270
 
 ```text
             key, _, value = stripped.partition(":")
@@ -2152,7 +2168,7 @@ Select the branch using `":" in stripped`. Within `explain_config`.
 
 Set `key, _, value` from `stripped.partition(":")`. Within `explain_config`.
 
-### Line 269
+### Line 271
 
 ```text
             if value.strip():
@@ -2160,7 +2176,7 @@ Set `key, _, value` from `stripped.partition(":")`. Within `explain_config`.
 
 Select the branch using `value.strip()`. Within `explain_config`.
 
-### Line 270
+### Line 272
 
 ```text
                 return (
@@ -2168,7 +2184,7 @@ Select the branch using `value.strip()`. Within `explain_config`.
 
 Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.",                     context,                 )` to the caller. Within `explain_config`.
 
-### Line 271
+### Line 273
 
 ```text
                     f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.",
@@ -2176,7 +2192,7 @@ Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{co
 
 Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.",                     context,                 )` to the caller. Within `explain_config`.
 
-### Line 272
+### Line 274
 
 ```text
                     context,
@@ -2184,7 +2200,7 @@ Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{co
 
 Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{context or 'root'}`.",                     context,                 )` to the caller. Within `explain_config`.
 
-### Line 273
+### Line 275
 
 ```text
                 )
@@ -2192,7 +2208,7 @@ Return `(                     f"Set `{key.strip()}` to `{value.strip()}` in `{co
 
 Close the multi-line expression for the surrounding statement. Within `explain_config`.
 
-### Line 274
+### Line 276
 
 ```text
             return f"Begin the `{key.strip()}` configuration group.", key.strip()
@@ -2200,7 +2216,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_c
 
 Return `f"Begin the `{key.strip()}` configuration group.", key.strip()` to the caller. Within `explain_config`.
 
-### Line 275
+### Line 277
 
 ```text
         if stripped.startswith("-"):
@@ -2208,7 +2224,7 @@ Return `f"Begin the `{key.strip()}` configuration group.", key.strip()` to the c
 
 Select the branch using `stripped.startswith("-")`. Within `explain_config`.
 
-### Line 276
+### Line 278
 
 ```text
             return f"Add `{stripped[1:].strip()}` to the active `{context}` sequence.", context
@@ -2216,7 +2232,7 @@ Select the branch using `stripped.startswith("-")`. Within `explain_config`.
 
 Return `f"Add `{stripped&#91;1:&#93;.strip()}` to the active `{context}` sequence.", context` to the caller. Within `explain_config`.
 
-### Line 277
+### Line 279
 
 ```text
     if path.suffix == ".sql":
@@ -2224,26 +2240,10 @@ Return `f"Add `{stripped&#91;1:&#93;.strip()}` to the active `{context}` sequenc
 
 Select the branch using `path.suffix == ".sql"`. Within `explain_config`.
 
-### Line 278
-
-```text
-        return (
-```
-
-Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
-
-### Line 279
-
-```text
-            f"Execute database syntax `{stripped}`; "
-```
-
-Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
-
 ### Line 280
 
 ```text
-            "surrounding statements identify the affected resource.",
+        return (
 ```
 
 Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
@@ -2251,7 +2251,7 @@ Return `(             f"Execute database syntax `{stripped}`; "             "sur
 ### Line 281
 
 ```text
-            context,
+            f"Execute database syntax `{stripped}`; "
 ```
 
 Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
@@ -2259,12 +2259,28 @@ Return `(             f"Execute database syntax `{stripped}`; "             "sur
 ### Line 282
 
 ```text
+            "surrounding statements identify the affected resource.",
+```
+
+Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
+
+### Line 283
+
+```text
+            context,
+```
+
+Return `(             f"Execute database syntax `{stripped}`; "             "surrounding statements identify the affected resource.",             context,         )` to the caller. Within `explain_config`.
+
+### Line 284
+
+```text
         )
 ```
 
 Close the multi-line expression for the surrounding statement. Within `explain_config`.
 
-### Line 283
+### Line 285
 
 ```text
     if path.suffix == ".xml":
@@ -2272,7 +2288,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_c
 
 Select the branch using `path.suffix == ".xml"`. Within `explain_config`.
 
-### Line 284
+### Line 286
 
 ```text
         match = re.fullmatch(r"<([\w.-]+)>(.*?)</\1>", stripped)
@@ -2280,7 +2296,7 @@ Select the branch using `path.suffix == ".xml"`. Within `explain_config`.
 
 Set `match` from `re.fullmatch(r"<(&#91;\w.-&#93;+)>(.*?)</\1>", stripped)`. Within `explain_config`.
 
-### Line 285
+### Line 287
 
 ```text
         if match:
@@ -2288,7 +2304,7 @@ Set `match` from `re.fullmatch(r"<(&#91;\w.-&#93;+)>(.*?)</\1>", stripped)`. Wit
 
 Select the branch using `match`. Within `explain_config`.
 
-### Line 286
+### Line 288
 
 ```text
             return f"Set XML option `{match[1]}` to `{match[2]}`.", context
@@ -2296,7 +2312,7 @@ Select the branch using `match`. Within `explain_config`.
 
 Return `f"Set XML option `{match&#91;1&#93;}` to `{match&#91;2&#93;}`.", context` to the caller. Within `explain_config`.
 
-### Line 287
+### Line 289
 
 ```text
         return f"Define XML configuration structure `{stripped}` for this service.", context
@@ -2304,7 +2320,7 @@ Return `f"Set XML option `{match&#91;1&#93;}` to `{match&#91;2&#93;}`.", context
 
 Return `f"Define XML configuration structure `{stripped}` for this service.", context` to the caller. Within `explain_config`.
 
-### Line 288
+### Line 290
 
 ```text
     if path.suffix == ".json":
@@ -2312,7 +2328,7 @@ Return `f"Define XML configuration structure `{stripped}` for this service.", co
 
 Select the branch using `path.suffix == ".json"`. Within `explain_config`.
 
-### Line 289
+### Line 291
 
 ```text
         if ":" in stripped:
@@ -2320,7 +2336,7 @@ Select the branch using `path.suffix == ".json"`. Within `explain_config`.
 
 Select the branch using `":" in stripped`. Within `explain_config`.
 
-### Line 290
+### Line 292
 
 ```text
             key, _, value = stripped.partition(":")
@@ -2328,7 +2344,7 @@ Select the branch using `":" in stripped`. Within `explain_config`.
 
 Set `key, _, value` from `stripped.partition(":")`. Within `explain_config`.
 
-### Line 291
+### Line 293
 
 ```text
             return (
@@ -2336,7 +2352,7 @@ Set `key, _, value` from `stripped.partition(":")`. Within `explain_config`.
 
 Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "                 f"`{value.strip().rstrip(',')}` in the integration payload.",                 context,             )` to the caller. Within `explain_config`.
 
-### Line 292
+### Line 294
 
 ```text
                 f"Encode field `{key.strip().strip(chr(34))}` as "
@@ -2344,7 +2360,7 @@ Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "    
 
 Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "                 f"`{value.strip().rstrip(',')}` in the integration payload.",                 context,             )` to the caller. Within `explain_config`.
 
-### Line 293
+### Line 295
 
 ```text
                 f"`{value.strip().rstrip(',')}` in the integration payload.",
@@ -2352,7 +2368,7 @@ Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "    
 
 Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "                 f"`{value.strip().rstrip(',')}` in the integration payload.",                 context,             )` to the caller. Within `explain_config`.
 
-### Line 294
+### Line 296
 
 ```text
                 context,
@@ -2360,7 +2376,7 @@ Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "    
 
 Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "                 f"`{value.strip().rstrip(',')}` in the integration payload.",                 context,             )` to the caller. Within `explain_config`.
 
-### Line 295
+### Line 297
 
 ```text
             )
@@ -2368,7 +2384,7 @@ Return `(                 f"Encode field `{key.strip().strip(chr(34))}` as "    
 
 Close the multi-line expression for the surrounding statement. Within `explain_config`.
 
-### Line 296
+### Line 298
 
 ```text
         return "Complete the JSON array/object structure consumed by the integration.", context
@@ -2376,23 +2392,55 @@ Close the multi-line expression for the surrounding statement. Within `explain_c
 
 Return `"Complete the JSON array/object structure consumed by the integration.", context` to the caller. Within `explain_config`.
 
-### Line 297
-
-```text
-    if path.name in {".gitignore", ".dockerignore"}:
-```
-
-Select the branch using `path.name in {".gitignore", ".dockerignore"}`. Within `explain_config`.
-
-### Line 298
-
-```text
-        owner = "version control" if path.name == ".gitignore" else "the container build context"
-```
-
-Set `owner` from `"version control" if path.name == ".gitignore" else "the container build context"`. Within `explain_config`.
-
 ### Line 299
+
+```text
+    if path.name in {".gitignore", ".dockerignore", ".graphifyignore"}:
+```
+
+Select the branch using `path.name in {".gitignore", ".dockerignore", ".graphifyignore"}`. Within `explain_config`.
+
+### Line 300
+
+```text
+        owner = {
+```
+
+Set `owner` from `{             ".gitignore": "version control",             ".dockerignore": "the container build context",             ".graphifyignore": "the Graphify corpus",         }&#91;path.name&#93;`. Within `explain_config`.
+
+### Line 301
+
+```text
+            ".gitignore": "version control",
+```
+
+Set `owner` from `{             ".gitignore": "version control",             ".dockerignore": "the container build context",             ".graphifyignore": "the Graphify corpus",         }&#91;path.name&#93;`. Within `explain_config`.
+
+### Line 302
+
+```text
+            ".dockerignore": "the container build context",
+```
+
+Set `owner` from `{             ".gitignore": "version control",             ".dockerignore": "the container build context",             ".graphifyignore": "the Graphify corpus",         }&#91;path.name&#93;`. Within `explain_config`.
+
+### Line 303
+
+```text
+            ".graphifyignore": "the Graphify corpus",
+```
+
+Set `owner` from `{             ".gitignore": "version control",             ".dockerignore": "the container build context",             ".graphifyignore": "the Graphify corpus",         }&#91;path.name&#93;`. Within `explain_config`.
+
+### Line 304
+
+```text
+        }[path.name]
+```
+
+Close the multi-line expression for the surrounding statement. Within `explain_config`.
+
+### Line 305
 
 ```text
         return f"Exclude paths matching `{stripped}` from {owner}.", context
@@ -2400,7 +2448,7 @@ Set `owner` from `"version control" if path.name == ".gitignore" else "the conta
 
 Return `f"Exclude paths matching `{stripped}` from {owner}.", context` to the caller. Within `explain_config`.
 
-### Line 300
+### Line 306
 
 ```text
     if path.name == ".python-version":
@@ -2408,7 +2456,7 @@ Return `f"Exclude paths matching `{stripped}` from {owner}.", context` to the ca
 
 Select the branch using `path.name == ".python-version"`. Within `explain_config`.
 
-### Line 301
+### Line 307
 
 ```text
         return f"Select Python `{stripped}` for the project environment.", context
@@ -2416,7 +2464,7 @@ Select the branch using `path.name == ".python-version"`. Within `explain_config
 
 Return `f"Select Python `{stripped}` for the project environment.", context` to the caller. Within `explain_config`.
 
-### Line 302
+### Line 308
 
 ```text
     if path.name == "CODEOWNERS":
@@ -2424,7 +2472,7 @@ Return `f"Select Python `{stripped}` for the project environment.", context` to 
 
 Select the branch using `path.name == "CODEOWNERS"`. Within `explain_config`.
 
-### Line 303
+### Line 309
 
 ```text
         return f"Assign review ownership using the GitHub rule `{stripped}`.", context
@@ -2432,7 +2480,7 @@ Select the branch using `path.name == "CODEOWNERS"`. Within `explain_config`.
 
 Return `f"Assign review ownership using the GitHub rule `{stripped}`.", context` to the caller. Within `explain_config`.
 
-### Line 304
+### Line 310
 
 ```text
     if path.name == "Dockerfile":
@@ -2440,7 +2488,7 @@ Return `f"Assign review ownership using the GitHub rule `{stripped}`.", context`
 
 Select the branch using `path.name == "Dockerfile"`. Within `explain_config`.
 
-### Line 305
+### Line 311
 
 ```text
         instruction, _, arguments = stripped.partition(" ")
@@ -2448,7 +2496,7 @@ Select the branch using `path.name == "Dockerfile"`. Within `explain_config`.
 
 Set `instruction, _, arguments` from `stripped.partition(" ")`. Within `explain_config`.
 
-### Line 306
+### Line 312
 
 ```text
         return f"Apply container build instruction `{instruction}` with `{arguments}`.", context
@@ -2456,7 +2504,7 @@ Set `instruction, _, arguments` from `stripped.partition(" ")`. Within `explain_
 
 Return `f"Apply container build instruction `{instruction}` with `{arguments}`.", context` to the caller. Within `explain_config`.
 
-### Line 307
+### Line 313
 
 ```text
     if path.suffix == ".sh" or path.name == "Makefile":
@@ -2464,7 +2512,7 @@ Return `f"Apply container build instruction `{instruction}` with `{arguments}`."
 
 Select the branch using `path.suffix == ".sh" or path.name == "Makefile"`. Within `explain_config`.
 
-### Line 308
+### Line 314
 
 ```text
         return (
@@ -2472,7 +2520,7 @@ Select the branch using `path.suffix == ".sh" or path.name == "Makefile"`. Withi
 
 Return `(             f"Run workflow step `{stripped}`; failures remain visible to the caller.",             context,         )` to the caller. Within `explain_config`.
 
-### Line 309
+### Line 315
 
 ```text
             f"Run workflow step `{stripped}`; failures remain visible to the caller.",
@@ -2480,7 +2528,7 @@ Return `(             f"Run workflow step `{stripped}`; failures remain visible 
 
 Return `(             f"Run workflow step `{stripped}`; failures remain visible to the caller.",             context,         )` to the caller. Within `explain_config`.
 
-### Line 310
+### Line 316
 
 ```text
             context,
@@ -2488,7 +2536,7 @@ Return `(             f"Run workflow step `{stripped}`; failures remain visible 
 
 Return `(             f"Run workflow step `{stripped}`; failures remain visible to the caller.",             context,         )` to the caller. Within `explain_config`.
 
-### Line 311
+### Line 317
 
 ```text
         )
@@ -2496,7 +2544,7 @@ Return `(             f"Run workflow step `{stripped}`; failures remain visible 
 
 Close the multi-line expression for the surrounding statement. Within `explain_config`.
 
-### Line 312
+### Line 318
 
 ```text
     return f"Continue the `{context or path.name}` configuration expression `{stripped}`.", context
@@ -2504,7 +2552,7 @@ Close the multi-line expression for the surrounding statement. Within `explain_c
 
 Return `f"Continue the `{context or path.name}` configuration expression `{stripped}`.", context` to the caller. Within `explain_config`.
 
-### Line 313
+### Line 319
 
 ```text
 
@@ -2512,7 +2560,7 @@ Return `f"Continue the `{context or path.name}` configuration expression `{strip
 
 Separate logical steps without changing execution.
 
-### Line 314
+### Line 320
 
 ```text
 
@@ -2520,7 +2568,7 @@ Separate logical steps without changing execution.
 
 Separate logical steps without changing execution.
 
-### Line 315
+### Line 321
 
 ```text
 def render(path: Path) -> tuple[str, dict[str, object]]:
@@ -2528,7 +2576,7 @@ def render(path: Path) -> tuple[str, dict[str, object]]:
 
 Define `render(path: Path)` with return type `tuple&#91;str, dict&#91;str, object&#93;&#93;`.
 
-### Line 316
+### Line 322
 
 ```text
     """Render source and explanations without altering the source itself."""
@@ -2536,7 +2584,7 @@ Define `render(path: Path)` with return type `tuple&#91;str, dict&#91;str, objec
 
 Document the purpose and behavior of `render`.
 
-### Line 317
+### Line 323
 
 ```text
     data = path.read_bytes()
@@ -2544,7 +2592,7 @@ Document the purpose and behavior of `render`.
 
 Set `data` from `path.read_bytes()`. Within `render`.
 
-### Line 318
+### Line 324
 
 ```text
     text = data.decode("utf-8")
@@ -2552,7 +2600,7 @@ Set `data` from `path.read_bytes()`. Within `render`.
 
 Set `text` from `data.decode("utf-8")`. Within `render`.
 
-### Line 319
+### Line 325
 
 ```text
     relative = path.relative_to(ROOT).as_posix()
@@ -2560,7 +2608,7 @@ Set `text` from `data.decode("utf-8")`. Within `render`.
 
 Set `relative` from `path.relative_to(ROOT).as_posix()`. Within `render`.
 
-### Line 320
+### Line 326
 
 ```text
     sha = digest(data)
@@ -2568,7 +2616,7 @@ Set `relative` from `path.relative_to(ROOT).as_posix()`. Within `render`.
 
 Set `sha` from `digest(data)`. Within `render`.
 
-### Line 321
+### Line 327
 
 ```text
     intent = MODULE_INTENT.get(path.stem, "the behavior defined by this source file")
@@ -2576,7 +2624,7 @@ Set `sha` from `digest(data)`. Within `render`.
 
 Set `intent` from `MODULE_INTENT.get(path.stem, "the behavior defined by this source file")`. Within `render`.
 
-### Line 322
+### Line 328
 
 ```text
     lines = text.splitlines()
@@ -2584,7 +2632,7 @@ Set `intent` from `MODULE_INTENT.get(path.stem, "the behavior defined by this so
 
 Set `lines` from `text.splitlines()`. Within `render`.
 
-### Line 323
+### Line 329
 
 ```text
     title = f"# `{relative}`\n\nGenerated; edit the source or generator, then regenerate.\n\n"
@@ -2592,7 +2640,7 @@ Set `lines` from `text.splitlines()`. Within `render`.
 
 Set `title` from `f"# `{relative}`\n\nGenerated; edit the source or generator, then regenerate.\n\n"`. Within `render`.
 
-### Line 324
+### Line 330
 
 ```text
     title += f"Purpose: {intent}.\n\nSHA-256: `{sha}` · {len(lines)} source lines.\n\n"
@@ -2600,7 +2648,7 @@ Set `title` from `f"# `{relative}`\n\nGenerated; edit the source or generator, t
 
 Update `title` using `Add` and `f"Purpose: {intent}.\n\nSHA-256: `{sha}` · {len(lines)} source lines.\n\n"`. Within `render`.
 
-### Line 325
+### Line 331
 
 ```text
     depth = len(Path(relative).parts)
@@ -2608,7 +2656,7 @@ Update `title` using `Add` and `f"Purpose: {intent}.\n\nSHA-256: `{sha}` · {len
 
 Set `depth` from `len(Path(relative).parts)`. Within `render`.
 
-### Line 326
+### Line 332
 
 ```text
     title += (
@@ -2616,7 +2664,7 @@ Set `depth` from `len(Path(relative).parts)`. Within `render`.
 
 Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relative}) · "         f"&#91;Walkthrough index&#93;({'../' * (depth - 1)}index.md)\n\n"`. Within `render`.
 
-### Line 327
+### Line 333
 
 ```text
         f"[Source]({'../' * (depth + 1)}{relative}) · "
@@ -2624,7 +2672,7 @@ Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relativ
 
 Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relative}) · "         f"&#91;Walkthrough index&#93;({'../' * (depth - 1)}index.md)\n\n"`. Within `render`.
 
-### Line 328
+### Line 334
 
 ```text
         f"[Walkthrough index]({'../' * (depth - 1)}index.md)\n\n"
@@ -2632,7 +2680,7 @@ Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relativ
 
 Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relative}) · "         f"&#91;Walkthrough index&#93;({'../' * (depth - 1)}index.md)\n\n"`. Within `render`.
 
-### Line 329
+### Line 335
 
 ```text
     )
@@ -2640,7 +2688,7 @@ Update `title` using `Add` and `f"&#91;Source&#93;({'../' * (depth + 1)}{relativ
 
 Close the multi-line expression for the surrounding statement. Within `render`.
 
-### Line 330
+### Line 336
 
 ```text
     rendered = [title]
@@ -2648,7 +2696,7 @@ Close the multi-line expression for the surrounding statement. Within `render`.
 
 Set `rendered` from `&#91;title&#93;`. Within `render`.
 
-### Line 331
+### Line 337
 
 ```text
     nodes, docstrings = python_context(text) if path.suffix == ".py" else ([], {})
@@ -2656,7 +2704,7 @@ Set `rendered` from `&#91;title&#93;`. Within `render`.
 
 Set `nodes, docstrings` from `python_context(text) if path.suffix == ".py" else (&#91;&#93;, {})`. Within `render`.
 
-### Line 332
+### Line 338
 
 ```text
     context = ""
@@ -2664,7 +2712,7 @@ Set `nodes, docstrings` from `python_context(text) if path.suffix == ".py" else 
 
 Set `context` from `""`. Within `render`.
 
-### Line 333
+### Line 339
 
 ```text
     for number, line in enumerate(lines, 1):
@@ -2672,7 +2720,7 @@ Set `context` from `""`. Within `render`.
 
 Process each `number, line` from `enumerate(lines, 1)`. Within `render`.
 
-### Line 334
+### Line 340
 
 ```text
         if path.suffix == ".py":
@@ -2680,7 +2728,7 @@ Process each `number, line` from `enumerate(lines, 1)`. Within `render`.
 
 Select the branch using `path.suffix == ".py"`. Within `render`.
 
-### Line 335
+### Line 341
 
 ```text
             explanation = explain_python(line, number, nodes, docstrings)
@@ -2688,7 +2736,7 @@ Select the branch using `path.suffix == ".py"`. Within `render`.
 
 Set `explanation` from `explain_python(line, number, nodes, docstrings)`. Within `render`.
 
-### Line 336
+### Line 342
 
 ```text
         else:
@@ -2696,7 +2744,7 @@ Set `explanation` from `explain_python(line, number, nodes, docstrings)`. Within
 
 Select the branch using `path.suffix == ".py"`. Within `render`.
 
-### Line 337
+### Line 343
 
 ```text
             explanation, context = explain_config(path, line, context)
@@ -2704,7 +2752,7 @@ Select the branch using `path.suffix == ".py"`. Within `render`.
 
 Set `explanation, context` from `explain_config(path, line, context)`. Within `render`.
 
-### Line 338
+### Line 344
 
 ```text
         explanation = explanation.replace("[", "&#91;").replace("]", "&#93;")
@@ -2712,7 +2760,7 @@ Set `explanation, context` from `explain_config(path, line, context)`. Within `r
 
 Set `explanation` from `explanation.replace("&#91;", "&#91;").replace("&#93;", "&#93;")`. Within `render`.
 
-### Line 339
+### Line 345
 
 ```text
         rendered.append(f"### Line {number}\n\n")
@@ -2720,7 +2768,7 @@ Set `explanation` from `explanation.replace("&#91;", "&#91;").replace("&#93;", "
 
 Evaluate `rendered.append(f"### Line {number}\n\n")` for its documented operation or side effect. Within `render`.
 
-### Line 340
+### Line 346
 
 ```text
         fence = "`" * max(3, max((len(value) for value in re.findall(r"`+", line)), default=0) + 1)
@@ -2728,7 +2776,7 @@ Evaluate `rendered.append(f"### Line {number}\n\n")` for its documented operatio
 
 Set `fence` from `"`" * max(3, max((len(value) for value in re.findall(r"`+", line)), default=0) + 1)`. Within `render`.
 
-### Line 341
+### Line 347
 
 ```text
         rendered.append(f"{fence}text\n{line}\n{fence}\n\n{explanation}\n\n")
@@ -2736,7 +2784,7 @@ Set `fence` from `"`" * max(3, max((len(value) for value in re.findall(r"`+", li
 
 Evaluate `rendered.append(f"{fence}text\n{line}\n{fence}\n\n{explanation}\n\n")` for its documented operation or side effect. Within `render`.
 
-### Line 342
+### Line 348
 
 ```text
     return "".join(rendered).rstrip() + "\n", {
@@ -2744,7 +2792,7 @@ Evaluate `rendered.append(f"{fence}text\n{line}\n{fence}\n\n{explanation}\n\n")`
 
 Return `"".join(rendered).rstrip() + "\n", {         "source": relative,         "sha256": sha,         "lines": len(lines),     }` to the caller. Within `render`.
 
-### Line 343
+### Line 349
 
 ```text
         "source": relative,
@@ -2752,7 +2800,7 @@ Return `"".join(rendered).rstrip() + "\n", {         "source": relative,        
 
 Return `"".join(rendered).rstrip() + "\n", {         "source": relative,         "sha256": sha,         "lines": len(lines),     }` to the caller. Within `render`.
 
-### Line 344
+### Line 350
 
 ```text
         "sha256": sha,
@@ -2760,7 +2808,7 @@ Return `"".join(rendered).rstrip() + "\n", {         "source": relative,        
 
 Return `"".join(rendered).rstrip() + "\n", {         "source": relative,         "sha256": sha,         "lines": len(lines),     }` to the caller. Within `render`.
 
-### Line 345
+### Line 351
 
 ```text
         "lines": len(lines),
@@ -2768,7 +2816,7 @@ Return `"".join(rendered).rstrip() + "\n", {         "source": relative,        
 
 Return `"".join(rendered).rstrip() + "\n", {         "source": relative,         "sha256": sha,         "lines": len(lines),     }` to the caller. Within `render`.
 
-### Line 346
+### Line 352
 
 ```text
     }
@@ -2776,7 +2824,7 @@ Return `"".join(rendered).rstrip() + "\n", {         "source": relative,        
 
 Close the multi-line expression for the surrounding statement. Within `render`.
 
-### Line 347
+### Line 353
 
 ```text
 
@@ -2784,7 +2832,7 @@ Close the multi-line expression for the surrounding statement. Within `render`.
 
 Separate logical steps without changing execution.
 
-### Line 348
+### Line 354
 
 ```text
 
@@ -2792,7 +2840,7 @@ Separate logical steps without changing execution.
 
 Separate logical steps without changing execution.
 
-### Line 349
+### Line 355
 
 ```text
 def expected() -> dict[Path, str]:
@@ -2800,7 +2848,7 @@ def expected() -> dict[Path, str]:
 
 Define `expected()` with return type `dict&#91;Path, str&#93;`.
 
-### Line 350
+### Line 356
 
 ```text
     """Build the complete deterministic generated artifact set in memory."""
@@ -2808,7 +2856,7 @@ Define `expected()` with return type `dict&#91;Path, str&#93;`.
 
 Document the purpose and behavior of `expected`.
 
-### Line 351
+### Line 357
 
 ```text
     artifacts: dict[Path, str] = {}
@@ -2816,7 +2864,7 @@ Document the purpose and behavior of `expected`.
 
 Declare `artifacts` as `dict&#91;Path, str&#93;` with `{}`. Within `expected`.
 
-### Line 352
+### Line 358
 
 ```text
     manifest: list[dict[str, object]] = []
@@ -2824,7 +2872,7 @@ Declare `artifacts` as `dict&#91;Path, str&#93;` with `{}`. Within `expected`.
 
 Declare `manifest` as `list&#91;dict&#91;str, object&#93;&#93;` with `&#91;&#93;`. Within `expected`.
 
-### Line 353
+### Line 359
 
 ```text
     index = [
@@ -2832,7 +2880,7 @@ Declare `manifest` as `list&#91;dict&#91;str, object&#93;&#93;` with `&#91;&#93;
 
 Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated explanations of every authored executable/configuration line.\n\n"     &#93;`. Within `expected`.
 
-### Line 354
+### Line 360
 
 ```text
         "# Source walkthrough\n\n"
@@ -2840,7 +2888,7 @@ Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated ex
 
 Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated explanations of every authored executable/configuration line.\n\n"     &#93;`. Within `expected`.
 
-### Line 355
+### Line 361
 
 ```text
         "Generated explanations of every authored executable/configuration line.\n\n"
@@ -2848,7 +2896,7 @@ Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated ex
 
 Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated explanations of every authored executable/configuration line.\n\n"     &#93;`. Within `expected`.
 
-### Line 356
+### Line 362
 
 ```text
     ]
@@ -2856,7 +2904,7 @@ Set `index` from `&#91;         "# Source walkthrough\n\n"         "Generated ex
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 357
+### Line 363
 
 ```text
     index.append(
@@ -2864,7 +2912,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Evaluate `index.append(         "Source hashes and exact line counts bind these pages to the implementation. "         "Blank lines and delimiters are included. Dependencies, model weights, lockfiles, "         "runtime evidence, and Markdown prose are excluded.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 358
+### Line 364
 
 ```text
         "Source hashes and exact line counts bind these pages to the implementation. "
@@ -2872,7 +2920,7 @@ Evaluate `index.append(         "Source hashes and exact line counts bind these 
 
 Evaluate `index.append(         "Source hashes and exact line counts bind these pages to the implementation. "         "Blank lines and delimiters are included. Dependencies, model weights, lockfiles, "         "runtime evidence, and Markdown prose are excluded.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 359
+### Line 365
 
 ```text
         "Blank lines and delimiters are included. Dependencies, model weights, lockfiles, "
@@ -2880,7 +2928,7 @@ Evaluate `index.append(         "Source hashes and exact line counts bind these 
 
 Evaluate `index.append(         "Source hashes and exact line counts bind these pages to the implementation. "         "Blank lines and delimiters are included. Dependencies, model weights, lockfiles, "         "runtime evidence, and Markdown prose are excluded.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 360
+### Line 366
 
 ```text
         "runtime evidence, and Markdown prose are excluded.\n\n"
@@ -2888,7 +2936,7 @@ Evaluate `index.append(         "Source hashes and exact line counts bind these 
 
 Evaluate `index.append(         "Source hashes and exact line counts bind these pages to the implementation. "         "Blank lines and delimiters are included. Dependencies, model weights, lockfiles, "         "runtime evidence, and Markdown prose are excluded.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 361
+### Line 367
 
 ```text
     )
@@ -2896,7 +2944,7 @@ Evaluate `index.append(         "Source hashes and exact line counts bind these 
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 362
+### Line 368
 
 ```text
     index.append(
@@ -2904,7 +2952,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Evaluate `index.append(         "The automated explanation names syntax, scope, and values. Read it alongside "         "the architecture and API guides for design rationale; it does not replace "         "review or prove correctness.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 363
+### Line 369
 
 ```text
         "The automated explanation names syntax, scope, and values. Read it alongside "
@@ -2912,7 +2960,7 @@ Evaluate `index.append(         "The automated explanation names syntax, scope, 
 
 Evaluate `index.append(         "The automated explanation names syntax, scope, and values. Read it alongside "         "the architecture and API guides for design rationale; it does not replace "         "review or prove correctness.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 364
+### Line 370
 
 ```text
         "the architecture and API guides for design rationale; it does not replace "
@@ -2920,7 +2968,7 @@ Evaluate `index.append(         "The automated explanation names syntax, scope, 
 
 Evaluate `index.append(         "The automated explanation names syntax, scope, and values. Read it alongside "         "the architecture and API guides for design rationale; it does not replace "         "review or prove correctness.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 365
+### Line 371
 
 ```text
         "review or prove correctness.\n\n"
@@ -2928,7 +2976,7 @@ Evaluate `index.append(         "The automated explanation names syntax, scope, 
 
 Evaluate `index.append(         "The automated explanation names syntax, scope, and values. Read it alongside "         "the architecture and API guides for design rationale; it does not replace "         "review or prove correctness.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 366
+### Line 372
 
 ```text
     )
@@ -2936,7 +2984,7 @@ Evaluate `index.append(         "The automated explanation names syntax, scope, 
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 367
+### Line 373
 
 ```text
     index.append(
@@ -2944,7 +2992,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Evaluate `index.append(         "Regenerate with `python tools/documentation.py generate`; "         "verify with `python tools/documentation.py check`.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 368
+### Line 374
 
 ```text
         "Regenerate with `python tools/documentation.py generate`; "
@@ -2952,7 +3000,7 @@ Evaluate `index.append(         "Regenerate with `python tools/documentation.py 
 
 Evaluate `index.append(         "Regenerate with `python tools/documentation.py generate`; "         "verify with `python tools/documentation.py check`.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 369
+### Line 375
 
 ```text
         "verify with `python tools/documentation.py check`.\n\n"
@@ -2960,7 +3008,7 @@ Evaluate `index.append(         "Regenerate with `python tools/documentation.py 
 
 Evaluate `index.append(         "Regenerate with `python tools/documentation.py generate`; "         "verify with `python tools/documentation.py check`.\n\n"     )` for its documented operation or side effect. Within `expected`.
 
-### Line 370
+### Line 376
 
 ```text
     )
@@ -2968,7 +3016,7 @@ Evaluate `index.append(         "Regenerate with `python tools/documentation.py 
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 371
+### Line 377
 
 ```text
     for path in sources():
@@ -2976,7 +3024,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Process each `path` from `sources()`. Within `expected`.
 
-### Line 372
+### Line 378
 
 ```text
         content, record = render(path)
@@ -2984,7 +3032,7 @@ Process each `path` from `sources()`. Within `expected`.
 
 Set `content, record` from `render(path)`. Within `expected`.
 
-### Line 373
+### Line 379
 
 ```text
         target = OUTPUT / (str(record["source"]) + ".md")
@@ -2992,7 +3040,7 @@ Set `content, record` from `render(path)`. Within `expected`.
 
 Set `target` from `OUTPUT / (str(record&#91;"source"&#93;) + ".md")`. Within `expected`.
 
-### Line 374
+### Line 380
 
 ```text
         artifacts[target] = content
@@ -3000,7 +3048,7 @@ Set `target` from `OUTPUT / (str(record&#91;"source"&#93;) + ".md")`. Within `ex
 
 Set `artifacts&#91;target&#93;` from `content`. Within `expected`.
 
-### Line 375
+### Line 381
 
 ```text
         manifest.append(record)
@@ -3008,7 +3056,7 @@ Set `artifacts&#91;target&#93;` from `content`. Within `expected`.
 
 Evaluate `manifest.append(record)` for its documented operation or side effect. Within `expected`.
 
-### Line 376
+### Line 382
 
 ```text
         index.append(
@@ -3016,7 +3064,7 @@ Evaluate `manifest.append(record)` for its documented operation or side effect. 
 
 Evaluate `index.append(             f"- &#91;`{record&#91;'source'&#93;}`&#93;({record&#91;'source'&#93;}.md) — {record&#91;'lines'&#93;} lines.\n"         )` for its documented operation or side effect. Within `expected`.
 
-### Line 377
+### Line 383
 
 ```text
             f"- [`{record['source']}`]({record['source']}.md) — {record['lines']} lines.\n"
@@ -3024,7 +3072,7 @@ Evaluate `index.append(             f"- &#91;`{record&#91;'source'&#93;}`&#93;({
 
 Evaluate `index.append(             f"- &#91;`{record&#91;'source'&#93;}`&#93;({record&#91;'source'&#93;}.md) — {record&#91;'lines'&#93;} lines.\n"         )` for its documented operation or side effect. Within `expected`.
 
-### Line 378
+### Line 384
 
 ```text
         )
@@ -3032,7 +3080,7 @@ Evaluate `index.append(             f"- &#91;`{record&#91;'source'&#93;}`&#93;({
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 379
+### Line 385
 
 ```text
     artifacts[OUTPUT / "index.md"] = "".join(index).rstrip() + "\n"
@@ -3040,7 +3088,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Set `artifacts&#91;OUTPUT / "index.md"&#93;` from `"".join(index).rstrip() + "\n"`. Within `expected`.
 
-### Line 380
+### Line 386
 
 ```text
     artifacts[OUTPUT / "manifest.json"] = (
@@ -3048,7 +3096,7 @@ Set `artifacts&#91;OUTPUT / "index.md"&#93;` from `"".join(index).rstrip() + "\n
 
 Set `artifacts&#91;OUTPUT / "manifest.json"&#93;` from `json.dumps({"format": 1, "files": manifest}, indent=2) + "\n"`. Within `expected`.
 
-### Line 381
+### Line 387
 
 ```text
         json.dumps({"format": 1, "files": manifest}, indent=2) + "\n"
@@ -3056,7 +3104,7 @@ Set `artifacts&#91;OUTPUT / "manifest.json"&#93;` from `json.dumps({"format": 1,
 
 Set `artifacts&#91;OUTPUT / "manifest.json"&#93;` from `json.dumps({"format": 1, "files": manifest}, indent=2) + "\n"`. Within `expected`.
 
-### Line 382
+### Line 388
 
 ```text
     )
@@ -3064,7 +3112,7 @@ Set `artifacts&#91;OUTPUT / "manifest.json"&#93;` from `json.dumps({"format": 1,
 
 Close the multi-line expression for the surrounding statement. Within `expected`.
 
-### Line 383
+### Line 389
 
 ```text
     return artifacts
@@ -3072,7 +3120,7 @@ Close the multi-line expression for the surrounding statement. Within `expected`
 
 Return `artifacts` to the caller. Within `expected`.
 
-### Line 384
+### Line 390
 
 ```text
 
@@ -3080,7 +3128,7 @@ Return `artifacts` to the caller. Within `expected`.
 
 Separate logical steps without changing execution.
 
-### Line 385
+### Line 391
 
 ```text
 
@@ -3088,7 +3136,7 @@ Separate logical steps without changing execution.
 
 Separate logical steps without changing execution.
 
-### Line 386
+### Line 392
 
 ```text
 def check_links() -> list[str]:
@@ -3096,7 +3144,7 @@ def check_links() -> list[str]:
 
 Define `check_links()` with return type `list&#91;str&#93;`.
 
-### Line 387
+### Line 393
 
 ```text
     """Check repository-local Markdown destinations, excluding fenced examples."""
@@ -3104,7 +3152,7 @@ Define `check_links()` with return type `list&#91;str&#93;`.
 
 Document the purpose and behavior of `check_links`.
 
-### Line 388
+### Line 394
 
 ```text
     failures: list[str] = []
@@ -3112,7 +3160,7 @@ Document the purpose and behavior of `check_links`.
 
 Declare `failures` as `list&#91;str&#93;` with `&#91;&#93;`. Within `check_links`.
 
-### Line 389
+### Line 395
 
 ```text
     for path in ROOT.rglob("*.md"):
@@ -3120,7 +3168,7 @@ Declare `failures` as `list&#91;str&#93;` with `&#91;&#93;`. Within `check_links
 
 Process each `path` from `ROOT.rglob("*.md")`. Within `check_links`.
 
-### Line 390
+### Line 396
 
 ```text
         if set(path.relative_to(ROOT).parts) & (EXCLUDED_PARTS - {"source-walkthrough"}):
@@ -3128,7 +3176,7 @@ Process each `path` from `ROOT.rglob("*.md")`. Within `check_links`.
 
 Select the branch using `set(path.relative_to(ROOT).parts) & (EXCLUDED_PARTS - {"source-walkthrough"})`. Within `check_links`.
 
-### Line 391
+### Line 397
 
 ```text
             continue
@@ -3136,7 +3184,7 @@ Select the branch using `set(path.relative_to(ROOT).parts) & (EXCLUDED_PARTS - {
 
 Move to the next loop item without running the remaining body. Within `check_links`.
 
-### Line 392
+### Line 398
 
 ```text
         text = re.sub(r"(?ms)^(`{3,}|~{3,}).*?^\1\s*$", "", path.read_text())
@@ -3144,7 +3192,7 @@ Move to the next loop item without running the remaining body. Within `check_lin
 
 Set `text` from `re.sub(r"(?ms)^(`{3,}|~{3,}).*?^\1\s*$", "", path.read_text())`. Within `check_links`.
 
-### Line 393
+### Line 399
 
 ```text
         for raw in re.findall(r"(?<!!)\[[^\]]*\]\(([^)]+)\)", text):
@@ -3152,7 +3200,7 @@ Set `text` from `re.sub(r"(?ms)^(`{3,}|~{3,}).*?^\1\s*$", "", path.read_text())`
 
 Process each `raw` from `re.findall(r"(?<!!)\&#91;&#91;^\&#93;&#93;*\&#93;\((&#91;^)&#93;+)\)", text)`. Within `check_links`.
 
-### Line 394
+### Line 400
 
 ```text
             target = raw.split(' "', 1)[0].strip("<>")
@@ -3160,7 +3208,7 @@ Process each `raw` from `re.findall(r"(?<!!)\&#91;&#91;^\&#93;&#93;*\&#93;\((&#9
 
 Set `target` from `raw.split(' "', 1)&#91;0&#93;.strip("<>")`. Within `check_links`.
 
-### Line 395
+### Line 401
 
 ```text
             if not target or target.startswith(("http:", "https:", "mailto:", "#")):
@@ -3168,7 +3216,7 @@ Set `target` from `raw.split(' "', 1)&#91;0&#93;.strip("<>")`. Within `check_lin
 
 Select the branch using `not target or target.startswith(("http:", "https:", "mailto:", "#"))`. Within `check_links`.
 
-### Line 396
+### Line 402
 
 ```text
                 continue
@@ -3176,7 +3224,7 @@ Select the branch using `not target or target.startswith(("http:", "https:", "ma
 
 Move to the next loop item without running the remaining body. Within `check_links`.
 
-### Line 397
+### Line 403
 
 ```text
             destination = unquote(target.split("#", 1)[0])
@@ -3184,7 +3232,7 @@ Move to the next loop item without running the remaining body. Within `check_lin
 
 Set `destination` from `unquote(target.split("#", 1)&#91;0&#93;)`. Within `check_links`.
 
-### Line 398
+### Line 404
 
 ```text
             if destination and not (path.parent / destination).exists():
@@ -3192,7 +3240,7 @@ Set `destination` from `unquote(target.split("#", 1)&#91;0&#93;)`. Within `check
 
 Select the branch using `destination and not (path.parent / destination).exists()`. Within `check_links`.
 
-### Line 399
+### Line 405
 
 ```text
                 failures.append(f"{path.relative_to(ROOT)}: missing link {destination}")
@@ -3200,7 +3248,7 @@ Select the branch using `destination and not (path.parent / destination).exists(
 
 Evaluate `failures.append(f"{path.relative_to(ROOT)}: missing link {destination}")` for its documented operation or side effect. Within `check_links`.
 
-### Line 400
+### Line 406
 
 ```text
     return failures
@@ -3208,7 +3256,7 @@ Evaluate `failures.append(f"{path.relative_to(ROOT)}: missing link {destination}
 
 Return `failures` to the caller. Within `check_links`.
 
-### Line 401
+### Line 407
 
 ```text
 
@@ -3216,7 +3264,7 @@ Return `failures` to the caller. Within `check_links`.
 
 Separate logical steps without changing execution.
 
-### Line 402
+### Line 408
 
 ```text
 
@@ -3224,7 +3272,7 @@ Separate logical steps without changing execution.
 
 Separate logical steps without changing execution.
 
-### Line 403
+### Line 409
 
 ```text
 def main() -> int:
@@ -3232,7 +3280,7 @@ def main() -> int:
 
 Define `main()` with return type `int`.
 
-### Line 404
+### Line 410
 
 ```text
     """Generate owned outputs, or fail when source coverage/docs links drift."""
@@ -3240,7 +3288,7 @@ Define `main()` with return type `int`.
 
 Document the purpose and behavior of `main`.
 
-### Line 405
+### Line 411
 
 ```text
     parser = argparse.ArgumentParser(description=__doc__)
@@ -3248,7 +3296,7 @@ Document the purpose and behavior of `main`.
 
 Set `parser` from `argparse.ArgumentParser(description=__doc__)`. Within `main`.
 
-### Line 406
+### Line 412
 
 ```text
     parser.add_argument("action", choices=("generate", "check"))
@@ -3256,7 +3304,7 @@ Set `parser` from `argparse.ArgumentParser(description=__doc__)`. Within `main`.
 
 Evaluate `parser.add_argument("action", choices=("generate", "check"))` for its documented operation or side effect. Within `main`.
 
-### Line 407
+### Line 413
 
 ```text
     args = parser.parse_args()
@@ -3264,7 +3312,7 @@ Evaluate `parser.add_argument("action", choices=("generate", "check"))` for its 
 
 Set `args` from `parser.parse_args()`. Within `main`.
 
-### Line 408
+### Line 414
 
 ```text
     artifacts = expected()
@@ -3272,7 +3320,7 @@ Set `args` from `parser.parse_args()`. Within `main`.
 
 Set `artifacts` from `expected()`. Within `main`.
 
-### Line 409
+### Line 415
 
 ```text
     if args.action == "generate":
@@ -3280,7 +3328,7 @@ Set `artifacts` from `expected()`. Within `main`.
 
 Select the branch using `args.action == "generate"`. Within `main`.
 
-### Line 410
+### Line 416
 
 ```text
         # Remove only pages previously owned by this generator, never unknown files.
@@ -3288,7 +3336,7 @@ Select the branch using `args.action == "generate"`. Within `main`.
 
 Record the implementation rationale or boundary: Remove only pages previously owned by this generator, never unknown files.
 
-### Line 411
+### Line 417
 
 ```text
         for path in OUTPUT.rglob("*.md"):
@@ -3296,7 +3344,7 @@ Record the implementation rationale or boundary: Remove only pages previously ow
 
 Process each `path` from `OUTPUT.rglob("*.md")`. Within `main`.
 
-### Line 412
+### Line 418
 
 ```text
             if path not in artifacts:
@@ -3304,7 +3352,7 @@ Process each `path` from `OUTPUT.rglob("*.md")`. Within `main`.
 
 Select the branch using `path not in artifacts`. Within `main`.
 
-### Line 413
+### Line 419
 
 ```text
                 with path.open(encoding="utf-8") as stream:
@@ -3312,7 +3360,7 @@ Select the branch using `path not in artifacts`. Within `main`.
 
 Enter resource context `path.open(encoding="utf-8")` and run its cleanup on exit. Within `main`.
 
-### Line 414
+### Line 420
 
 ```text
                     header = stream.read(300)
@@ -3320,7 +3368,7 @@ Enter resource context `path.open(encoding="utf-8")` and run its cleanup on exit
 
 Set `header` from `stream.read(300)`. Within `main`.
 
-### Line 415
+### Line 421
 
 ```text
                 if "\n\nGenerated; edit the source or generator, then regenerate.\n" in header:
@@ -3328,7 +3376,7 @@ Set `header` from `stream.read(300)`. Within `main`.
 
 Select the branch using `"\n\nGenerated; edit the source or generator, then regenerate.\n" in header`. Within `main`.
 
-### Line 416
+### Line 422
 
 ```text
                     path.unlink()
@@ -3336,7 +3384,7 @@ Select the branch using `"\n\nGenerated; edit the source or generator, then rege
 
 Evaluate `path.unlink()` for its documented operation or side effect. Within `main`.
 
-### Line 417
+### Line 423
 
 ```text
         for path, content in artifacts.items():
@@ -3344,7 +3392,7 @@ Evaluate `path.unlink()` for its documented operation or side effect. Within `ma
 
 Process each `path, content` from `artifacts.items()`. Within `main`.
 
-### Line 418
+### Line 424
 
 ```text
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -3352,7 +3400,7 @@ Process each `path, content` from `artifacts.items()`. Within `main`.
 
 Evaluate `path.parent.mkdir(parents=True, exist_ok=True)` for its documented operation or side effect. Within `main`.
 
-### Line 419
+### Line 425
 
 ```text
             path.write_text(content, encoding="utf-8")
@@ -3360,7 +3408,7 @@ Evaluate `path.parent.mkdir(parents=True, exist_ok=True)` for its documented ope
 
 Evaluate `path.write_text(content, encoding="utf-8")` for its documented operation or side effect. Within `main`.
 
-### Line 420
+### Line 426
 
 ```text
         print(f"Generated {len(artifacts) - 2} source walkthroughs.")
@@ -3368,7 +3416,7 @@ Evaluate `path.write_text(content, encoding="utf-8")` for its documented operati
 
 Evaluate `print(f"Generated {len(artifacts) - 2} source walkthroughs.")` for its documented operation or side effect. Within `main`.
 
-### Line 421
+### Line 427
 
 ```text
         return 0
@@ -3376,7 +3424,7 @@ Evaluate `print(f"Generated {len(artifacts) - 2} source walkthroughs.")` for its
 
 Return `0` to the caller. Within `main`.
 
-### Line 422
+### Line 428
 
 ```text
     failures = [
@@ -3384,7 +3432,7 @@ Return `0` to the caller. Within `main`.
 
 Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"         for path, content in artifacts.items()         if not path.exists() or path.read_text(encoding="utf-8") != content     &#93;`. Within `main`.
 
-### Line 423
+### Line 429
 
 ```text
         f"stale or missing: {path.relative_to(ROOT)}"
@@ -3392,7 +3440,7 @@ Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"
 
 Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"         for path, content in artifacts.items()         if not path.exists() or path.read_text(encoding="utf-8") != content     &#93;`. Within `main`.
 
-### Line 424
+### Line 430
 
 ```text
         for path, content in artifacts.items()
@@ -3400,7 +3448,7 @@ Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"
 
 Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"         for path, content in artifacts.items()         if not path.exists() or path.read_text(encoding="utf-8") != content     &#93;`. Within `main`.
 
-### Line 425
+### Line 431
 
 ```text
         if not path.exists() or path.read_text(encoding="utf-8") != content
@@ -3408,7 +3456,7 @@ Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"
 
 Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"         for path, content in artifacts.items()         if not path.exists() or path.read_text(encoding="utf-8") != content     &#93;`. Within `main`.
 
-### Line 426
+### Line 432
 
 ```text
     ]
@@ -3416,7 +3464,7 @@ Set `failures` from `&#91;         f"stale or missing: {path.relative_to(ROOT)}"
 
 Close the multi-line expression for the surrounding statement. Within `main`.
 
-### Line 427
+### Line 433
 
 ```text
     actual = {path for path in OUTPUT.rglob("*") if path.is_file()} if OUTPUT.exists() else set()
@@ -3424,7 +3472,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
 
 Set `actual` from `{path for path in OUTPUT.rglob("*") if path.is_file()} if OUTPUT.exists() else set()`. Within `main`.
 
-### Line 428
+### Line 434
 
 ```text
     failures.extend(
@@ -3432,7 +3480,7 @@ Set `actual` from `{path for path in OUTPUT.rglob("*") if path.is_file()} if OUT
 
 Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROOT)}"         for path in sorted(actual - artifacts.keys())     )` for its documented operation or side effect. Within `main`.
 
-### Line 429
+### Line 435
 
 ```text
         f"orphaned walkthrough: {path.relative_to(ROOT)}"
@@ -3440,7 +3488,7 @@ Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROO
 
 Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROOT)}"         for path in sorted(actual - artifacts.keys())     )` for its documented operation or side effect. Within `main`.
 
-### Line 430
+### Line 436
 
 ```text
         for path in sorted(actual - artifacts.keys())
@@ -3448,7 +3496,7 @@ Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROO
 
 Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROOT)}"         for path in sorted(actual - artifacts.keys())     )` for its documented operation or side effect. Within `main`.
 
-### Line 431
+### Line 437
 
 ```text
     )
@@ -3456,7 +3504,7 @@ Evaluate `failures.extend(         f"orphaned walkthrough: {path.relative_to(ROO
 
 Close the multi-line expression for the surrounding statement. Within `main`.
 
-### Line 432
+### Line 438
 
 ```text
     failures.extend(check_links())
@@ -3464,7 +3512,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
 
 Evaluate `failures.extend(check_links())` for its documented operation or side effect. Within `main`.
 
-### Line 433
+### Line 439
 
 ```text
     if failures:
@@ -3472,7 +3520,7 @@ Evaluate `failures.extend(check_links())` for its documented operation or side e
 
 Select the branch using `failures`. Within `main`.
 
-### Line 434
+### Line 440
 
 ```text
         print("\n".join(failures), file=sys.stderr)
@@ -3480,7 +3528,7 @@ Select the branch using `failures`. Within `main`.
 
 Evaluate `print("\n".join(failures), file=sys.stderr)` for its documented operation or side effect. Within `main`.
 
-### Line 435
+### Line 441
 
 ```text
         return 1
@@ -3488,7 +3536,7 @@ Evaluate `print("\n".join(failures), file=sys.stderr)` for its documented operat
 
 Return `1` to the caller. Within `main`.
 
-### Line 436
+### Line 442
 
 ```text
     print(f"Documentation verified: {len(artifacts) - 2} source files and local Markdown links.")
@@ -3496,7 +3544,7 @@ Return `1` to the caller. Within `main`.
 
 Evaluate `print(f"Documentation verified: {len(artifacts) - 2} source files and local Markdown links.")` for its documented operation or side effect. Within `main`.
 
-### Line 437
+### Line 443
 
 ```text
     return 0
@@ -3504,7 +3552,7 @@ Evaluate `print(f"Documentation verified: {len(artifacts) - 2} source files and 
 
 Return `0` to the caller. Within `main`.
 
-### Line 438
+### Line 444
 
 ```text
 
@@ -3512,7 +3560,7 @@ Return `0` to the caller. Within `main`.
 
 Separate logical steps without changing execution.
 
-### Line 439
+### Line 445
 
 ```text
 
@@ -3520,7 +3568,7 @@ Separate logical steps without changing execution.
 
 Separate logical steps without changing execution.
 
-### Line 440
+### Line 446
 
 ```text
 if __name__ == "__main__":
@@ -3528,7 +3576,7 @@ if __name__ == "__main__":
 
 Select the branch using `__name__ == "__main__"`. At module initialization.
 
-### Line 441
+### Line 447
 
 ```text
     raise SystemExit(main())
