@@ -51,12 +51,12 @@
     "AGENTS.md": "6e5dcf284166a0bdf509f5a2cc5248ea4c7b23bd3fb01e2d0b3464a92cceb636",
     "CHANGELOG.md": "8f59d6a8380503c5a08286dfa41f8a6ef6e9aa9def9c011bd69047dffc931233",
     "CONTRIBUTING.md": "f153e9aaf8dbb13afc27f4d036731c3adabdd9ce01768546208bb58077860f4b",
-    "README.md": "75078a7af6f4326cc67f521d8d4ddb4526b1d190619e151e28c0f39440c60740",
+    "README.md": "fd75ef3c44258f26daa9327d277898d0f6b818f5cf4d53dee3b4221dfa004362",
     "SECURITY.md": "02fd621a44f2fad0ff23c8b00fd2c12eaa9d81129a2e1500a7e3d0af11e56473",
     "docs/adr/0001-transport.md": "7b3ee21eed6d22416e823546b22a7c63077ac5d5d145af3927d1d63e45f14a40",
     "docs/adr/0002-prototype-boundaries.md": "2e7710c4efad955d76250ce0e04547fb9d60be3f5edb652d39cdf613acdf8813",
     "docs/api.md": "022dd6650a1e9315ad57637952a2028707d9d05429f482290c380bc6b70373c3",
-    "docs/architecture.md": "27c8d449db25d24f13923dcb8ec47599f65813273300c054b7d2b75646818080",
+    "docs/architecture.md": "ad6b3da0e3ebb279fe3a9df336d502b9a40cbf479b42e64c2316d1cf1f8ec95f",
     "docs/benchmarks.md": "0d7ca516b013a6934654bcc47f0be68b7ddbb461ce8f93ee9108a3e628699ae9",
     "docs/blueprint-inventory.md": "2228625a8cfed236f5eccf42df7594739478071e53434663995734a86880deb3",
     "docs/knowledge-graph.md": "63bffb0dbcb4fdb5b9d059f5d5d8b54c6e8b2cddbef48be67403db04874c5d48",
@@ -70,12 +70,12 @@
     ".graphifyignore": "3e3ad9a65e3e1e2cf578ecfa8465c5b72eca414b22592a7a2046c1f74cb51583"
   },
   "artifacts": {
-    "graph.json": "aff095943ffef22e9642497336f00e1d176452cab25b52799c46d14ee74ce767",
-    "graph.html": "5750208f31be85f4a763f3aa52147a8784e4b66be29f39c95922c26f5bf18abd",
-    "GRAPH_REPORT.md": "7daa98f1c6afda8916c1722c3f8212d2564000c6bc4eda56d20dea337def72e7",
-    "semantic.json": "cbe662b64f9f0e032c17683bc4d2af5e2d69852f90f057d3c86209772af88961",
-    "labels.json": "1ea6b4bf7a4f5d8b048c5d98bab22fa607d6c9eef7c6921a704fd46634a72838",
-    "extraction.json": "00a845a965d0ff3fcb4b459e3d20f21c68b7e142bc68c3df891855fa769a347f",
-    "diagnostics.json": "f1aefc900d2491d5e56260365d9c4bd803731c006d42a5c21da5f8688447ac27"
+    "graph.json": "2444c4731365ac84f10abe0d64c279ef27e9599a8e720c8296bfdad400bc3626",
+    "graph.html": "a5840a5b6c451b5926797754f84759415016d6ffeb9632cf85ba212d66e57c6d",
+    "GRAPH_REPORT.md": "9e075de6d02f8e18aabb82ef30041bd4fdcdaed9d7de268d25cd1276b9344b05",
+    "semantic.json": "92fcd44ea10722f7d0a742a0166b8f0b55ae38bd91f60826fef1349747233855",
+    "labels.json": "7bffd1912275efb4bd66f59c965467caf0107684ddbd0e3381caa793a4315692",
+    "extraction.json": "c2149543bc579838dcd52cb6b7da7344f9ab2fb32e3d334ad170dc34331f7d07",
+    "diagnostics.json": "e2241712623cbc7c8e2746344515dfb6d88112e767650670085805d4470d342b"
   }
 }

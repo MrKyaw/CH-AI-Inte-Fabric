@@ -19,11 +19,12 @@ flowchart LR
     Broker[Kafka] --> Consumer[Validated replay consumer]
     Consumer --> SDK
     SDK --> OTEL[OpenTelemetry metrics and spans]
-    Embedding[Local embedding model] --> SDK
-    SDK -. optional generation .-> Ollama[Local Ollama]
+    Embedding[Local embedding model] -->|Vectors through Python caller| SDK
+    Python -. question and retrieved sources .-> Generator[Optional Python-only generator]
+    Generator -. local HTTP .-> Ollama[Local Ollama]
 ```
 
-The database and optional services run in local containers. Python tools run on the host. No public cloud, external model provider, or production deployment is required.
+The [README overall architecture](../README.md#overall-system-architecture) introduces these runtime components before the quickstart. The database and selected Kafka, n8n, and collector services run in local containers. Python callers and tools run on the host; FastAPI can run on the host or in its API container. Ollama is an optional separately configured local service accessed through Python. No public cloud, external model provider, or production deployment is required.
 
 ## Components and dependency direction
 
@@ -81,6 +82,8 @@ flowchart TD
     Generate --> Answer[Answer and retained sources]
     Extract --> Answer
 ```
+
+The embedding step is performed by Python callers or injected framework embedding providers. CLI and HTTP search/RAG requests accept vectors; their RAG routes return cited extracts. Optional generated answers use the separate Python `OllamaGenerator` with a question and retrieved sources.
 
 Retrieved text is untrusted data. It cannot change authorization or execute SQL, shell commands, or tools. Default extract mode preserves the actual evidence. Optional generation can make mistakes; returning sources does not prove every generated assertion is supported.
 
