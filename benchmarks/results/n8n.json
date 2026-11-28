@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "nodes": [
+    "Run demo",
+    "Ingest document",
+    "Retrieve sources",
+    "Get cited extracts"
+  ],
+  "source_id": "n8n-example",
+  "mode": "extracts"
+}

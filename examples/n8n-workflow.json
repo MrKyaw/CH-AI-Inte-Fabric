@@ -1,0 +1,72 @@
+{
+  "id": "fabric-demo",
+  "name": "AI Integration Fabric - verified HTTP journey",
+  "active": false,
+  "nodes": [
+    {
+      "id": "start",
+      "name": "Run demo",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0],
+      "parameters": {}
+    },
+    {
+      "id": "insert",
+      "name": "Ingest document",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [240, 0],
+      "parameters": {
+        "method": "POST",
+        "url": "http://api:18080/documents",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name": "Authorization", "value": "={{ 'Bearer ' + $env.FABRIC_DEMO_TOKEN }}"}]},
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"documents\":[{\"tenant_id\":\"demo\",\"document_id\":\"n8n-example\",\"text\":\"Workflows call bounded, tenant-scoped domain endpoints.\",\"embedding\":[1,0,0],\"model_version\":\"test\",\"metadata\":{\"source\":\"n8n\"}}]}",
+        "options": {"timeout": 15000}
+      }
+    },
+    {
+      "id": "search",
+      "name": "Retrieve sources",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 0],
+      "parameters": {
+        "method": "POST",
+        "url": "http://api:18080/search",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name": "Authorization", "value": "={{ 'Bearer ' + $env.FABRIC_DEMO_TOKEN }}"}]},
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"embedding\":[1,0,0],\"k\":1,\"metadata\":{\"source\":\"n8n\"}}",
+        "options": {"timeout": 15000}
+      }
+    },
+    {
+      "id": "rag",
+      "name": "Get cited extracts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 0],
+      "parameters": {
+        "method": "POST",
+        "url": "http://api:18080/rag",
+        "sendHeaders": true,
+        "headerParameters": {"parameters": [{"name": "Authorization", "value": "={{ 'Bearer ' + $env.FABRIC_DEMO_TOKEN }}"}]},
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"embedding\":[1,0,0],\"k\":1,\"metadata\":{\"source\":\"n8n\"}}",
+        "options": {"timeout": 15000}
+      }
+    }
+  ],
+  "connections": {
+    "Run demo": {"main": [[{"node": "Ingest document", "type": "main", "index": 0}]]},
+    "Ingest document": {"main": [[{"node": "Retrieve sources", "type": "main", "index": 0}]]},
+    "Retrieve sources": {"main": [[{"node": "Get cited extracts", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"}
+}

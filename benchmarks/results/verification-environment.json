@@ -1,0 +1,29 @@
+{
+  "python": "3.12.13",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "versions": {
+    "clickhouse-connect": "0.15.1",
+    "pydantic": "2.14.4",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "pyarrow": "23.0.1",
+    "langchain-core": "1.8.5",
+    "llama-index-core": "0.14.26",
+    "fastapi": "0.165.0",
+    "confluent-kafka": "2.16.2",
+    "fastembed": "0.9.1",
+    "pillow": "13.0.0",
+    "opentelemetry-api": "1.45.2",
+    "uvicorn": "0.54.0"
+  },
+  "database": "25.8.33.6",
+  "kafka": "4.0.0",
+  "n8n": "2.49.8",
+  "tests": {
+    "passed": 60,
+    "skipped": 0,
+    "seconds": 189.97,
+    "branch_aware_percent": 95.95
+  },
+  "scope": "local synthetic prototype acceptance; not production validation"
+}

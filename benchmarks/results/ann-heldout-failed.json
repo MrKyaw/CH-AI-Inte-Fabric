@@ -1,0 +1,9 @@
+{
+  "status": "setup_failed",
+  "stage": "materialize_index",
+  "error": "AmbiguousWriteError after socket timeout during concurrent acceptance workload",
+  "fetch_multiplier": 3,
+  "query_seed": 43,
+  "timeout_seconds": 15,
+  "recall_measured": false
+}

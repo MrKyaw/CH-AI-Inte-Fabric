@@ -1,0 +1,98 @@
+{
+  "archive_sha256": "ed00a5b68326fc31cbfcf8eb71bd8855b41801867a998c79b26ab87b437939c8",
+  "file_count": 13,
+  "total_uncompressed_bytes": 10572,
+  "files": [
+    {
+      "path": "docs/security.md",
+      "bytes": 463,
+      "sha256": "0626f8f3b4e3d367237635218dec54d3bc834e923d9bf3bc80c24c4c2ea31b75",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "docs/repository-layout.md",
+      "bytes": 429,
+      "sha256": "292341768747a3ec3bf201a971c309cdd3569c13f2bc0725e389cccce279f741",
+      "lines": 13,
+      "read_completely": true
+    },
+    {
+      "path": "docs/adr/0001-upstream-client.md",
+      "bytes": 341,
+      "sha256": "10bd1f27e50dc109dfc7d768304b14509b796ca84c475617569954edb5719a61",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "docs/testing.md",
+      "bytes": 556,
+      "sha256": "e3cbb837c6513209d7c3f37eb44ff035527fae255b9fcbd5404d7acd6ed652c5",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "docs/api.md",
+      "bytes": 595,
+      "sha256": "e12ba67e70356952c1a6a6216ccb0a60dbcb32209499146d205d56349636e4a2",
+      "lines": 9,
+      "read_completely": true
+    },
+    {
+      "path": "docs/benchmarks.md",
+      "bytes": 450,
+      "sha256": "2e42c21c11137edd0047d927838fd1b0c1f9879a9b6445264145c24af1427c5d",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "architecture.md",
+      "bytes": 2261,
+      "sha256": "596de57a82a6db6c69eb5e549faf2fba8ddc940f43f097bad0ab53702b69c42c",
+      "lines": 23,
+      "read_completely": true
+    },
+    {
+      "path": "skills.md",
+      "bytes": 1049,
+      "sha256": "0a70312a26ce50ad6e13b993b42ed9b44a35f59a96d9b0e01ab7607f50ad2e98",
+      "lines": 7,
+      "read_completely": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 290,
+      "sha256": "6b0db6d6860ca22ece264f80470fc8273983d64a1687a003d37af9b398f97f6f",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 684,
+      "sha256": "6e524a420c8960c05e3374cb831cb91fcd4c11e5fab436cf7330b1667dfd91b9",
+      "lines": 7,
+      "read_completely": true
+    },
+    {
+      "path": "prd.md",
+      "bytes": 2304,
+      "sha256": "fd26087952eb77549c02e0052075cce7de41465c557bd6865a85b2767fad059e",
+      "lines": 23,
+      "read_completely": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 343,
+      "sha256": "e03ef842e8a3b1adcd3d0dca79ca8ce47ce0a078128d71982e5a34c61b969ece",
+      "lines": 2,
+      "read_completely": true
+    },
+    {
+      "path": "roadmap.md",
+      "bytes": 807,
+      "sha256": "9d0aaa56cde54654fac55f15f5adfba14076bce24e77e6c8e59724b3f5031356",
+      "lines": 12,
+      "read_completely": true
+    }
+  ]
+}

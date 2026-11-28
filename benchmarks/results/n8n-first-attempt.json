@@ -1,0 +1,8 @@
+{
+  "status": "startup_timeout",
+  "timeout_seconds": 300,
+  "stage": "import_workflow",
+  "observed_process": "n8n import:workflow",
+  "workflow_assertions_reached": false,
+  "followup": "restrict enabled nodes to manual trigger and HTTP request; disable community packages"
+}

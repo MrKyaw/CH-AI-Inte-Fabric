@@ -1,0 +1,34 @@
+name: verify
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  prototype:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      FABRIC_INTEGRATION: "1"
+      UV_CACHE_DIR: /tmp/ai-fabric-uv-cache
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: astral-sh/setup-uv@d0d8abe699bfb85fec6de9f7adb5ae17292296ff # v6
+        with:
+          version: "0.5.28"
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked --all-extras --dev
+      - run: uv run ruff format --check . && uv run ruff check . && uv run mypy
+      - run: docker compose -f infra/compose.yaml --profile streaming up -d --wait
+      - run: uv run pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85
+      - run: uv run python tools/documentation.py check
+      - run: uv export --locked --all-extras --no-dev --format requirements-txt --no-hashes --no-emit-project --output-file /tmp/fabric-requirements.txt
+      - run: uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirements.txt
+      - run: uv build
+      - run: uv venv /tmp/fabric-clean && uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl && /tmp/fabric-clean/bin/python -c "from ai_fabric import FabricConfig; assert FabricConfig().dimensions == 384"
+      - run: uv run fabric init
+      - run: docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api
+      - run: uv run python tools/verify_workflow.py
+      - if: always()
+        run: docker compose -f infra/compose.yaml --profile streaming --profile workflows --profile telemetry down

@@ -1,0 +1,92 @@
+{
+  "dataset": "project-authored-rag-v1",
+  "model": "BAAI/bge-small-en-v1.5@aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+  "dimensions": 384,
+  "corpus": [
+    [
+      "features",
+      "Historical feature joins prevent future data leakage using event and availability time cutoffs."
+    ],
+    [
+      "streaming",
+      "Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing."
+    ],
+    [
+      "retrieval",
+      "Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers."
+    ],
+    [
+      "tenants",
+      "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access."
+    ]
+  ],
+  "queries": [
+    {
+      "question": "How do historical feature joins avoid future data leakage?",
+      "expected": "rag-eval-features",
+      "retrieved": [
+        "rag-eval-features",
+        "rag-eval-retrieval",
+        "rag-eval-tenants"
+      ],
+      "scores": [
+        0.9588727355003357,
+        0.6381316781044006,
+        0.6195115447044373
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true
+    },
+    {
+      "question": "How do Kafka producers deliver messages to consumers?",
+      "expected": "rag-eval-streaming",
+      "retrieved": [
+        "rag-eval-streaming",
+        "rag-eval-features",
+        "rag-eval-tenants"
+      ],
+      "scores": [
+        0.8937686085700989,
+        0.5551419854164124,
+        0.5370981693267822
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true
+    },
+    {
+      "question": "How does semantic search rank embeddings?",
+      "expected": "rag-eval-retrieval",
+      "retrieved": [
+        "rag-eval-retrieval",
+        "rag-eval-features",
+        "rag-eval-streaming"
+      ],
+      "scores": [
+        0.8181641697883606,
+        0.570534348487854,
+        0.5404707789421082
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true
+    },
+    {
+      "question": "How are different customers' documents kept isolated?",
+      "expected": "rag-eval-tenants",
+      "retrieved": [
+        "rag-eval-tenants",
+        "rag-eval-features",
+        "rag-eval-streaming"
+      ],
+      "scores": [
+        0.7731922268867493,
+        0.6272721886634827,
+        0.6060768365859985
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true
+    }
+  ],
+  "hit_at_1": 1.0,
+  "hit_at_3": 1.0,
+  "limitations": "Four synthetic questions; no general quality claim."
+}
