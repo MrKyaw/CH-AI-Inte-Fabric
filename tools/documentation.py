@@ -106,6 +106,9 @@ def expression(node: ast.AST | None) -> str:
     """Describe syntax without executing it or exposing runtime values."""
     if node is None:
         return "no value"
+    source = getattr(node, "_fabric_source", None)
+    if isinstance(source, str):
+        return source.replace("\n", " ")
     return ast.unparse(node).replace("\n", " ")
 
 
@@ -113,6 +116,12 @@ def python_context(text: str) -> tuple[list[ast.AST], dict[int, str]]:
     """Index source statements and module/class/function docstring locations."""
     tree = ast.parse(text)
     nodes = list(ast.walk(tree))
+    # ast.unparse changes f-string quoting across Python patch releases.
+    # Located expressions retain their authored spelling on every platform.
+    for node in nodes:
+        source = ast.get_source_segment(text, node)
+        if source is not None:
+            node._fabric_source = source
     docstrings: dict[int, str] = {}
     for node in nodes:
         if isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):

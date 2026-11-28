@@ -20,10 +20,15 @@
   "kafka": "4.0.0",
   "n8n": "2.49.8",
   "tests": {
-    "passed": 60,
+    "passed": 63,
     "skipped": 0,
-    "seconds": 189.97,
+    "seconds": 112.81,
     "branch_aware_percent": 95.95
   },
-  "scope": "local synthetic prototype acceptance; not production validation"
+  "scope": "local synthetic prototype acceptance; not production validation",
+  "core_only_install": "real query passed without NumPy or AI frameworks",
+  "documentation_python_versions": [
+    "3.12.3",
+    "3.12.13"
+  ]
 }

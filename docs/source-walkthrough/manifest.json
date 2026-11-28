@@ -8,8 +8,8 @@
     },
     {
       "source": ".github/workflows/ci.yml",
-      "sha256": "8942da6a44976b6ad80362ec82ea2417c8e685997418c9a36b75f1e1d4a6ba30",
-      "lines": 34
+      "sha256": "24d100b3d9c2b584bacbde975a1db9aa02e9f757cf4d6ca832617ecda56db64b",
+      "lines": 43
     },
     {
       "source": ".gitignore",
@@ -78,7 +78,7 @@
     },
     {
       "source": "infra/compose.yaml",
-      "sha256": "dfe4845cc9b1b531d62272416f715da4e499a92956d117be818b0da2257f2d77",
+      "sha256": "b3604da582d3a49e7fd6681fdd807f3ad0dbf2bbf2122e5d2a38dae7d1e6e8cf",
       "lines": 92
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "source": "pyproject.toml",
-      "sha256": "b237f5a58cc7ea137c0c58d8b2182e11ea5272c358c0ebc396876637f4a61bac",
+      "sha256": "5328fa42e215e2a26ed2dc487581a005ceb75a3ebc90cc275ba36d730e1add90",
       "lines": 64
     },
     {
@@ -247,14 +247,19 @@
       "lines": 378
     },
     {
+      "source": "tests/unit/test_documentation.py",
+      "sha256": "858684f83122d599843564110c0545fe8c26a9f5f69898641ab860f560f19f61",
+      "lines": 43
+    },
+    {
       "source": "tests/unit/test_http_limits.py",
       "sha256": "d9b0f9b3990ca445cedc45fdd36a7470f8c171ae2f1b3f2dc7892710932b8342",
       "lines": 85
     },
     {
       "source": "tools/documentation.py",
-      "sha256": "2e76850ad710e7b0f8de7e493aeaeaf531f5aaf92eaaca1aed35d457db8606f8",
-      "lines": 432
+      "sha256": "faa86fcfc0121fb2ea63bba89d78234f5fb427a520b61e708115b17b086776d7",
+      "lines": 441
     },
     {
       "source": "tools/verify_workflow.py",

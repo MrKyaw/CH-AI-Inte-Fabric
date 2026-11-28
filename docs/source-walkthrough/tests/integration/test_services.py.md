@@ -142,7 +142,7 @@ Define `test_kafka_replay_acknowledges_and_resolves_duplicates(client: FabricCli
     topic = f"fabric-test-{uuid4().hex}"
 ```
 
-Set `topic` from `f'fabric-test-{uuid4().hex}'`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `topic` from `f"fabric-test-{uuid4().hex}"`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 18
 
@@ -158,7 +158,7 @@ Set `source` from `uuid4().hex`. Within `test_kafka_replay_acknowledges_and_reso
     document = Document(
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         tenant_id=client.config.tenant_id,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         document_id=source,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         text="Kafka replay retains a stable identity.",
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         embedding=[1.0, 0.0, 0.0],
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         model_version=client.config.model_version,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         metadata={"source": source},
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Kafka replay retains a stable identity.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Kafka replay retains a stable identity.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 26
 
@@ -230,7 +230,7 @@ Require `publish_documents(&#91;document&#93;, topic=topic, timeout=30) == 1`; a
     last_group = ""
 ```
 
-Set `last_group` from `''`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `last_group` from `""`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 29
 
@@ -246,7 +246,7 @@ Process each `_` from `range(2)`. Within `test_kafka_replay_acknowledges_and_res
         last_group = f"replay-{uuid4()}"
 ```
 
-Set `last_group` from `f'replay-{uuid4()}'`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `last_group` from `f"replay-{uuid4()}"`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Set `last_group` from `f'replay-{uuid4()}'`. Within `test_kafka_replay_acknowled
         assert (
 ```
 
-Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30) == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30)             == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Require `replay_documents(client, topic=topic, group_id=last_group, max_messages
             replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30)
 ```
 
-Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30) == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30)             == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Require `replay_documents(client, topic=topic, group_id=last_group, max_messages
             == 1
 ```
 
-Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30) == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Require `replay_documents(client, topic=topic, group_id=last_group, max_messages=1, timeout=30)             == 1`; a false result fails this assertion. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 34
 
@@ -286,7 +286,7 @@ Close the multi-line expression for the surrounding statement. Within `test_kafk
     hits = client.search_vectors([1.0, 0.0, 0.0], k=10, metadata={"source": source})
 ```
 
-Set `hits` from `client.search_vectors(&#91;1.0, 0.0, 0.0&#93;, k=10, metadata={'source': source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
+Set `hits` from `client.search_vectors(&#91;1.0, 0.0, 0.0&#93;, k=10, metadata={"source": source})`. Within `test_kafka_replay_acknowledges_and_resolves_duplicates`.
 
 ### Line 36
 
@@ -374,7 +374,7 @@ Set `embedder` from `LocalEmbedder()`. Within `test_real_local_embeddings_and_ra
     texts = [
 ```
 
-Set `texts` from `&#91;'Historical feature joins prevent future data leakage using event and availability cutoffs.', 'Kafka sends messages between producers and consumers through topics.', 'Vectors rank document embeddings by cosine similarity.'&#93;`. Within `test_real_local_embeddings_and_rag`.
+Set `texts` from `&#91;         "Historical feature joins prevent future data leakage "         "using event and availability cutoffs.",         "Kafka sends messages between producers and consumers through topics.",         "Vectors rank document embeddings by cosine similarity.",     &#93;`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Set `texts` from `&#91;'Historical feature joins prevent future data leakage usi
         "Historical feature joins prevent future data leakage "
 ```
 
-Set `texts` from `&#91;'Historical feature joins prevent future data leakage using event and availability cutoffs.', 'Kafka sends messages between producers and consumers through topics.', 'Vectors rank document embeddings by cosine similarity.'&#93;`. Within `test_real_local_embeddings_and_rag`.
+Set `texts` from `&#91;         "Historical feature joins prevent future data leakage "         "using event and availability cutoffs.",         "Kafka sends messages between producers and consumers through topics.",         "Vectors rank document embeddings by cosine similarity.",     &#93;`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `texts` from `&#91;'Historical feature joins prevent future data leakage usi
         "using event and availability cutoffs.",
 ```
 
-Set `texts` from `&#91;'Historical feature joins prevent future data leakage using event and availability cutoffs.', 'Kafka sends messages between producers and consumers through topics.', 'Vectors rank document embeddings by cosine similarity.'&#93;`. Within `test_real_local_embeddings_and_rag`.
+Set `texts` from `&#91;         "Historical feature joins prevent future data leakage "         "using event and availability cutoffs.",         "Kafka sends messages between producers and consumers through topics.",         "Vectors rank document embeddings by cosine similarity.",     &#93;`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `texts` from `&#91;'Historical feature joins prevent future data leakage usi
         "Kafka sends messages between producers and consumers through topics.",
 ```
 
-Set `texts` from `&#91;'Historical feature joins prevent future data leakage using event and availability cutoffs.', 'Kafka sends messages between producers and consumers through topics.', 'Vectors rank document embeddings by cosine similarity.'&#93;`. Within `test_real_local_embeddings_and_rag`.
+Set `texts` from `&#91;         "Historical feature joins prevent future data leakage "         "using event and availability cutoffs.",         "Kafka sends messages between producers and consumers through topics.",         "Vectors rank document embeddings by cosine similarity.",     &#93;`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `texts` from `&#91;'Historical feature joins prevent future data leakage usi
         "Vectors rank document embeddings by cosine similarity.",
 ```
 
-Set `texts` from `&#91;'Historical feature joins prevent future data leakage using event and availability cutoffs.', 'Kafka sends messages between producers and consumers through topics.', 'Vectors rank document embeddings by cosine similarity.'&#93;`. Within `test_real_local_embeddings_and_rag`.
+Set `texts` from `&#91;         "Historical feature joins prevent future data leakage "         "using event and availability cutoffs.",         "Kafka sends messages between producers and consumers through topics.",         "Vectors rank document embeddings by cosine similarity.",     &#93;`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 51
 
@@ -422,7 +422,7 @@ Close the multi-line expression for the surrounding statement. Within `test_real
     query = "How do point in time feature joins avoid future information?"
 ```
 
-Set `query` from `'How do point in time feature joins avoid future information?'`. Within `test_real_local_embeddings_and_rag`.
+Set `query` from `"How do point in time feature joins avoid future information?"`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 53
 
@@ -470,7 +470,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         embedder.embed([""])
 ```
 
-Evaluate `embedder.embed(&#91;''&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `embedder.embed(&#91;""&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Evaluate `embedder.embed(&#91;''&#93;)` for its documented operation or side eff
     config = client.config.model_copy(
 ```
 
-Set `config` from `client.config.model_copy(update={'dimensions': DIMENSIONS, 'model_version': MODEL_VERSION})`. Within `test_real_local_embeddings_and_rag`.
+Set `config` from `client.config.model_copy(         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}     )`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Set `config` from `client.config.model_copy(update={'dimensions': DIMENSIONS, 'm
         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}
 ```
 
-Set `config` from `client.config.model_copy(update={'dimensions': DIMENSIONS, 'model_version': MODEL_VERSION})`. Within `test_real_local_embeddings_and_rag`.
+Set `config` from `client.config.model_copy(         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}     )`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 61
 
@@ -518,7 +518,7 @@ Enter resource context `FabricClient(FabricConfig.model_validate(config.model_du
         model_client.insert_documents(
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
             [
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                 Document(
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     tenant_id=config.tenant_id,
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     document_id=f"{source}-{index}",
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     text=text,
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     embedding=vector,
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     model_version=MODEL_VERSION,
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id
                     metadata={"source": source},
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 73
 
@@ -598,7 +598,7 @@ Close the multi-line expression for the surrounding statement. Within `test_real
                 for index, (text, vector) in enumerate(zip(texts, vectors[:3], strict=True))
 ```
 
-Evaluate `model_client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'{source}-{index}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'source': source}) for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))&#93;)` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
+Evaluate `model_client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"{source}-{index}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"source": source},                 )                 for index, (text, vector) in enumerate(zip(texts, vectors&#91;:3&#93;, strict=True))             &#93;         )` for its documented operation or side effect. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 75
 
@@ -622,7 +622,7 @@ Close the multi-line expression for the surrounding statement. Within `test_real
         result = ExtractiveRag(model_client).answer(vectors[-1], k=1, metadata={"source": source})
 ```
 
-Set `result` from `ExtractiveRag(model_client).answer(vectors&#91;-1&#93;, k=1, metadata={'source': source})`. Within `test_real_local_embeddings_and_rag`.
+Set `result` from `ExtractiveRag(model_client).answer(vectors&#91;-1&#93;, k=1, metadata={"source": source})`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 78
 
@@ -638,7 +638,7 @@ Require `result.sources&#91;0&#93;.document.text == texts&#91;0&#93;`; a false r
         assert result.answer.startswith("[1]")
 ```
 
-Require `result.answer.startswith('&#91;1&#93;')`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
+Require `result.answer.startswith("&#91;1&#93;")`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 80
 
@@ -662,7 +662,7 @@ Record the implementation rationale or boundary: Quantized ONNX inference depend
         assert np.asarray(offline.embed([*texts, query])) == pytest.approx(
 ```
 
-Require `np.asarray(offline.embed(&#91;*texts, query&#93;)) == pytest.approx(np.asarray(vectors), abs=1e-06)`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
+Require `np.asarray(offline.embed(&#91;*texts, query&#93;)) == pytest.approx(             np.asarray(vectors), abs=1e-6         )`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Require `np.asarray(offline.embed(&#91;*texts, query&#93;)) == pytest.approx(np.
             np.asarray(vectors), abs=1e-6
 ```
 
-Require `np.asarray(offline.embed(&#91;*texts, query&#93;)) == pytest.approx(np.asarray(vectors), abs=1e-06)`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
+Require `np.asarray(offline.embed(&#91;*texts, query&#93;)) == pytest.approx(             np.asarray(vectors), abs=1e-6         )`; a false result fails this assertion. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 84
 
@@ -694,7 +694,7 @@ Record the implementation rationale or boundary: A separately embedded user quer
         separate = ExtractiveRag(model_client).answer(
 ```
 
-Set `separate` from `ExtractiveRag(model_client).answer(offline.embed(&#91;query&#93;)&#91;0&#93;, k=1, metadata={'source': source})`. Within `test_real_local_embeddings_and_rag`.
+Set `separate` from `ExtractiveRag(model_client).answer(             offline.embed(&#91;query&#93;)&#91;0&#93;, k=1, metadata={"source": source}         )`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Set `separate` from `ExtractiveRag(model_client).answer(offline.embed(&#91;query
             offline.embed([query])[0], k=1, metadata={"source": source}
 ```
 
-Set `separate` from `ExtractiveRag(model_client).answer(offline.embed(&#91;query&#93;)&#91;0&#93;, k=1, metadata={'source': source})`. Within `test_real_local_embeddings_and_rag`.
+Set `separate` from `ExtractiveRag(model_client).answer(             offline.embed(&#91;query&#93;)&#91;0&#93;, k=1, metadata={"source": source}         )`. Within `test_real_local_embeddings_and_rag`.
 
 ### Line 88
 

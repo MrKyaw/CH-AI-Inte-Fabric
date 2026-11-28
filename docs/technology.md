@@ -9,7 +9,7 @@ Exact resolved Python versions are recorded in `uv.lock`; container selections a
 | ClickHouse | Analytical storage, cosine ranking, feature history | Real database, not an in-memory substitute; parameterized values and validated identifiers |
 | `clickhouse-connect` | HTTP transport, conversion and authentication | Composed through documented public APIs; upstream network/session behavior is retained |
 | asyncio and threads | Async-facing I/O around blocking transport where used | Bound admission and worker count; thread cancellation does not terminate server work |
-| NumPy | Numeric/vector input and deterministic numerical checks | Validate dimensions and finite values; no GPU required |
+| NumPy | Optional `data` extra for numeric input and deterministic numerical checks | Core-only installation/querying works without NumPy or AI frameworks; no GPU required |
 | Pandas and Arrow | Optional tabular ingestion | Database schema remains explicit; unsupported object/nested values fail visibly |
 | FastEmbed | Optional CPU-local embeddings | Named model and fixed output dimensions; download/cache requirements are explicit |
 | LangChain Core | Optional vector-store/retriever contract | Adapter implements pinned public interfaces; no private upstream inheritance |

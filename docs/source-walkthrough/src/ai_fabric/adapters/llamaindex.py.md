@@ -326,7 +326,7 @@ Select the branch using `add_kwargs`. Within `add`.
             raise ValueError("unsupported add arguments")
 ```
 
-Stop this path with `ValueError('unsupported add arguments')`; preserve the failure rather than reporting success. Within `add`.
+Stop this path with `ValueError("unsupported add arguments")`; preserve the failure rather than reporting success. Within `add`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Stop this path with `ValueError('unsupported add arguments')`; preserve the fail
         documents = [
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
             Document(
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 tenant_id=self._client.config.tenant_id,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 document_id=node.node_id,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 text=node.get_content(),
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 embedding=node.get_embedding(),
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 model_version=self._client.config.model_version,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 49
 
@@ -406,7 +406,7 @@ Close the multi-line expression for the surrounding statement. Within `add`.
             for node in nodes
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=node.node_id, text=node.get_content(), embedding=node.get_embedding(), model_version=self._client.config.model_version, metadata={**node.metadata, '__ref_doc_id': node.ref_doc_id or node.node_id}) for node in nodes&#93;`. Within `add`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=node.node_id,                 text=node.get_content(),                 embedding=node.get_embedding(),                 model_version=self._client.config.model_version,                 metadata={**node.metadata, "__ref_doc_id": node.ref_doc_id or node.node_id},             )             for node in nodes         &#93;`. Within `add`.
 
 ### Line 51
 
@@ -462,7 +462,7 @@ Select the branch using `delete_kwargs`. Within `delete`.
             raise ValueError("unsupported delete arguments")
 ```
 
-Stop this path with `ValueError('unsupported delete arguments')`; preserve the failure rather than reporting success. Within `delete`.
+Stop this path with `ValueError("unsupported delete arguments")`; preserve the failure rather than reporting success. Within `delete`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Stop this path with `ValueError('unsupported delete arguments')`; preserve the f
         rows = self._client.query(
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
             "AND model_version = {model:String} AND metadata[{key:String}] = {ref:String}",
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
             {
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
                 "tenant": self._client.config.tenant_id,
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 63
 
@@ -510,7 +510,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
                 "model": self._client.config.model_version,
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
                 "key": "__ref_doc_id",
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHE
                 "ref": ref_doc_id,
 ```
 
-Set `rows` from `self._client.query('SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}', {'tenant': self._client.config.tenant_id, 'model': self._client.config.model_version, 'key': '__ref_doc_id', 'ref': ref_doc_id}).rows`. Within `delete`.
+Set `rows` from `self._client.query(             "SELECT document_id FROM documents FINAL WHERE tenant_id = {tenant:String} "             "AND model_version = {model:String} AND metadata&#91;{key:String}&#93; = {ref:String}",             {                 "tenant": self._client.config.tenant_id,                 "model": self._client.config.model_version,                 "key": "__ref_doc_id",                 "ref": ref_doc_id,             },         ).rows`. Within `delete`.
 
 ### Line 66
 
@@ -622,7 +622,7 @@ Select the branch using `node_ids is None or filters is not None or delete_kwarg
             raise ValueError("delete_nodes requires explicit node IDs without filters")
 ```
 
-Stop this path with `ValueError('delete_nodes requires explicit node IDs without filters')`; preserve the failure rather than reporting success. Within `delete_nodes`.
+Stop this path with `ValueError("delete_nodes requires explicit node IDs without filters")`; preserve the failure rather than reporting success. Within `delete_nodes`.
 
 ### Line 78
 
@@ -662,7 +662,7 @@ Select the branch using `kwargs or query.mode != VectorStoreQueryMode.DEFAULT`. 
             raise ValueError("only default dense-vector search is supported")
 ```
 
-Stop this path with `ValueError('only default dense-vector search is supported')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("only default dense-vector search is supported")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Stop this path with `ValueError('only default dense-vector search is supported')
         if (
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
             query.doc_ids is not None
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
             or query.node_ids is not None
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
             or any(
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                 value is not None
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                 for value in (
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.alpha,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.output_fields,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.embedding_field,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 92
 
@@ -742,7 +742,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.mmr_threshold,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 93
 
@@ -750,7 +750,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.sparse_top_k,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 94
 
@@ -758,7 +758,7 @@ Select the branch using `query.doc_ids is not None or query.node_ids is not None
                     query.hybrid_top_k,
 ```
 
-Select the branch using `query.doc_ids is not None or query.node_ids is not None or any((value is not None for value in (query.alpha, query.output_fields, query.embedding_field, query.mmr_threshold, query.sparse_top_k, query.hybrid_top_k)))`. Within `query`.
+Select the branch using `query.doc_ids is not None             or query.node_ids is not None             or any(                 value is not None                 for value in (                     query.alpha,                     query.output_fields,                     query.embedding_field,                     query.mmr_threshold,                     query.sparse_top_k,                     query.hybrid_top_k,                 )             )`. Within `query`.
 
 ### Line 95
 
@@ -790,7 +790,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
             raise ValueError("document, node, and hybrid query controls are unsupported")
 ```
 
-Stop this path with `ValueError('document, node, and hybrid query controls are unsupported')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("document, node, and hybrid query controls are unsupported")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 99
 
@@ -806,7 +806,7 @@ Select the branch using `query.query_embedding is None`. Within `query`.
             raise ValueError("query_embedding is required")
 ```
 
-Stop this path with `ValueError('query_embedding is required')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("query_embedding is required")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 101
 
@@ -838,7 +838,7 @@ Select the branch using `query.filters.condition != FilterCondition.AND`. Within
                 raise ValueError("only AND metadata filters are supported")
 ```
 
-Stop this path with `ValueError('only AND metadata filters are supported')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("only AND metadata filters are supported")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 105
 
@@ -862,7 +862,7 @@ Select the branch using `not isinstance(item, MetadataFilter) or item.operator !
                     raise ValueError("only flat equality metadata filters are supported")
 ```
 
-Stop this path with `ValueError('only flat equality metadata filters are supported')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("only flat equality metadata filters are supported")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 108
 
@@ -878,7 +878,7 @@ Select the branch using `not isinstance(item.value, str)`. Within `query`.
                     raise ValueError("metadata values must be strings")
 ```
 
-Stop this path with `ValueError('metadata values must be strings')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("metadata values must be strings")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 110
 
@@ -894,7 +894,7 @@ Select the branch using `item.key in metadata`. Within `query`.
                     raise ValueError("duplicate metadata filter keys are unsupported")
 ```
 
-Stop this path with `ValueError('duplicate metadata filter keys are unsupported')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("duplicate metadata filter keys are unsupported")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 112
 
@@ -910,7 +910,7 @@ Set `metadata&#91;item.key&#93;` from `item.value`. Within `query`.
         hits = self._client.search_vectors(
 ```
 
-Set `hits` from `self._client.search_vectors(query.query_embedding, k=query.similarity_top_k, metadata=metadata or None)`. Within `query`.
+Set `hits` from `self._client.search_vectors(             query.query_embedding, k=query.similarity_top_k, metadata=metadata or None         )`. Within `query`.
 
 ### Line 114
 
@@ -918,7 +918,7 @@ Set `hits` from `self._client.search_vectors(query.query_embedding, k=query.simi
             query.query_embedding, k=query.similarity_top_k, metadata=metadata or None
 ```
 
-Set `hits` from `self._client.search_vectors(query.query_embedding, k=query.similarity_top_k, metadata=metadata or None)`. Within `query`.
+Set `hits` from `self._client.search_vectors(             query.query_embedding, k=query.similarity_top_k, metadata=metadata or None         )`. Within `query`.
 
 ### Line 115
 
@@ -934,7 +934,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
         return VectorStoreQueryResult(
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
             nodes=[
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 118
 
@@ -950,7 +950,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                 TextNode(
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 119
 
@@ -958,7 +958,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                     id_=hit.document.document_id,
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 120
 
@@ -966,7 +966,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                     text=hit.document.text,
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 121
 
@@ -974,7 +974,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                     embedding=hit.document.embedding,
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 122
 
@@ -982,7 +982,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                     metadata={
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 123
 
@@ -990,7 +990,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 124
 
@@ -1006,7 +1006,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
                     relationships={
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 126
 
@@ -1014,7 +1014,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                         NodeRelationship.SOURCE: RelatedNodeInfo(
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 127
 
@@ -1022,7 +1022,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                             node_id=hit.document.metadata.get(
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 128
 
@@ -1030,7 +1030,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
                                 "__ref_doc_id", hit.document.document_id
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 129
 
@@ -1070,7 +1070,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
                 for hit in hits
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 134
 
@@ -1086,7 +1086,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
             similarities=[hit.score for hit in hits],
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 136
 
@@ -1094,7 +1094,7 @@ Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id,
             ids=[hit.document.document_id for hit in hits],
 ```
 
-Return `VectorStoreQueryResult(nodes=&#91;TextNode(id_=hit.document.document_id, text=hit.document.text, embedding=hit.document.embedding, metadata={k: v for k, v in hit.document.metadata.items() if k != '__ref_doc_id'}, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=hit.document.metadata.get('__ref_doc_id', hit.document.document_id))}) for hit in hits&#93;, similarities=&#91;hit.score for hit in hits&#93;, ids=&#91;hit.document.document_id for hit in hits&#93;)` to the caller. Within `query`.
+Return `VectorStoreQueryResult(             nodes=&#91;                 TextNode(                     id_=hit.document.document_id,                     text=hit.document.text,                     embedding=hit.document.embedding,                     metadata={                         k: v for k, v in hit.document.metadata.items() if k != "__ref_doc_id"                     },                     relationships={                         NodeRelationship.SOURCE: RelatedNodeInfo(                             node_id=hit.document.metadata.get(                                 "__ref_doc_id", hit.document.document_id                             )                         )                     },                 )                 for hit in hits             &#93;,             similarities=&#91;hit.score for hit in hits&#93;,             ids=&#91;hit.document.document_id for hit in hits&#93;,         )` to the caller. Within `query`.
 
 ### Line 137
 

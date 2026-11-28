@@ -4,7 +4,7 @@ Generated; edit the source or generator, then regenerate.
 
 Purpose: the behavior defined by this source file.
 
-SHA-256: `b237f5a58cc7ea137c0c58d8b2182e11ea5272c358c0ebc396876637f4a61bac` · 64 source lines.
+SHA-256: `5328fa42e215e2a26ed2dc487581a005ceb75a3ebc90cc275ba36d730e1add90` · 64 source lines.
 
 [Source](../../pyproject.toml) · [Walkthrough index](index.md)
 
@@ -99,10 +99,10 @@ Set `license` to `"Apache-2.0"` in `project`.
 ### Line 12
 
 ```text
-dependencies = ["clickhouse-connect>=0.9,<1", "pydantic>=2.11,<3", "numpy>=2,<3", "opentelemetry-api>=1.30,<2"]
+dependencies = ["clickhouse-connect>=0.9,<1", "pydantic>=2.11,<3", "opentelemetry-api>=1.30,<2"]
 ```
 
-Set `dependencies` to `&#91;"clickhouse-connect>=0.9,<1", "pydantic>=2.11,<3", "numpy>=2,<3", "opentelemetry-api>=1.30,<2"&#93;` in `project`.
+Set `dependencies` to `&#91;"clickhouse-connect>=0.9,<1", "pydantic>=2.11,<3", "opentelemetry-api>=1.30,<2"&#93;` in `project`.
 
 ### Line 13
 
@@ -123,10 +123,10 @@ Select the `project.optional-dependencies` configuration table.
 ### Line 15
 
 ```text
-data = ["pandas>=2.2,<3", "pyarrow>=19,<24"]
+data = ["numpy>=2,<3", "pandas>=2.2,<3", "pyarrow>=19,<24"]
 ```
 
-Set `data` to `&#91;"pandas>=2.2,<3", "pyarrow>=19,<24"&#93;` in `project.optional-dependencies`.
+Set `data` to `&#91;"numpy>=2,<3", "pandas>=2.2,<3", "pyarrow>=19,<24"&#93;` in `project.optional-dependencies`.
 
 ### Line 16
 

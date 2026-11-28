@@ -102,7 +102,7 @@ Set `config` from `FabricConfig.from_env()`. Within `main`.
     document = Document(
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 13
 
@@ -110,7 +110,7 @@ Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-ex
         tenant_id=config.tenant_id,
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 14
 
@@ -118,7 +118,7 @@ Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-ex
         document_id="stream-example",
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 15
 
@@ -126,7 +126,7 @@ Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-ex
         text="A stable identifier survives Kafka replay.",
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 16
 
@@ -134,7 +134,7 @@ Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-ex
         embedding=[1.0] + [0.0] * (config.dimensions - 1),
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-ex
         model_version=config.model_version,
 ```
 
-Set `document` from `Document(tenant_id=config.tenant_id, document_id='stream-example', text='A stable identifier survives Kafka replay.', embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1), model_version=config.model_version)`. Within `main`.
+Set `document` from `Document(         tenant_id=config.tenant_id,         document_id="stream-example",         text="A stable identifier survives Kafka replay.",         embedding=&#91;1.0&#93; + &#91;0.0&#93; * (config.dimensions - 1),         model_version=config.model_version,     )`. Within `main`.
 
 ### Line 18
 
@@ -158,7 +158,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
     topic = "fabric-documents"
 ```
 
-Set `topic` from `'fabric-documents'`. Within `main`.
+Set `topic` from `"fabric-documents"`. Within `main`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `topic` from `'fabric-documents'`. Within `main`.
     print({"published": publish_documents([document], topic=topic)})
 ```
 
-Evaluate `print({'published': publish_documents(&#91;document&#93;, topic=topic)})` for its documented operation or side effect. Within `main`.
+Evaluate `print({"published": publish_documents(&#91;document&#93;, topic=topic)})` for its documented operation or side effect. Within `main`.
 
 ### Line 21
 
@@ -182,7 +182,7 @@ Enter resource context `FabricClient(config)` and run its cleanup on exit. Withi
         count = replay_documents(
 ```
 
-Set `count` from `replay_documents(client, topic=topic, group_id=f'fabric-demo-{uuid4()}', max_messages=1)`. Within `main`.
+Set `count` from `replay_documents(             client, topic=topic, group_id=f"fabric-demo-{uuid4()}", max_messages=1         )`. Within `main`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `count` from `replay_documents(client, topic=topic, group_id=f'fabric-demo-{
             client, topic=topic, group_id=f"fabric-demo-{uuid4()}", max_messages=1
 ```
 
-Set `count` from `replay_documents(client, topic=topic, group_id=f'fabric-demo-{uuid4()}', max_messages=1)`. Within `main`.
+Set `count` from `replay_documents(             client, topic=topic, group_id=f"fabric-demo-{uuid4()}", max_messages=1         )`. Within `main`.
 
 ### Line 24
 
@@ -206,7 +206,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
         print({"consumed": count})
 ```
 
-Evaluate `print({'consumed': count})` for its documented operation or side effect. Within `main`.
+Evaluate `print({"consumed": count})` for its documented operation or side effect. Within `main`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Evaluate `print({'consumed': count})` for its documented operation or side effec
         print(
 ```
 
-Evaluate `print(&#91;hit.model_dump(mode='json') for hit in client.search_vectors(document.embedding, k=1)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `print(             &#91;hit.model_dump(mode="json") for hit in client.search_vectors(document.embedding, k=1)&#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Evaluate `print(&#91;hit.model_dump(mode='json') for hit in client.search_vector
             [hit.model_dump(mode="json") for hit in client.search_vectors(document.embedding, k=1)]
 ```
 
-Evaluate `print(&#91;hit.model_dump(mode='json') for hit in client.search_vectors(document.embedding, k=1)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `print(             &#91;hit.model_dump(mode="json") for hit in client.search_vectors(document.embedding, k=1)&#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 28
 
@@ -254,7 +254,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 32
 

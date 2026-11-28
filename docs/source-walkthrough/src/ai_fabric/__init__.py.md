@@ -198,7 +198,7 @@ Separate logical steps without changing execution.
 __all__ = [
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "AmbiguousWriteError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "AsyncFabricClient",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "ClosedError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "Document",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "FabricClient",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "FabricConfig",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "FabricError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "FeatureEvent",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "FeatureValue",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "InsertReceipt",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "QueryError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "QueryResult",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "QueueFullError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "RagAnswer",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "SearchHit",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedErro
     "TenantError",
 ```
 
-Set `__all__` from `&#91;'AmbiguousWriteError', 'AsyncFabricClient', 'ClosedError', 'Document', 'FabricClient', 'FabricConfig', 'FabricError', 'FeatureEvent', 'FeatureValue', 'InsertReceipt', 'QueryError', 'QueryResult', 'QueueFullError', 'RagAnswer', 'SearchHit', 'TenantError'&#93;`. At module initialization.
+Set `__all__` from `&#91;     "AmbiguousWriteError",     "AsyncFabricClient",     "ClosedError",     "Document",     "FabricClient",     "FabricConfig",     "FabricError",     "FeatureEvent",     "FeatureValue",     "InsertReceipt",     "QueryError",     "QueryResult",     "QueueFullError",     "RagAnswer",     "SearchHit",     "TenantError", &#93;`. At module initialization.
 
 ### Line 41
 

@@ -230,7 +230,7 @@ Define `make_document(tenant: str, document_id: str, vector: list&#91;float&#93;
     return Document.model_validate(
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
         {
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
             "tenant_id": tenant,
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
             "document_id": document_id,
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
             "text": "Source " + document_id,
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
             "embedding": vector,
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id
             "model_version": "test",
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 35
 
@@ -294,7 +294,7 @@ Close the multi-line expression for the surrounding statement. Within `make_docu
         | values
 ```
 
-Return `Document.model_validate({'tenant_id': tenant, 'document_id': document_id, 'text': 'Source ' + document_id, 'embedding': vector, 'model_version': 'test'} | values)` to the caller. Within `make_document`.
+Return `Document.model_validate(         {             "tenant_id": tenant,             "document_id": document_id,             "text": "Source " + document_id,             "embedding": vector,             "model_version": "test",         }         | values     )` to the caller. Within `make_document`.
 
 ### Line 37
 
@@ -334,7 +334,7 @@ Define `test_typed_parameters_conversion_and_null_round_trip(client: FabricClien
     client.command("""CREATE TABLE conversion (
 ```
 
-Evaluate `client.command("CREATE TABLE conversion (\n        id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),\n        values Array(Int64)) ENGINE=MergeTree ORDER BY id")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.command("""CREATE TABLE conversion (         id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),         values Array(Int64)) ENGINE=MergeTree ORDER BY id""")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Evaluate `client.command("CREATE TABLE conversion (\n        id UInt64, amount N
         id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),
 ```
 
-Evaluate `client.command("CREATE TABLE conversion (\n        id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),\n        values Array(Int64)) ENGINE=MergeTree ORDER BY id")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.command("""CREATE TABLE conversion (         id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),         values Array(Int64)) ENGINE=MergeTree ORDER BY id""")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Evaluate `client.command("CREATE TABLE conversion (\n        id UInt64, amount N
         values Array(Int64)) ENGINE=MergeTree ORDER BY id""")
 ```
 
-Evaluate `client.command("CREATE TABLE conversion (\n        id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),\n        values Array(Int64)) ENGINE=MergeTree ORDER BY id")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.command("""CREATE TABLE conversion (         id UInt64, amount Nullable(Float64), timestamp Nullable(DateTime64(6, 'UTC')),         values Array(Int64)) ENGINE=MergeTree ORDER BY id""")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 44
 
@@ -366,7 +366,7 @@ Set `instant` from `datetime(2025, 2, 3, 4, 5, 6, 123456, tzinfo=UTC)`. Within `
     receipt = client.insert_dataframe(
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
         "conversion",
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
         pd.DataFrame(
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
             {
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
                 "id": [1, 2],
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
                 "amount": [1.25, None],
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
                 "timestamp": [instant, pd.NaT],
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#
                 "values": [[1, 2], []],
 ```
 
-Set `receipt` from `client.insert_dataframe('conversion', pd.DataFrame({'id': &#91;1, 2&#93;, 'amount': &#91;1.25, None&#93;, 'timestamp': &#91;instant, pd.NaT&#93;, 'values': &#91;&#91;1, 2&#93;, &#91;&#93;&#93;}))`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `receipt` from `client.insert_dataframe(         "conversion",         pd.DataFrame(             {                 "id": &#91;1, 2&#93;,                 "amount": &#91;1.25, None&#93;,                 "timestamp": &#91;instant, pd.NaT&#93;,                 "values": &#91;&#91;1, 2&#93;, &#91;&#93;&#93;,             }         ),     )`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 53
 
@@ -462,7 +462,7 @@ Require `receipt.rows == 2 and receipt.batches == 1`; a false result fails this 
     client.insert_arrow(
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
         "conversion",
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
         pa.table(
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
             {
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
                 "id": pa.array([3], type=pa.uint64()),
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
                 "amount": [None],
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 63
 
@@ -510,7 +510,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
                 "timestamp": pa.array([instant], type=pa.timestamp("us", tz="UTC")),
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;
                 "values": [[3]],
 ```
 
-Evaluate `client.insert_arrow('conversion', pa.table({'id': pa.array(&#91;3&#93;, type=pa.uint64()), 'amount': &#91;None&#93;, 'timestamp': pa.array(&#91;instant&#93;, type=pa.timestamp('us', tz='UTC')), 'values': &#91;&#91;3&#93;&#93;}))` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_arrow(         "conversion",         pa.table(             {                 "id": pa.array(&#91;3&#93;, type=pa.uint64()),                 "amount": &#91;None&#93;,                 "timestamp": pa.array(&#91;instant&#93;, type=pa.timestamp("us", tz="UTC")),                 "values": &#91;&#91;3&#93;&#93;,             }         ),     )` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 65
 
@@ -550,7 +550,7 @@ Close the multi-line expression for the surrounding statement. Within `test_type
     rows = client.query(
 ```
 
-Set `rows` from `client.query('SELECT * FROM conversion WHERE id >= {minimum:UInt64} ORDER BY id', {'minimum': 1}).dictionaries()`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `rows` from `client.query(         "SELECT * FROM conversion WHERE id >= {minimum:UInt64} ORDER BY id", {"minimum": 1}     ).dictionaries()`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Set `rows` from `client.query('SELECT * FROM conversion WHERE id >= {minimum:UIn
         "SELECT * FROM conversion WHERE id >= {minimum:UInt64} ORDER BY id", {"minimum": 1}
 ```
 
-Set `rows` from `client.query('SELECT * FROM conversion WHERE id >= {minimum:UInt64} ORDER BY id', {'minimum': 1}).dictionaries()`. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Set `rows` from `client.query(         "SELECT * FROM conversion WHERE id >= {minimum:UInt64} ORDER BY id", {"minimum": 1}     ).dictionaries()`. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 70
 
@@ -574,7 +574,7 @@ Close the multi-line expression for the surrounding statement. Within `test_type
     assert rows[0] == {"id": 1, "amount": 1.25, "timestamp": instant, "values": [1, 2]}
 ```
 
-Require `rows&#91;0&#93; == {'id': 1, 'amount': 1.25, 'timestamp': instant, 'values': &#91;1, 2&#93;}`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `rows&#91;0&#93; == {"id": 1, "amount": 1.25, "timestamp": instant, "values": &#91;1, 2&#93;}`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Require `rows&#91;0&#93; == {'id': 1, 'amount': 1.25, 'timestamp': instant, 'val
     assert rows[1] == {"id": 2, "amount": None, "timestamp": None, "values": []}
 ```
 
-Require `rows&#91;1&#93; == {'id': 2, 'amount': None, 'timestamp': None, 'values': &#91;&#93;}`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `rows&#91;1&#93; == {"id": 2, "amount": None, "timestamp": None, "values": &#91;&#93;}`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Require `rows&#91;1&#93; == {'id': 2, 'amount': None, 'timestamp': None, 'values
     assert rows[2]["amount"] is None and rows[2]["timestamp"] == instant
 ```
 
-Require `rows&#91;2&#93;&#91;'amount'&#93; is None and rows&#91;2&#93;&#91;'timestamp'&#93; == instant`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `rows&#91;2&#93;&#91;"amount"&#93; is None and rows&#91;2&#93;&#91;"timestamp"&#93; == instant`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 74
 
@@ -598,7 +598,7 @@ Require `rows&#91;2&#93;&#91;'amount'&#93; is None and rows&#91;2&#93;&#91;'time
     client.command("CREATE TABLE numeric (a Int64,b Int64) ENGINE=MergeTree ORDER BY a")
 ```
 
-Evaluate `client.command('CREATE TABLE numeric (a Int64,b Int64) ENGINE=MergeTree ORDER BY a')` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.command("CREATE TABLE numeric (a Int64,b Int64) ENGINE=MergeTree ORDER BY a")` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Evaluate `client.command('CREATE TABLE numeric (a Int64,b Int64) ENGINE=MergeTre
     client.insert_numpy("numeric", np.array([[1, 2], [3, 4]]), column_names=["a", "b"])
 ```
 
-Evaluate `client.insert_numpy('numeric', np.array(&#91;&#91;1, 2&#93;, &#91;3, 4&#93;&#93;), column_names=&#91;'a', 'b'&#93;)` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Evaluate `client.insert_numpy("numeric", np.array(&#91;&#91;1, 2&#93;, &#91;3, 4&#93;&#93;), column_names=&#91;"a", "b"&#93;)` for its documented operation or side effect. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Evaluate `client.insert_numpy('numeric', np.array(&#91;&#91;1, 2&#93;, &#91;3, 4
     assert client.query("SELECT * FROM numeric ORDER BY a").rows == ((1, 2), (3, 4))
 ```
 
-Require `client.query('SELECT * FROM numeric ORDER BY a').rows == ((1, 2), (3, 4))`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `client.query("SELECT * FROM numeric ORDER BY a").rows == ((1, 2), (3, 4))`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Require `client.query('SELECT * FROM numeric ORDER BY a').rows == ((1, 2), (3, 4
     assert (
 ```
 
-Require `client.query('SELECT {payload:String}', {'payload': "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93; == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `client.query("SELECT {payload:String}", {"payload": "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93;         == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 78
 
@@ -630,7 +630,7 @@ Require `client.query('SELECT {payload:String}', {'payload': "'; DROP TABLE nume
         client.query("SELECT {payload:String}", {"payload": "'; DROP TABLE numeric; --"}).rows[0][0]
 ```
 
-Require `client.query('SELECT {payload:String}', {'payload': "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93; == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `client.query("SELECT {payload:String}", {"payload": "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93;         == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 79
 
@@ -638,7 +638,7 @@ Require `client.query('SELECT {payload:String}', {'payload': "'; DROP TABLE nume
         == "'; DROP TABLE numeric; --"
 ```
 
-Require `client.query('SELECT {payload:String}', {'payload': "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93; == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
+Require `client.query("SELECT {payload:String}", {"payload": "'; DROP TABLE numeric; --"}).rows&#91;0&#93;&#91;0&#93;         == "'; DROP TABLE numeric; --"`; a false result fails this assertion. Within `test_typed_parameters_conversion_and_null_round_trip`.
 
 ### Line 80
 
@@ -686,7 +686,7 @@ Set `tenant` from `client.config.tenant_id`. Within `test_exact_retrieval_filter
     client.insert_documents(
 ```
 
-Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#93;, metadata={'category': 'sdk'}), make_document(tenant, 'b', &#91;0, 1, 0&#93;, metadata={'category': 'stream'})&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(         &#91;             make_document(tenant, "a", &#91;1, 0, 0&#93;, metadata={"category": "sdk"}),             make_document(tenant, "b", &#91;0, 1, 0&#93;, metadata={"category": "stream"}),         &#93;     )` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#
         [
 ```
 
-Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#93;, metadata={'category': 'sdk'}), make_document(tenant, 'b', &#91;0, 1, 0&#93;, metadata={'category': 'stream'})&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(         &#91;             make_document(tenant, "a", &#91;1, 0, 0&#93;, metadata={"category": "sdk"}),             make_document(tenant, "b", &#91;0, 1, 0&#93;, metadata={"category": "stream"}),         &#93;     )` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#
             make_document(tenant, "a", [1, 0, 0], metadata={"category": "sdk"}),
 ```
 
-Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#93;, metadata={'category': 'sdk'}), make_document(tenant, 'b', &#91;0, 1, 0&#93;, metadata={'category': 'stream'})&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(         &#91;             make_document(tenant, "a", &#91;1, 0, 0&#93;, metadata={"category": "sdk"}),             make_document(tenant, "b", &#91;0, 1, 0&#93;, metadata={"category": "stream"}),         &#93;     )` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#
             make_document(tenant, "b", [0, 1, 0], metadata={"category": "stream"}),
 ```
 
-Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;1, 0, 0&#93;, metadata={'category': 'sdk'}), make_document(tenant, 'b', &#91;0, 1, 0&#93;, metadata={'category': 'stream'})&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(         &#91;             make_document(tenant, "a", &#91;1, 0, 0&#93;, metadata={"category": "sdk"}),             make_document(tenant, "b", &#91;0, 1, 0&#93;, metadata={"category": "stream"}),         &#93;     )` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 89
 
@@ -734,7 +734,7 @@ Close the multi-line expression for the surrounding statement. Within `test_exac
     with FabricClient(client.config.model_copy(update={"tenant_id": "other"})) as other:
 ```
 
-Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id': 'other'}))` and run its cleanup on exit. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Enter resource context `FabricClient(client.config.model_copy(update={"tenant_id": "other"}))` and run its cleanup on exit. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 92
 
@@ -742,7 +742,7 @@ Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id
         other.insert_documents([make_document("other", "private", [1, 0, 0])])
 ```
 
-Evaluate `other.insert_documents(&#91;make_document('other', 'private', &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `other.insert_documents(&#91;make_document("other", "private", &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 93
 
@@ -758,7 +758,7 @@ Set `hits` from `client.search_vectors(&#91;1, 0, 0&#93;, k=2)`. Within `test_ex
     assert [hit.document.document_id for hit in hits] == ["a", "b"]
 ```
 
-Require `&#91;hit.document.document_id for hit in hits&#93; == &#91;'a', 'b'&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `&#91;hit.document.document_id for hit in hits&#93; == &#91;"a", "b"&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 95
 
@@ -782,7 +782,7 @@ Require `hits&#91;1&#93;.score == pytest.approx(0)`; a false result fails this a
     assert [
 ```
 
-Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={'category': 'stream'})&#93; == &#91;'b'&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `&#91;         h.document.document_id         for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={"category": "stream"})     &#93; == &#91;"b"&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 98
 
@@ -790,7 +790,7 @@ Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0
         h.document.document_id
 ```
 
-Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={'category': 'stream'})&#93; == &#91;'b'&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `&#91;         h.document.document_id         for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={"category": "stream"})     &#93; == &#91;"b"&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 99
 
@@ -798,7 +798,7 @@ Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0
         for h in client.search_vectors([1, 0, 0], metadata={"category": "stream"})
 ```
 
-Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={'category': 'stream'})&#93; == &#91;'b'&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `&#91;         h.document.document_id         for h in client.search_vectors(&#91;1, 0, 0&#93;, metadata={"category": "stream"})     &#93; == &#91;"b"&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 100
 
@@ -814,7 +814,7 @@ Close the multi-line expression for the surrounding statement. Within `test_exac
     assert client.search_vectors([1, 0, 0], metadata={"category": "' OR 1=1 --"}) == []
 ```
 
-Require `client.search_vectors(&#91;1, 0, 0&#93;, metadata={'category': "' OR 1=1 --"}) == &#91;&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `client.search_vectors(&#91;1, 0, 0&#93;, metadata={"category": "' OR 1=1 --"}) == &#91;&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 102
 
@@ -822,7 +822,7 @@ Require `client.search_vectors(&#91;1, 0, 0&#93;, metadata={'category': "' OR 1=
     client.insert_documents([make_document(tenant, "a", [0, 0, 1], version=2, text="updated")])
 ```
 
-Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;0, 0, 1&#93;, version=2, text='updated')&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(&#91;make_document(tenant, "a", &#91;0, 0, 1&#93;, version=2, text="updated")&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 103
 
@@ -830,7 +830,7 @@ Evaluate `client.insert_documents(&#91;make_document(tenant, 'a', &#91;0, 0, 1&#
     assert sum(h.document.document_id == "a" for h in client.search_vectors([0, 0, 1])) == 1
 ```
 
-Require `sum((h.document.document_id == 'a' for h in client.search_vectors(&#91;0, 0, 1&#93;))) == 1`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `sum(h.document.document_id == "a" for h in client.search_vectors(&#91;0, 0, 1&#93;)) == 1`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 104
 
@@ -838,7 +838,7 @@ Require `sum((h.document.document_id == 'a' for h in client.search_vectors(&#91;
     assert client.search_vectors([0, 0, 1])[0].document.text == "updated"
 ```
 
-Require `client.search_vectors(&#91;0, 0, 1&#93;)&#91;0&#93;.document.text == 'updated'`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `client.search_vectors(&#91;0, 0, 1&#93;)&#91;0&#93;.document.text == "updated"`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 105
 
@@ -854,7 +854,7 @@ Enter resource context `pytest.raises(TenantError)` and run its cleanup on exit.
         client.insert_documents([make_document("other", "cross-tenant", [1, 0, 0])])
 ```
 
-Evaluate `client.insert_documents(&#91;make_document('other', 'cross-tenant', &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.insert_documents(&#91;make_document("other", "cross-tenant", &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 107
 
@@ -862,7 +862,7 @@ Evaluate `client.insert_documents(&#91;make_document('other', 'cross-tenant', &#
     client.delete_documents(["a"])
 ```
 
-Evaluate `client.delete_documents(&#91;'a'&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Evaluate `client.delete_documents(&#91;"a"&#93;)` for its documented operation or side effect. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 108
 
@@ -870,7 +870,7 @@ Evaluate `client.delete_documents(&#91;'a'&#93;)` for its documented operation o
     assert [h.document.document_id for h in client.search_vectors([1, 0, 0])] == ["b"]
 ```
 
-Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0&#93;)&#93; == &#91;'b'&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
+Require `&#91;h.document.document_id for h in client.search_vectors(&#91;1, 0, 0&#93;)&#93; == &#91;"b"&#93;`; a false result fails this assertion. Within `test_exact_retrieval_filter_scope_version_and_delete`.
 
 ### Line 109
 
@@ -918,7 +918,7 @@ Set `at` from `datetime(2025, 1, 10, tzinfo=UTC)`. Within `test_point_in_time_fe
     common = {"tenant_id": tenant, "entity_id": "e", "feature_name": "count"}
 ```
 
-Set `common` from `{'tenant_id': tenant, 'entity_id': 'e', 'feature_name': 'count'}`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `common` from `{"tenant_id": tenant, "entity_id": "e", "feature_name": "count"}`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 115
 
@@ -926,7 +926,7 @@ Set `common` from `{'tenant_id': tenant, 'entity_id': 'e', 'feature_name': 'coun
     events = [
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 116
 
@@ -934,7 +934,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
         FeatureEvent(
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             **common,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 118
 
@@ -950,7 +950,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             value=1,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 119
 
@@ -958,7 +958,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_time=at - timedelta(days=2),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 120
 
@@ -966,7 +966,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             available_at=at - timedelta(days=1),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 121
 
@@ -974,7 +974,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_id="stable-1",
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 122
 
@@ -990,7 +990,7 @@ Close the multi-line expression for the surrounding statement. Within `test_poin
         FeatureEvent(
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 124
 
@@ -998,7 +998,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             **common,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 125
 
@@ -1006,7 +1006,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             value=999,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 126
 
@@ -1014,7 +1014,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_time=at - timedelta(hours=1),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 127
 
@@ -1022,7 +1022,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             available_at=at + timedelta(days=1),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 128
 
@@ -1030,7 +1030,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_id="late",
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 129
 
@@ -1046,7 +1046,7 @@ Close the multi-line expression for the surrounding statement. Within `test_poin
         FeatureEvent(
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 131
 
@@ -1054,7 +1054,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             **common,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 132
 
@@ -1062,7 +1062,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             value=888,
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 133
 
@@ -1070,7 +1070,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_time=at + timedelta(hours=1),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 134
 
@@ -1078,7 +1078,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             available_at=at - timedelta(hours=1),
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 135
 
@@ -1086,7 +1086,7 @@ Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelt
             event_id="future-event",
 ```
 
-Set `events` from `&#91;FeatureEvent(**common, value=1, event_time=at - timedelta(days=2), available_at=at - timedelta(days=1), event_id='stable-1'), FeatureEvent(**common, value=999, event_time=at - timedelta(hours=1), available_at=at + timedelta(days=1), event_id='late'), FeatureEvent(**common, value=888, event_time=at + timedelta(hours=1), available_at=at - timedelta(hours=1), event_id='future-event')&#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `events` from `&#91;         FeatureEvent(             **common,             value=1,             event_time=at - timedelta(days=2),             available_at=at - timedelta(days=1),             event_id="stable-1",         ),         FeatureEvent(             **common,             value=999,             event_time=at - timedelta(hours=1),             available_at=at + timedelta(days=1),             event_id="late",         ),         FeatureEvent(             **common,             value=888,             event_time=at + timedelta(hours=1),             available_at=at - timedelta(hours=1),             event_id="future-event",         ),     &#93;`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 136
 
@@ -1126,7 +1126,7 @@ Evaluate `client.insert_features(&#91;events&#91;0&#93;&#93;)` for its documente
     values = client.get_features_as_of("e", ["count", "absent"], at=at, max_age_seconds=3600)
 ```
 
-Set `values` from `client.get_features_as_of('e', &#91;'count', 'absent'&#93;, at=at, max_age_seconds=3600)`. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Set `values` from `client.get_features_as_of("e", &#91;"count", "absent"&#93;, at=at, max_age_seconds=3600)`. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 141
 
@@ -1150,7 +1150,7 @@ Require `values&#91;1&#93;.value is None and values&#91;1&#93;.event_time is Non
     assert (
 ```
 
-Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=at + timedelta(days=2))&#91;0&#93;.value == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Require `client.get_features_as_of("e", &#91;"count"&#93;, at=at, available_at=at + timedelta(days=2))&#91;             0         &#93;.value         == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 144
 
@@ -1158,7 +1158,7 @@ Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=a
         client.get_features_as_of("e", ["count"], at=at, available_at=at + timedelta(days=2))[
 ```
 
-Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=at + timedelta(days=2))&#91;0&#93;.value == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Require `client.get_features_as_of("e", &#91;"count"&#93;, at=at, available_at=at + timedelta(days=2))&#91;             0         &#93;.value         == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 145
 
@@ -1166,7 +1166,7 @@ Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=a
             0
 ```
 
-Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=at + timedelta(days=2))&#91;0&#93;.value == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Require `client.get_features_as_of("e", &#91;"count"&#93;, at=at, available_at=at + timedelta(days=2))&#91;             0         &#93;.value         == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 146
 
@@ -1182,7 +1182,7 @@ Close the multi-line expression for the surrounding statement. Within `test_poin
         == 999
 ```
 
-Require `client.get_features_as_of('e', &#91;'count'&#93;, at=at, available_at=at + timedelta(days=2))&#91;0&#93;.value == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Require `client.get_features_as_of("e", &#91;"count"&#93;, at=at, available_at=at + timedelta(days=2))&#91;             0         &#93;.value         == 999`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 148
 
@@ -1198,7 +1198,7 @@ Close the multi-line expression for the surrounding statement. Within `test_poin
     with FabricClient(client.config.model_copy(update={"tenant_id": "other"})) as other:
 ```
 
-Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id': 'other'}))` and run its cleanup on exit. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Enter resource context `FabricClient(client.config.model_copy(update={"tenant_id": "other"}))` and run its cleanup on exit. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 150
 
@@ -1206,7 +1206,7 @@ Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id
         assert other.get_features_as_of("e", ["count"], at=at)[0].value is None
 ```
 
-Require `other.get_features_as_of('e', &#91;'count'&#93;, at=at)&#91;0&#93;.value is None`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
+Require `other.get_features_as_of("e", &#91;"count"&#93;, at=at)&#91;0&#93;.value is None`; a false result fails this assertion. Within `test_point_in_time_features_do_not_leak_future_availability`.
 
 ### Line 151
 
@@ -1246,7 +1246,7 @@ Enter resource context `AsyncFabricClient(client.config)` and run its cleanup on
         values = await asyncio.gather(
 ```
 
-Set `values` from `await asyncio.gather(*(asynchronous.query('SELECT {n:UInt64}', {'n': i}) for i in range(8)))`. Within `test_async_real_round_trip_and_concurrent_reads`.
+Set `values` from `await asyncio.gather(             *(asynchronous.query("SELECT {n:UInt64}", {"n": i}) for i in range(8))         )`. Within `test_async_real_round_trip_and_concurrent_reads`.
 
 ### Line 156
 
@@ -1254,7 +1254,7 @@ Set `values` from `await asyncio.gather(*(asynchronous.query('SELECT {n:UInt64}'
             *(asynchronous.query("SELECT {n:UInt64}", {"n": i}) for i in range(8))
 ```
 
-Set `values` from `await asyncio.gather(*(asynchronous.query('SELECT {n:UInt64}', {'n': i}) for i in range(8)))`. Within `test_async_real_round_trip_and_concurrent_reads`.
+Set `values` from `await asyncio.gather(             *(asynchronous.query("SELECT {n:UInt64}", {"n": i}) for i in range(8))         )`. Within `test_async_real_round_trip_and_concurrent_reads`.
 
 ### Line 157
 
@@ -1278,7 +1278,7 @@ Require `&#91;row.rows&#91;0&#93;&#91;0&#93; for row in values&#93; == list(rang
         receipt = await asynchronous.insert_documents(
 ```
 
-Set `receipt` from `await asynchronous.insert_documents(&#91;make_document(client.config.tenant_id, 'async', &#91;1, 0, 0&#93;)&#93;)`. Within `test_async_real_round_trip_and_concurrent_reads`.
+Set `receipt` from `await asynchronous.insert_documents(             &#91;make_document(client.config.tenant_id, "async", &#91;1, 0, 0&#93;)&#93;         )`. Within `test_async_real_round_trip_and_concurrent_reads`.
 
 ### Line 160
 
@@ -1286,7 +1286,7 @@ Set `receipt` from `await asynchronous.insert_documents(&#91;make_document(clien
             [make_document(client.config.tenant_id, "async", [1, 0, 0])]
 ```
 
-Set `receipt` from `await asynchronous.insert_documents(&#91;make_document(client.config.tenant_id, 'async', &#91;1, 0, 0&#93;)&#93;)`. Within `test_async_real_round_trip_and_concurrent_reads`.
+Set `receipt` from `await asynchronous.insert_documents(             &#91;make_document(client.config.tenant_id, "async", &#91;1, 0, 0&#93;)&#93;         )`. Within `test_async_real_round_trip_and_concurrent_reads`.
 
 ### Line 161
 
@@ -1310,7 +1310,7 @@ Require `receipt.rows == 1`; a false result fails this assertion. Within `test_a
         assert (await asynchronous.search_vectors([1, 0, 0]))[0].document.document_id == "async"
 ```
 
-Require `(await asynchronous.search_vectors(&#91;1, 0, 0&#93;))&#91;0&#93;.document.document_id == 'async'`; a false result fails this assertion. Within `test_async_real_round_trip_and_concurrent_reads`.
+Require `(await asynchronous.search_vectors(&#91;1, 0, 0&#93;))&#91;0&#93;.document.document_id == "async"`; a false result fails this assertion. Within `test_async_real_round_trip_and_concurrent_reads`.
 
 ### Line 164
 
@@ -1350,7 +1350,7 @@ Document the purpose and behavior of `test_database_denies_unprivileged_write_an
     tenant = "policy_demo"
 ```
 
-Set `tenant` from `'policy_demo'`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `tenant` from `"policy_demo"`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 169
 
@@ -1358,7 +1358,7 @@ Set `tenant` from `'policy_demo'`. Within `test_database_denies_unprivileged_wri
     with FabricClient(client.config.model_copy(update={"tenant_id": tenant})) as allowed:
 ```
 
-Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id': tenant}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Enter resource context `FabricClient(client.config.model_copy(update={"tenant_id": tenant}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 170
 
@@ -1366,7 +1366,7 @@ Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id
         allowed.insert_documents([make_document(tenant, "allowed", [1, 0, 0])])
 ```
 
-Evaluate `allowed.insert_documents(&#91;make_document(tenant, 'allowed', &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `allowed.insert_documents(&#91;make_document(tenant, "allowed", &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 171
 
@@ -1374,7 +1374,7 @@ Evaluate `allowed.insert_documents(&#91;make_document(tenant, 'allowed', &#91;1,
     with FabricClient(client.config.model_copy(update={"tenant_id": "other"})) as other:
 ```
 
-Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id': 'other'}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Enter resource context `FabricClient(client.config.model_copy(update={"tenant_id": "other"}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 172
 
@@ -1382,7 +1382,7 @@ Enter resource context `FabricClient(client.config.model_copy(update={'tenant_id
         other.insert_documents([make_document("other", "denied", [1, 0, 0])])
 ```
 
-Evaluate `other.insert_documents(&#91;make_document('other', 'denied', &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `other.insert_documents(&#91;make_document("other", "denied", &#91;1, 0, 0&#93;)&#93;)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 173
 
@@ -1390,7 +1390,7 @@ Evaluate `other.insert_documents(&#91;make_document('other', 'denied', &#91;1, 0
     username = "test_reader_" + uuid4().hex
 ```
 
-Set `username` from `'test_reader_' + uuid4().hex`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `username` from `"test_reader_" + uuid4().hex`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 174
 
@@ -1398,7 +1398,7 @@ Set `username` from `'test_reader_' + uuid4().hex`. Within `test_database_denies
     policy = "tenant_policy_" + uuid4().hex
 ```
 
-Set `policy` from `'tenant_policy_' + uuid4().hex`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `policy` from `"tenant_policy_" + uuid4().hex`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 175
 
@@ -1414,7 +1414,7 @@ Set `database` from `client.config.database`. Within `test_database_denies_unpri
     client.command(f"CREATE USER {username} IDENTIFIED WITH no_password")
 ```
 
-Evaluate `client.command(f'CREATE USER {username} IDENTIFIED WITH no_password')` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(f"CREATE USER {username} IDENTIFIED WITH no_password")` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 177
 
@@ -1430,7 +1430,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
         client.command(f"GRANT SELECT ON {database}.documents TO {username}")
 ```
 
-Evaluate `client.command(f'GRANT SELECT ON {database}.documents TO {username}')` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(f"GRANT SELECT ON {database}.documents TO {username}")` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 179
 
@@ -1446,7 +1446,7 @@ Record the implementation rationale or boundary: Policy DDL persists its express
         client.command(
 ```
 
-Evaluate `client.command(f"CREATE ROW POLICY {policy} ON {database}.documents USING tenant_id = 'policy_demo' TO " + username)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(             f"CREATE ROW POLICY {policy} ON {database}.documents "             "USING tenant_id = 'policy_demo' TO " + username,         )` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 181
 
@@ -1454,7 +1454,7 @@ Evaluate `client.command(f"CREATE ROW POLICY {policy} ON {database}.documents US
             f"CREATE ROW POLICY {policy} ON {database}.documents "
 ```
 
-Evaluate `client.command(f"CREATE ROW POLICY {policy} ON {database}.documents USING tenant_id = 'policy_demo' TO " + username)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(             f"CREATE ROW POLICY {policy} ON {database}.documents "             "USING tenant_id = 'policy_demo' TO " + username,         )` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 182
 
@@ -1462,7 +1462,7 @@ Evaluate `client.command(f"CREATE ROW POLICY {policy} ON {database}.documents US
             "USING tenant_id = 'policy_demo' TO " + username,
 ```
 
-Evaluate `client.command(f"CREATE ROW POLICY {policy} ON {database}.documents USING tenant_id = 'policy_demo' TO " + username)` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(             f"CREATE ROW POLICY {policy} ON {database}.documents "             "USING tenant_id = 'policy_demo' TO " + username,         )` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 183
 
@@ -1478,7 +1478,7 @@ Close the multi-line expression for the surrounding statement. Within `test_data
         with FabricClient(client.config.model_copy(update={"username": username})) as reader:
 ```
 
-Enter resource context `FabricClient(client.config.model_copy(update={'username': username}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Enter resource context `FabricClient(client.config.model_copy(update={"username": username}))` and run its cleanup on exit. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 185
 
@@ -1486,7 +1486,7 @@ Enter resource context `FabricClient(client.config.model_copy(update={'username'
             assert reader.query("SELECT document_id FROM documents").rows == (("allowed",),)
 ```
 
-Require `reader.query('SELECT document_id FROM documents').rows == (('allowed',),)`; a false result fails this assertion. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Require `reader.query("SELECT document_id FROM documents").rows == (("allowed",),)`; a false result fails this assertion. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 186
 
@@ -1502,7 +1502,7 @@ Enter resource context `pytest.raises(QueryError)` and run its cleanup on exit. 
                 reader.query("SELECT * FROM feature_events")
 ```
 
-Evaluate `reader.query('SELECT * FROM feature_events')` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `reader.query("SELECT * FROM feature_events")` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 188
 
@@ -1542,7 +1542,7 @@ Separate logical steps without changing execution.
         raw = clickhouse_connect.get_client(
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 193
 
@@ -1550,7 +1550,7 @@ Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=clie
             host=client.config.host,
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 194
 
@@ -1558,7 +1558,7 @@ Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=clie
             port=client.config.port,
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 195
 
@@ -1566,7 +1566,7 @@ Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=clie
             username=username,
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 196
 
@@ -1574,7 +1574,7 @@ Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=clie
             password="",
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 197
 
@@ -1582,7 +1582,7 @@ Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=clie
             database=database,
 ```
 
-Set `raw` from `clickhouse_connect.get_client(host=client.config.host, port=client.config.port, username=username, password='', database=database)`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Set `raw` from `clickhouse_connect.get_client(             host=client.config.host,             port=client.config.port,             username=username,             password="",             database=database,         )`. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 198
 
@@ -1646,7 +1646,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
         client.command(f"DROP USER {username}")
 ```
 
-Evaluate `client.command(f'DROP USER {username}')` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
+Evaluate `client.command(f"DROP USER {username}")` for its documented operation or side effect. Within `test_database_denies_unprivileged_write_and_cross_tenant_reads`.
 
 ### Line 206
 
@@ -1678,7 +1678,7 @@ Define `test_real_read_timeout_is_bounded_and_redacted(client: FabricClient)` wi
     scoped_config = client.config.model_copy(
 ```
 
-Set `scoped_config` from `client.config.model_copy(update={'timeout': 1, 'connect_timeout': 1, 'read_retries': 0})`. Within `test_real_read_timeout_is_bounded_and_redacted`.
+Set `scoped_config` from `client.config.model_copy(         update={"timeout": 1, "connect_timeout": 1, "read_retries": 0}     )`. Within `test_real_read_timeout_is_bounded_and_redacted`.
 
 ### Line 210
 
@@ -1686,7 +1686,7 @@ Set `scoped_config` from `client.config.model_copy(update={'timeout': 1, 'connec
         update={"timeout": 1, "connect_timeout": 1, "read_retries": 0}
 ```
 
-Set `scoped_config` from `client.config.model_copy(update={'timeout': 1, 'connect_timeout': 1, 'read_retries': 0})`. Within `test_real_read_timeout_is_bounded_and_redacted`.
+Set `scoped_config` from `client.config.model_copy(         update={"timeout": 1, "connect_timeout": 1, "read_retries": 0}     )`. Within `test_real_read_timeout_is_bounded_and_redacted`.
 
 ### Line 211
 
@@ -1726,7 +1726,7 @@ Enter resource context `pytest.raises(QueryError)` and run its cleanup on exit. 
             bounded.query("SELECT sleep(2)")
 ```
 
-Evaluate `bounded.query('SELECT sleep(2)')` for its documented operation or side effect. Within `test_real_read_timeout_is_bounded_and_redacted`.
+Evaluate `bounded.query("SELECT sleep(2)")` for its documented operation or side effect. Within `test_real_read_timeout_is_bounded_and_redacted`.
 
 ### Line 216
 
@@ -1758,7 +1758,7 @@ Require `failure.value.query_id`; a false result fails this assertion. Within `t
     assert "sleep" not in str(failure.value)
 ```
 
-Require `'sleep' not in str(failure.value)`; a false result fails this assertion. Within `test_real_read_timeout_is_bounded_and_redacted`.
+Require `"sleep" not in str(failure.value)`; a false result fails this assertion. Within `test_real_read_timeout_is_bounded_and_redacted`.
 
 ### Line 220
 
@@ -1766,7 +1766,7 @@ Require `'sleep' not in str(failure.value)`; a false result fails this assertion
     assert "SELECT" not in str(failure.value)
 ```
 
-Require `'SELECT' not in str(failure.value)`; a false result fails this assertion. Within `test_real_read_timeout_is_bounded_and_redacted`.
+Require `"SELECT" not in str(failure.value)`; a false result fails this assertion. Within `test_real_read_timeout_is_bounded_and_redacted`.
 
 ### Line 221
 
@@ -1814,7 +1814,7 @@ Enter resource context `socket.socket(socket.AF_INET, socket.SOCK_STREAM)` and r
         reserved.bind(("127.0.0.1", 0))
 ```
 
-Evaluate `reserved.bind(('127.0.0.1', 0))` for its documented operation or side effect. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Evaluate `reserved.bind(("127.0.0.1", 0))` for its documented operation or side effect. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 227
 
@@ -1830,7 +1830,7 @@ Set `port` from `reserved.getsockname()&#91;1&#93;`. Within `test_unavailable_re
         config = FabricConfig.from_env().model_copy(
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 229
 
@@ -1838,7 +1838,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
             update={
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 230
 
@@ -1846,7 +1846,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "host": "127.0.0.1",
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 231
 
@@ -1854,7 +1854,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "port": port,
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 232
 
@@ -1862,7 +1862,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "database": "default",
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 233
 
@@ -1870,7 +1870,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "connect_timeout": 1,
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 234
 
@@ -1878,7 +1878,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "timeout": 1,
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 235
 
@@ -1886,7 +1886,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1
                 "read_retries": 0,
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'host': '127.0.0.1', 'port': port, 'database': 'default', 'connect_timeout': 1, 'timeout': 1, 'read_retries': 0})`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Set `config` from `FabricConfig.from_env().model_copy(             update={                 "host": "127.0.0.1",                 "port": port,                 "database": "default",                 "connect_timeout": 1,                 "timeout": 1,                 "read_retries": 0,             }         )`. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 236
 
@@ -1950,7 +1950,7 @@ Require `elapsed < 5`; a false result fails this assertion. Within `test_unavail
     assert str(failure.value) == "database connection failed"
 ```
 
-Require `str(failure.value) == 'database connection failed'`; a false result fails this assertion. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
+Require `str(failure.value) == "database connection failed"`; a false result fails this assertion. Within `test_unavailable_reserved_endpoint_has_bounded_safe_failure`.
 
 ### Line 244
 

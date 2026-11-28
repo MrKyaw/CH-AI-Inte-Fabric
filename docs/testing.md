@@ -47,7 +47,7 @@ uv run python tools/documentation.py generate
 uv run python tools/documentation.py check
 ```
 
-The generator explains each authored line, binds it to its source SHA-256 and line count, detects missing/stale/orphaned walkthroughs, and checks local Markdown destinations. External links require network review. Generated explanatory prose describes syntax/context and complements the design guides; it does not prove the code is correct.
+The generator preserves authored expression spelling instead of relying on patch-specific AST f-string printing; regressions cover this boundary. It is checked under Python 3.12.3 and 3.12.13. The generator explains each authored line, binds it to its source SHA-256 and line count, detects missing/stale/orphaned walkthroughs, and checks local Markdown destinations. External links require network review. Generated explanatory prose describes syntax/context and complements the design guides; it does not prove the code is correct.
 
 ## Required behavior groups
 

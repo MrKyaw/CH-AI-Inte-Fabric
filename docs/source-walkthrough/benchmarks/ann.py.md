@@ -134,7 +134,7 @@ Set `parser` from `argparse.ArgumentParser(description=__doc__)`. Within `main`.
     parser.add_argument("--fetch-multiplier", type=float, default=1.0)
 ```
 
-Evaluate `parser.add_argument('--fetch-multiplier', type=float, default=1.0)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--fetch-multiplier", type=float, default=1.0)` for its documented operation or side effect. Within `main`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Evaluate `parser.add_argument('--fetch-multiplier', type=float, default=1.0)` fo
     parser.add_argument("--query-seed", type=int)
 ```
 
-Evaluate `parser.add_argument('--query-seed', type=int)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--query-seed", type=int)` for its documented operation or side effect. Within `main`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Evaluate `parser.add_argument('--query-seed', type=int)` for its documented oper
     parser.add_argument("--timeout", type=int, default=120)
 ```
 
-Evaluate `parser.add_argument('--timeout', type=int, default=120)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--timeout", type=int, default=120)` for its documented operation or side effect. Within `main`.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Evaluate `parser.add_argument('--timeout', type=int, default=120)` for its docum
     parser.add_argument("--output", type=Path, default=Path("benchmarks/results/ann.json"))
 ```
 
-Evaluate `parser.add_argument('--output', type=Path, default=Path('benchmarks/results/ann.json'))` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--output", type=Path, default=Path("benchmarks/results/ann.json"))` for its documented operation or side effect. Within `main`.
 
 ### Line 20
 
@@ -182,7 +182,7 @@ Select the branch using `not 1 <= args.fetch_multiplier <= 1000`. Within `main`.
         parser.error("fetch-multiplier must be between 1 and 1000")
 ```
 
-Evaluate `parser.error('fetch-multiplier must be between 1 and 1000')` for its documented operation or side effect. Within `main`.
+Evaluate `parser.error("fetch-multiplier must be between 1 and 1000")` for its documented operation or side effect. Within `main`.
 
 ### Line 23
 
@@ -198,7 +198,7 @@ Select the branch using `not 1 <= args.timeout <= 300`. Within `main`.
         parser.error("timeout must be between 1 and 300 seconds")
 ```
 
-Evaluate `parser.error('timeout must be between 1 and 300 seconds')` for its documented operation or side effect. Within `main`.
+Evaluate `parser.error("timeout must be between 1 and 300 seconds")` for its documented operation or side effect. Within `main`.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Evaluate `parser.error('timeout must be between 1 and 300 seconds')` for its doc
     config = FabricConfig.from_env().model_copy(update={"timeout": args.timeout})
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'timeout': args.timeout})`. Within `main`.
+Set `config` from `FabricConfig.from_env().model_copy(update={"timeout": args.timeout})`. Within `main`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'timeout': args.ti
     table = "ann_" + uuid4().hex
 ```
 
-Set `table` from `'ann_' + uuid4().hex`. Within `main`.
+Set `table` from `"ann_" + uuid4().hex`. Within `main`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Set `table` from `'ann_' + uuid4().hex`. Within `main`.
     rows, dimensions, k = 10000, 32, 10
 ```
 
-Set `(rows, dimensions, k)` from `(10000, 32, 10)`. Within `main`.
+Set `rows, dimensions, k` from `10000, 32, 10`. Within `main`.
 
 ### Line 28
 
@@ -262,7 +262,7 @@ Set `queries` from `query_rng.normal(size=(20, dimensions)).astype(np.float32)`.
     report: dict[str, object] = {"seed": 42, "rows": rows, "dimensions": dimensions, "k": k}
 ```
 
-Declare `report` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': rows, 'dimensions': dimensions, 'k': k}`. Within `main`.
+Declare `report` as `dict&#91;str, object&#93;` with `{"seed": 42, "rows": rows, "dimensions": dimensions, "k": k}`. Within `main`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Declare `report` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': rows,
     report["query_seed"] = args.query_seed
 ```
 
-Set `report&#91;'query_seed'&#93;` from `args.query_seed`. Within `main`.
+Set `report&#91;"query_seed"&#93;` from `args.query_seed`. Within `main`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `report&#91;'query_seed'&#93;` from `args.query_seed`. Within `main`.
     report["fetch_multiplier"] = args.fetch_multiplier
 ```
 
-Set `report&#91;'fetch_multiplier'&#93;` from `args.fetch_multiplier`. Within `main`.
+Set `report&#91;"fetch_multiplier"&#93;` from `args.fetch_multiplier`. Within `main`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `report&#91;'fetch_multiplier'&#93;` from `args.fetch_multiplier`. Within `m
     report["target_recall_at_10"] = 0.90
 ```
 
-Set `report&#91;'target_recall_at_10'&#93;` from `0.9`. Within `main`.
+Set `report&#91;"target_recall_at_10"&#93;` from `0.90`. Within `main`.
 
 ### Line 36
 
@@ -302,7 +302,7 @@ Enter resource context `FabricClient(config)` and run its cleanup on exit. Withi
         report["server"] = client.query("SELECT version()").rows[0][0]
 ```
 
-Set `report&#91;'server'&#93;` from `client.query('SELECT version()').rows&#91;0&#93;&#91;0&#93;`. Within `main`.
+Set `report&#91;"server"&#93;` from `client.query("SELECT version()").rows&#91;0&#93;&#91;0&#93;`. Within `main`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `report&#91;'server'&#93;` from `client.query('SELECT version()').rows&#91;0
         client.command(
 ```
 
-Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) ENGINE=MergeTree ORDER BY id')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(             f"CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) "             "ENGINE=MergeTree ORDER BY id"         )` for its documented operation or side effect. Within `main`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, embedding Array(Floa
             f"CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) "
 ```
 
-Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) ENGINE=MergeTree ORDER BY id')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(             f"CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) "             "ENGINE=MergeTree ORDER BY id"         )` for its documented operation or side effect. Within `main`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, embedding Array(Floa
             "ENGINE=MergeTree ORDER BY id"
 ```
 
-Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) ENGINE=MergeTree ORDER BY id')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(             f"CREATE TABLE {table} (id UInt64, embedding Array(Float32), category UInt8) "             "ENGINE=MergeTree ORDER BY id"         )` for its documented operation or side effect. Within `main`.
 
 ### Line 41
 
@@ -350,7 +350,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             client.insert_rows(
 ```
 
-Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)), column_names=&#91;'id', 'embedding', 'category'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_rows(                 table,                 (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)),                 column_names=&#91;"id", "embedding", "category"&#93;,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in 
                 table,
 ```
 
-Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)), column_names=&#91;'id', 'embedding', 'category'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_rows(                 table,                 (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)),                 column_names=&#91;"id", "embedding", "category"&#93;,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in 
                 ([i, v.tolist(), i % 2] for i, v in enumerate(vectors)),
 ```
 
-Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)), column_names=&#91;'id', 'embedding', 'category'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_rows(                 table,                 (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)),                 column_names=&#91;"id", "embedding", "category"&#93;,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in 
                 column_names=["id", "embedding", "category"],
 ```
 
-Evaluate `client.insert_rows(table, (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)), column_names=&#91;'id', 'embedding', 'category'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_rows(                 table,                 (&#91;i, v.tolist(), i % 2&#93; for i, v in enumerate(vectors)),                 column_names=&#91;"id", "embedding", "category"&#93;,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 47
 
@@ -390,7 +390,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             sql = (
 ```
 
-Set `sql` from `f'SELECT id FROM {table} WHERE category = {{category:UInt8}} ORDER BY cosineDistance(embedding, {{q:Array(Float32)}}) LIMIT 10'`. Within `main`.
+Set `sql` from `f"SELECT id FROM {table} WHERE category = {{category:UInt8}} "  # noqa: S608 -- generated UUID table                 "ORDER BY cosineDistance(embedding, {q:Array(Float32)}) LIMIT 10"`. Within `main`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `sql` from `f'SELECT id FROM {table} WHERE category = {{category:UInt8}} ORD
                 f"SELECT id FROM {table} WHERE category = {{category:UInt8}} "  # noqa: S608 -- generated UUID table
 ```
 
-Set `sql` from `f'SELECT id FROM {table} WHERE category = {{category:UInt8}} ORDER BY cosineDistance(embedding, {{q:Array(Float32)}}) LIMIT 10'`. Within `main`.
+Set `sql` from `f"SELECT id FROM {table} WHERE category = {{category:UInt8}} "  # noqa: S608 -- generated UUID table                 "ORDER BY cosineDistance(embedding, {q:Array(Float32)}) LIMIT 10"`. Within `main`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `sql` from `f'SELECT id FROM {table} WHERE category = {{category:UInt8}} ORD
                 "ORDER BY cosineDistance(embedding, {q:Array(Float32)}) LIMIT 10"
 ```
 
-Set `sql` from `f'SELECT id FROM {table} WHERE category = {{category:UInt8}} ORDER BY cosineDistance(embedding, {{q:Array(Float32)}}) LIMIT 10'`. Within `main`.
+Set `sql` from `f"SELECT id FROM {table} WHERE category = {{category:UInt8}} "  # noqa: S608 -- generated UUID table                 "ORDER BY cosineDistance(embedding, {q:Array(Float32)}) LIMIT 10"`. Within `main`.
 
 ### Line 51
 
@@ -454,7 +454,7 @@ Set `start` from `time.perf_counter()`. Within `main`.
                 exact.append(
 ```
 
-Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': vector.tolist(), 'category': 0}).rows&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `exact.append(                     &#91;                         row&#91;0&#93;                         for row in client.query(sql, {"q": vector.tolist(), "category": 0}).rows                     &#93;                 )` for its documented operation or side effect. Within `main`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': ve
                     [
 ```
 
-Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': vector.tolist(), 'category': 0}).rows&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `exact.append(                     &#91;                         row&#91;0&#93;                         for row in client.query(sql, {"q": vector.tolist(), "category": 0}).rows                     &#93;                 )` for its documented operation or side effect. Within `main`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': ve
                         row[0]
 ```
 
-Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': vector.tolist(), 'category': 0}).rows&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `exact.append(                     &#91;                         row&#91;0&#93;                         for row in client.query(sql, {"q": vector.tolist(), "category": 0}).rows                     &#93;                 )` for its documented operation or side effect. Within `main`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': ve
                         for row in client.query(sql, {"q": vector.tolist(), "category": 0}).rows
 ```
 
-Evaluate `exact.append(&#91;row&#91;0&#93; for row in client.query(sql, {'q': vector.tolist(), 'category': 0}).rows&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `exact.append(                     &#91;                         row&#91;0&#93;                         for row in client.query(sql, {"q": vector.tolist(), "category": 0}).rows                     &#93;                 )` for its documented operation or side effect. Within `main`.
 
 ### Line 60
 
@@ -510,7 +510,7 @@ Evaluate `exact_times.append(time.perf_counter() - start)` for its documented op
             client.command("SET allow_experimental_vector_similarity_index = 1")
 ```
 
-Evaluate `client.command('SET allow_experimental_vector_similarity_index = 1')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command("SET allow_experimental_vector_similarity_index = 1")` for its documented operation or side effect. Within `main`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Evaluate `client.command('SET allow_experimental_vector_similarity_index = 1')` 
             client.command(
 ```
 
-Evaluate `client.command(f"ALTER TABLE {table} ADD INDEX vector_idx embedding TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1")` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(                 f"ALTER TABLE {table} ADD INDEX vector_idx embedding "                 f"TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1"             )` for its documented operation or side effect. Within `main`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Evaluate `client.command(f"ALTER TABLE {table} ADD INDEX vector_idx embedding TY
                 f"ALTER TABLE {table} ADD INDEX vector_idx embedding "
 ```
 
-Evaluate `client.command(f"ALTER TABLE {table} ADD INDEX vector_idx embedding TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1")` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(                 f"ALTER TABLE {table} ADD INDEX vector_idx embedding "                 f"TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1"             )` for its documented operation or side effect. Within `main`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Evaluate `client.command(f"ALTER TABLE {table} ADD INDEX vector_idx embedding TY
                 f"TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1"
 ```
 
-Evaluate `client.command(f"ALTER TABLE {table} ADD INDEX vector_idx embedding TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1")` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(                 f"ALTER TABLE {table} ADD INDEX vector_idx embedding "                 f"TYPE vector_similarity('hnsw', 'cosineDistance', {dimensions}) GRANULARITY 1"             )` for its documented operation or side effect. Within `main`.
 
 ### Line 67
 
@@ -550,7 +550,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             client.command(
 ```
 
-Evaluate `client.command(f'ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETTINGS mutations_sync=1')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(                 f"ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETTINGS mutations_sync=1"             )` for its documented operation or side effect. Within `main`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `client.command(f'ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETT
                 f"ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETTINGS mutations_sync=1"
 ```
 
-Evaluate `client.command(f'ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETTINGS mutations_sync=1')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(                 f"ALTER TABLE {table} MATERIALIZE INDEX vector_idx SETTINGS mutations_sync=1"             )` for its documented operation or side effect. Within `main`.
 
 ### Line 70
 
@@ -574,7 +574,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             indexed_sql = (
 ```
 
-Set `indexed_sql` from `sql + f' SETTINGS vector_search_index_fetch_multiplier={args.fetch_multiplier}'`. Within `main`.
+Set `indexed_sql` from `sql + f" SETTINGS vector_search_index_fetch_multiplier={args.fetch_multiplier}"`. Within `main`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Set `indexed_sql` from `sql + f' SETTINGS vector_search_index_fetch_multiplier={
                 sql + f" SETTINGS vector_search_index_fetch_multiplier={args.fetch_multiplier}"
 ```
 
-Set `indexed_sql` from `sql + f' SETTINGS vector_search_index_fetch_multiplier={args.fetch_multiplier}'`. Within `main`.
+Set `indexed_sql` from `sql + f" SETTINGS vector_search_index_fetch_multiplier={args.fetch_multiplier}"`. Within `main`.
 
 ### Line 73
 
@@ -598,7 +598,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             measured, latencies = [], []
 ```
 
-Set `(measured, latencies)` from `(&#91;&#93;, &#91;&#93;)`. Within `main`.
+Set `measured, latencies` from `&#91;&#93;, &#91;&#93;`. Within `main`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Set `(measured, latencies)` from `(&#91;&#93;, &#91;&#93;)`. Within `main`.
             for vector, target in zip(queries, exact, strict=True):
 ```
 
-Process each `(vector, target)` from `zip(queries, exact, strict=True)`. Within `main`.
+Process each `vector, target` from `zip(queries, exact, strict=True)`. Within `main`.
 
 ### Line 76
 
@@ -622,7 +622,7 @@ Set `start` from `time.perf_counter()`. Within `main`.
                 actual = [
 ```
 
-Set `actual` from `&#91;row&#91;0&#93; for row in client.query(indexed_sql, {'q': vector.tolist(), 'category': 0}).rows&#93;`. Within `main`.
+Set `actual` from `&#91;                     row&#91;0&#93;                     for row in client.query(indexed_sql, {"q": vector.tolist(), "category": 0}).rows                 &#93;`. Within `main`.
 
 ### Line 78
 
@@ -630,7 +630,7 @@ Set `actual` from `&#91;row&#91;0&#93; for row in client.query(indexed_sql, {'q'
                     row[0]
 ```
 
-Set `actual` from `&#91;row&#91;0&#93; for row in client.query(indexed_sql, {'q': vector.tolist(), 'category': 0}).rows&#93;`. Within `main`.
+Set `actual` from `&#91;                     row&#91;0&#93;                     for row in client.query(indexed_sql, {"q": vector.tolist(), "category": 0}).rows                 &#93;`. Within `main`.
 
 ### Line 79
 
@@ -638,7 +638,7 @@ Set `actual` from `&#91;row&#91;0&#93; for row in client.query(indexed_sql, {'q'
                     for row in client.query(indexed_sql, {"q": vector.tolist(), "category": 0}).rows
 ```
 
-Set `actual` from `&#91;row&#91;0&#93; for row in client.query(indexed_sql, {'q': vector.tolist(), 'category': 0}).rows&#93;`. Within `main`.
+Set `actual` from `&#91;                     row&#91;0&#93;                     for row in client.query(indexed_sql, {"q": vector.tolist(), "category": 0}).rows                 &#93;`. Within `main`.
 
 ### Line 80
 
@@ -670,7 +670,7 @@ Evaluate `measured.append(len(set(target) & set(actual)) / k)` for its documente
             report.update(
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 status="measured",
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 recall_at_10=float(np.mean(measured)),
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 target_met=bool(np.mean(measured) >= 0.90),
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 per_query_recall=measured,
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 exact_seconds=exact_times,
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 indexed_seconds=latencies,
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                 explain=client.query(
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured))
                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries[0].tolist(), "category": 0}
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 92
 
@@ -750,7 +750,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",
 ```
 
-Evaluate `report.update(status='measured', recall_at_10=float(np.mean(measured)), target_met=bool(np.mean(measured) >= 0.9), per_query_recall=measured, exact_seconds=exact_times, indexed_seconds=latencies, explain=client.query('EXPLAIN indexes=1 ' + indexed_sql, {'q': queries&#91;0&#93;.tolist(), 'category': 0}).rows, caveat='Index existence alone does not prove index use; inspect EXPLAIN.')` for its documented operation or side effect. Within `main`.
+Evaluate `report.update(                 status="measured",                 recall_at_10=float(np.mean(measured)),                 target_met=bool(np.mean(measured) >= 0.90),                 per_query_recall=measured,                 exact_seconds=exact_times,                 indexed_seconds=latencies,                 explain=client.query(                     "EXPLAIN indexes=1 " + indexed_sql, {"q": queries&#91;0&#93;.tolist(), "category": 0}                 ).rows,                 caveat="Index existence alone does not prove index use; inspect EXPLAIN.",             )` for its documented operation or side effect. Within `main`.
 
 ### Line 94
 
@@ -774,7 +774,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             client.command(f"DROP TABLE {table}")
 ```
 
-Evaluate `client.command(f'DROP TABLE {table}')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(f"DROP TABLE {table}")` for its documented operation or side effect. Within `main`.
 
 ### Line 97
 
@@ -798,7 +798,7 @@ Evaluate `path.parent.mkdir(parents=True, exist_ok=True)` for its documented ope
     path.write_text(json.dumps(report, indent=2) + "\n")
 ```
 
-Evaluate `path.write_text(json.dumps(report, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `path.write_text(json.dumps(report, indent=2) + "\n")` for its documented operation or side effect. Within `main`.
 
 ### Line 100
 
@@ -830,7 +830,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 104
 

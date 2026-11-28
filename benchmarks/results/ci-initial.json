@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/runs/46109690442",
+  "revision": "9670223e467944fe64a57920ceb2b7051092e398",
+  "status": "failed",
+  "test_passed": 60,
+  "test_seconds": 16.58,
+  "python": "3.12.3",
+  "cause": "AST printer differences made two generated walkthrough pages stale",
+  "correction": "preserve authored expression spelling and add regressions; verified under Python3.12.3 and3.12.13"
+}

@@ -86,7 +86,7 @@ Define `main()` with return type `None`.
     docker = shutil.which("docker")
 ```
 
-Set `docker` from `shutil.which('docker')`. Within `main`.
+Set `docker` from `shutil.which("docker")`. Within `main`.
 
 ### Line 11
 
@@ -102,7 +102,7 @@ Select the branch using `docker is None`. Within `main`.
         raise RuntimeError("Docker CLI is required")
 ```
 
-Stop this path with `RuntimeError('Docker CLI is required')`; preserve the failure rather than reporting success. Within `main`.
+Stop this path with `RuntimeError("Docker CLI is required")`; preserve the failure rather than reporting success. Within `main`.
 
 ### Line 13
 
@@ -110,7 +110,7 @@ Stop this path with `RuntimeError('Docker CLI is required')`; preserve the failu
     runtime = Path(".runtime")
 ```
 
-Set `runtime` from `Path('.runtime')`. Within `main`.
+Set `runtime` from `Path(".runtime")`. Within `main`.
 
 ### Line 14
 
@@ -126,7 +126,7 @@ Evaluate `runtime.mkdir(exist_ok=True)` for its documented operation or side eff
     command = [
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 16
 
@@ -134,7 +134,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         docker,
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "compose",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "-f",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "infra/compose.yaml",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "run",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "--rm",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "--name",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "ai-fabric-workflow-check",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '
         "n8n",
 ```
 
-Set `command` from `&#91;docker, 'compose', '-f', 'infra/compose.yaml', 'run', '--rm', '--name', 'ai-fabric-workflow-check', 'n8n'&#93;`. Within `main`.
+Set `command` from `&#91;         docker,         "compose",         "-f",         "infra/compose.yaml",         "run",         "--rm",         "--name",         "ai-fabric-workflow-check",         "n8n",     &#93;`. Within `main`.
 
 ### Line 25
 
@@ -214,7 +214,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
     log_path = runtime / "n8n-output.log"
 ```
 
-Set `log_path` from `runtime / 'n8n-output.log'`. Within `main`.
+Set `log_path` from `runtime / "n8n-output.log"`. Within `main`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Set `log_path` from `runtime / 'n8n-output.log'`. Within `main`.
     with log_path.open("w") as log:
 ```
 
-Enter resource context `log_path.open('w')` and run its cleanup on exit. Within `main`.
+Enter resource context `log_path.open("w")` and run its cleanup on exit. Within `main`.
 
 ### Line 28
 
@@ -238,7 +238,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             subprocess.run(  # noqa: S603 -- fixed local command, no shell
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 command,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 stdout=log,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 stderr=subprocess.STDOUT,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 text=True,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 timeout=300,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=Tru
                 check=True,
 ```
 
-Evaluate `subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, text=True, timeout=300, check=True)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- fixed local command, no shell                 command,                 stdout=log,                 stderr=subprocess.STDOUT,                 text=True,                 timeout=300,                 check=True,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 36
 
@@ -310,7 +310,7 @@ Handle `(subprocess.TimeoutExpired, subprocess.CalledProcessError)` failures in 
             subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, s
                 [docker, "logs", "ai-fabric-workflow-check"],
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, s
                 stdout=log,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, s
                 stderr=subprocess.STDOUT,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, s
                 timeout=30,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, s
                 check=False,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'logs', 'ai-fabric-workflow-check'&#93;, stdout=log, stderr=subprocess.STDOUT, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- only the task's fixed ephemeral container                 &#91;docker, "logs", "ai-fabric-workflow-check"&#93;,                 stdout=log,                 stderr=subprocess.STDOUT,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 44
 
@@ -366,7 +366,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, s
                 [docker, "kill", "ai-fabric-workflow-check"],
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, s
                 stdout=subprocess.DEVNULL,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, s
                 stderr=subprocess.DEVNULL,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, s
                 timeout=30,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, s
                 check=False,
 ```
 
-Evaluate `subprocess.run(&#91;docker, 'kill', 'ai-fabric-workflow-check'&#93;, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30, check=False)` for its documented operation or side effect. Within `main`.
+Evaluate `subprocess.run(  # noqa: S603 -- bounded cleanup of this task's container                 &#91;docker, "kill", "ai-fabric-workflow-check"&#93;,                 stdout=subprocess.DEVNULL,                 stderr=subprocess.DEVNULL,                 timeout=30,                 check=False,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 51
 
@@ -454,7 +454,7 @@ Set `execution` from `None`. Within `main`.
     for index, character in enumerate(raw_output):
 ```
 
-Process each `(index, character)` from `enumerate(raw_output)`. Within `main`.
+Process each `index, character` from `enumerate(raw_output)`. Within `main`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Process each `(index, character)` from `enumerate(raw_output)`. Within `main`.
         if character != "{":
 ```
 
-Select the branch using `character != '{'`. Within `main`.
+Select the branch using `character != "{"`. Within `main`.
 
 ### Line 58
 
@@ -486,7 +486,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             candidate, _ = decoder.raw_decode(raw_output[index:])
 ```
 
-Set `(candidate, _)` from `decoder.raw_decode(raw_output&#91;index:&#93;)`. Within `main`.
+Set `candidate, _` from `decoder.raw_decode(raw_output&#91;index:&#93;)`. Within `main`.
 
 ### Line 61
 
@@ -510,7 +510,7 @@ Move to the next loop item without running the remaining body. Within `main`.
         if isinstance(candidate, dict) and "data" in candidate:
 ```
 
-Select the branch using `isinstance(candidate, dict) and 'data' in candidate`. Within `main`.
+Select the branch using `isinstance(candidate, dict) and "data" in candidate`. Within `main`.
 
 ### Line 64
 
@@ -542,7 +542,7 @@ Select the branch using `execution is None`. Within `main`.
         raise RuntimeError("n8n did not return execution data; inspect local runtime log")
 ```
 
-Stop this path with `RuntimeError('n8n did not return execution data; inspect local runtime log')`; preserve the failure rather than reporting success. Within `main`.
+Stop this path with `RuntimeError("n8n did not return execution data; inspect local runtime log")`; preserve the failure rather than reporting success. Within `main`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Stop this path with `RuntimeError('n8n did not return execution data; inspect lo
     data = execution["data"]["resultData"]
 ```
 
-Set `data` from `execution&#91;'data'&#93;&#91;'resultData'&#93;`. Within `main`.
+Set `data` from `execution&#91;"data"&#93;&#91;"resultData"&#93;`. Within `main`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Set `data` from `execution&#91;'data'&#93;&#91;'resultData'&#93;`. Within `main`
     if data.get("error"):
 ```
 
-Select the branch using `data.get('error')`. Within `main`.
+Select the branch using `data.get("error")`. Within `main`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Select the branch using `data.get('error')`. Within `main`.
         raise RuntimeError("n8n workflow execution failed")
 ```
 
-Stop this path with `RuntimeError('n8n workflow execution failed')`; preserve the failure rather than reporting success. Within `main`.
+Stop this path with `RuntimeError("n8n workflow execution failed")`; preserve the failure rather than reporting success. Within `main`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Stop this path with `RuntimeError('n8n workflow execution failed')`; preserve th
     answer = data["runData"]["Get cited extracts"][-1]["data"]["main"][0][0]["json"]
 ```
 
-Set `answer` from `data&#91;'runData'&#93;&#91;'Get cited extracts'&#93;&#91;-1&#93;&#91;'data'&#93;&#91;'main'&#93;&#91;0&#93;&#91;0&#93;&#91;'json'&#93;`. Within `main`.
+Set `answer` from `data&#91;"runData"&#93;&#91;"Get cited extracts"&#93;&#91;-1&#93;&#91;"data"&#93;&#91;"main"&#93;&#91;0&#93;&#91;0&#93;&#91;"json"&#93;`. Within `main`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Set `answer` from `data&#91;'runData'&#93;&#91;'Get cited extracts'&#93;&#91;-1&
     if answer["sources"][0]["document"]["document_id"] != "n8n-example":
 ```
 
-Select the branch using `answer&#91;'sources'&#93;&#91;0&#93;&#91;'document'&#93;&#91;'document_id'&#93; != 'n8n-example'`. Within `main`.
+Select the branch using `answer&#91;"sources"&#93;&#91;0&#93;&#91;"document"&#93;&#91;"document_id"&#93; != "n8n-example"`. Within `main`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Select the branch using `answer&#91;'sources'&#93;&#91;0&#93;&#91;'document'&#93
         raise RuntimeError("n8n returned the wrong source")
 ```
 
-Stop this path with `RuntimeError('n8n returned the wrong source')`; preserve the failure rather than reporting success. Within `main`.
+Stop this path with `RuntimeError("n8n returned the wrong source")`; preserve the failure rather than reporting success. Within `main`.
 
 ### Line 74
 
@@ -598,7 +598,7 @@ Stop this path with `RuntimeError('n8n returned the wrong source')`; preserve th
     if "Workflows call bounded" not in answer["answer"]:
 ```
 
-Select the branch using `'Workflows call bounded' not in answer&#91;'answer'&#93;`. Within `main`.
+Select the branch using `"Workflows call bounded" not in answer&#91;"answer"&#93;`. Within `main`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Select the branch using `'Workflows call bounded' not in answer&#91;'answer'&#93
         raise RuntimeError("n8n did not return the expected cited extract")
 ```
 
-Stop this path with `RuntimeError('n8n did not return the expected cited extract')`; preserve the failure rather than reporting success. Within `main`.
+Stop this path with `RuntimeError("n8n did not return the expected cited extract")`; preserve the failure rather than reporting success. Within `main`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Stop this path with `RuntimeError('n8n did not return the expected cited extract
     output = Path("benchmarks/results/n8n.json")
 ```
 
-Set `output` from `Path('benchmarks/results/n8n.json')`. Within `main`.
+Set `output` from `Path("benchmarks/results/n8n.json")`. Within `main`.
 
 ### Line 77
 
@@ -630,7 +630,7 @@ Evaluate `output.parent.mkdir(parents=True, exist_ok=True)` for its documented o
     output.write_text(
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 79
 
@@ -638,7 +638,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
         json.dumps(
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 80
 
@@ -646,7 +646,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
             {
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
                 "status": "passed",
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 82
 
@@ -662,7 +662,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
                 "nodes": list(data["runData"]),
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
                 "source_id": "n8n-example",
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#
                 "mode": answer["mode"],
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 85
 
@@ -694,7 +694,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             indent=2,
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 87
 
@@ -710,7 +710,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
         + "\n"
 ```
 
-Evaluate `output.write_text(json.dumps({'status': 'passed', 'nodes': list(data&#91;'runData'&#93;), 'source_id': 'n8n-example', 'mode': answer&#91;'mode'&#93;}, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(         json.dumps(             {                 "status": "passed",                 "nodes": list(data&#91;"runData"&#93;),                 "source_id": "n8n-example",                 "mode": answer&#91;"mode"&#93;,             },             indent=2,         )         + "\n"     )` for its documented operation or side effect. Within `main`.
 
 ### Line 89
 
@@ -750,7 +750,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 94
 

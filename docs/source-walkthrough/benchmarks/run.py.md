@@ -174,7 +174,7 @@ Set `parser` from `argparse.ArgumentParser()`. Within `main`.
     parser.add_argument("--rows", type=int, default=10000)
 ```
 
-Evaluate `parser.add_argument('--rows', type=int, default=10000)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--rows", type=int, default=10000)` for its documented operation or side effect. Within `main`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Evaluate `parser.add_argument('--rows', type=int, default=10000)` for its docume
     parser.add_argument("--repetitions", type=int, default=20)
 ```
 
-Evaluate `parser.add_argument('--repetitions', type=int, default=20)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--repetitions", type=int, default=20)` for its documented operation or side effect. Within `main`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Evaluate `parser.add_argument('--repetitions', type=int, default=20)` for its do
     parser.add_argument("--output", type=Path, default=Path("benchmarks/results/local.json"))
 ```
 
-Evaluate `parser.add_argument('--output', type=Path, default=Path('benchmarks/results/local.json'))` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--output", type=Path, default=Path("benchmarks/results/local.json"))` for its documented operation or side effect. Within `main`.
 
 ### Line 24
 
@@ -214,7 +214,7 @@ Select the branch using `args.rows < 1 or args.repetitions < 2`. Within `main`.
         parser.error("rows >= 1 and repetitions >= 2 required")
 ```
 
-Evaluate `parser.error('rows >= 1 and repetitions >= 2 required')` for its documented operation or side effect. Within `main`.
+Evaluate `parser.error("rows >= 1 and repetitions >= 2 required")` for its documented operation or side effect. Within `main`.
 
 ### Line 27
 
@@ -230,7 +230,7 @@ Set `config` from `FabricConfig.from_env()`. Within `main`.
     driver = clickhouse_connect.get_client(
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         host=config.host,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         port=config.port,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         username=config.username,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         password=config.password.get_secret_value(),
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         database=config.database,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         secure=config.secure,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         autogenerate_session_id=False,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.p
         query_retries=0,
 ```
 
-Set `driver` from `clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, autogenerate_session_id=False, query_retries=0)`. Within `main`.
+Set `driver` from `clickhouse_connect.get_client(         host=config.host,         port=config.port,         username=config.username,         password=config.password.get_secret_value(),         database=config.database,         secure=config.secure,         autogenerate_session_id=False,         query_retries=0,     )`. Within `main`.
 
 ### Line 37
 
@@ -310,7 +310,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
     table = "bench_" + uuid4().hex
 ```
 
-Set `table` from `'bench_' + uuid4().hex`. Within `main`.
+Set `table` from `"bench_" + uuid4().hex`. Within `main`.
 
 ### Line 39
 
@@ -334,7 +334,7 @@ Set `rows` from `list(enumerate(rng.normal(size=args.rows).tolist()))`. Within `
     results: dict[str, object] = {
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "seed": 42,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "rows": args.rows,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "repetitions": args.repetitions,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "warmup": 3,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "concurrency": 1,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "batch_size": config.batch_size,
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "python": platform.python_version(),
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "platform": platform.platform(),
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "machine": platform.machine(),
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "driver": version("clickhouse-connect"),
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args
         "server": driver.query("SELECT version()").result_rows[0][0],
 ```
 
-Declare `results` as `dict&#91;str, object&#93;` with `{'seed': 42, 'rows': args.rows, 'repetitions': args.repetitions, 'warmup': 3, 'concurrency': 1, 'batch_size': config.batch_size, 'python': platform.python_version(), 'platform': platform.platform(), 'machine': platform.machine(), 'driver': version('clickhouse-connect'), 'server': driver.query('SELECT version()').result_rows&#91;0&#93;&#91;0&#93;}`. Within `main`.
+Declare `results` as `dict&#91;str, object&#93;` with `{         "seed": 42,         "rows": args.rows,         "repetitions": args.repetitions,         "warmup": 3,         "concurrency": 1,         "batch_size": config.batch_size,         "python": platform.python_version(),         "platform": platform.platform(),         "machine": platform.machine(),         "driver": version("clickhouse-connect"),         "server": driver.query("SELECT version()").result_rows&#91;0&#93;&#91;0&#93;,     }`. Within `main`.
 
 ### Line 53
 
@@ -446,7 +446,7 @@ Enter resource context `FabricClient(config)` and run its cleanup on exit. Withi
         client.command(
 ```
 
-Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, value Float64) ENGINE=MergeTree ORDER BY id')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(             f"CREATE TABLE {table} (id UInt64, value Float64) ENGINE=MergeTree ORDER BY id"         )` for its documented operation or side effect. Within `main`.
 
 ### Line 56
 
@@ -454,7 +454,7 @@ Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, value Float64) ENGIN
             f"CREATE TABLE {table} (id UInt64, value Float64) ENGINE=MergeTree ORDER BY id"
 ```
 
-Evaluate `client.command(f'CREATE TABLE {table} (id UInt64, value Float64) ENGINE=MergeTree ORDER BY id')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(             f"CREATE TABLE {table} (id UInt64, value Float64) ENGINE=MergeTree ORDER BY id"         )` for its documented operation or side effect. Within `main`.
 
 ### Line 57
 
@@ -486,7 +486,7 @@ Set `trials` from `{}`. Within `main`.
             for label in ("driver", "sdk"):
 ```
 
-Process each `label` from `('driver', 'sdk')`. Within `main`.
+Process each `label` from `("driver", "sdk")`. Within `main`.
 
 ### Line 61
 
@@ -502,7 +502,7 @@ Set `started` from `time.perf_counter()`. Within `main`.
                 if label == "sdk":
 ```
 
-Select the branch using `label == 'sdk'`. Within `main`.
+Select the branch using `label == "sdk"`. Within `main`.
 
 ### Line 63
 
@@ -510,7 +510,7 @@ Select the branch using `label == 'sdk'`. Within `main`.
                     client.insert_rows(table, rows, column_names=["id", "value"])
 ```
 
-Evaluate `client.insert_rows(table, rows, column_names=&#91;'id', 'value'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_rows(table, rows, column_names=&#91;"id", "value"&#93;)` for its documented operation or side effect. Within `main`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Evaluate `client.insert_rows(table, rows, column_names=&#91;'id', 'value'&#93;)`
                 else:
 ```
 
-Select the branch using `label == 'sdk'`. Within `main`.
+Select the branch using `label == "sdk"`. Within `main`.
 
 ### Line 65
 
@@ -534,7 +534,7 @@ Process each `start` from `range(0, len(rows), config.batch_size)`. Within `main
                         driver.insert(
 ```
 
-Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, column_names=&#91;'id', 'value'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `driver.insert(                             table,                             rows&#91;start : start + config.batch_size&#93;,                             column_names=&#91;"id", "value"&#93;,                         )` for its documented operation or side effect. Within `main`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, co
                             table,
 ```
 
-Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, column_names=&#91;'id', 'value'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `driver.insert(                             table,                             rows&#91;start : start + config.batch_size&#93;,                             column_names=&#91;"id", "value"&#93;,                         )` for its documented operation or side effect. Within `main`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, co
                             rows[start : start + config.batch_size],
 ```
 
-Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, column_names=&#91;'id', 'value'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `driver.insert(                             table,                             rows&#91;start : start + config.batch_size&#93;,                             column_names=&#91;"id", "value"&#93;,                         )` for its documented operation or side effect. Within `main`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, co
                             column_names=["id", "value"],
 ```
 
-Evaluate `driver.insert(table, rows&#91;start:start + config.batch_size&#93;, column_names=&#91;'id', 'value'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `driver.insert(                             table,                             rows&#91;start : start + config.batch_size&#93;,                             column_names=&#91;"id", "value"&#93;,                         )` for its documented operation or side effect. Within `main`.
 
 ### Line 70
 
@@ -606,7 +606,7 @@ Set `before` from `time.perf_counter()`. Within `main`.
                     sql = f"SELECT count(), sum(value) FROM {table}"  # noqa: S608 -- UUID table
 ```
 
-Set `sql` from `f'SELECT count(), sum(value) FROM {table}'`. Within `main`.
+Set `sql` from `f"SELECT count(), sum(value) FROM {table}"`. Within `main`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Set `sql` from `f'SELECT count(), sum(value) FROM {table}'`. Within `main`.
                     if label == "sdk":
 ```
 
-Select the branch using `label == 'sdk'`. Within `main`.
+Select the branch using `label == "sdk"`. Within `main`.
 
 ### Line 77
 
@@ -630,7 +630,7 @@ Evaluate `client.query(sql)` for its documented operation or side effect. Within
                     else:
 ```
 
-Select the branch using `label == 'sdk'`. Within `main`.
+Select the branch using `label == "sdk"`. Within `main`.
 
 ### Line 79
 
@@ -662,7 +662,7 @@ Evaluate `samples.append(time.perf_counter() - before)` for its documented opera
                 trials[label] = {
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "insert_seconds": elapsed,
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "rows_per_second": args.rows / elapsed,
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "read_seconds": samples,
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "p50": statistics.median(samples),
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "p95": float(np.percentile(samples, 95)),
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "p99": float(np.percentile(samples, 99)),
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second':
                     "errors": 0,
 ```
 
-Set `trials&#91;label&#93;` from `{'insert_seconds': elapsed, 'rows_per_second': args.rows / elapsed, 'read_seconds': samples, 'p50': statistics.median(samples), 'p95': float(np.percentile(samples, 95)), 'p99': float(np.percentile(samples, 99)), 'errors': 0}`. Within `main`.
+Set `trials&#91;label&#93;` from `{                     "insert_seconds": elapsed,                     "rows_per_second": args.rows / elapsed,                     "read_seconds": samples,                     "p50": statistics.median(samples),                     "p95": float(np.percentile(samples, 95)),                     "p99": float(np.percentile(samples, 99)),                     "errors": 0,                 }`. Within `main`.
 
 ### Line 90
 
@@ -734,7 +734,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
                 client.command(f"TRUNCATE TABLE {table}")
 ```
 
-Evaluate `client.command(f'TRUNCATE TABLE {table}')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(f"TRUNCATE TABLE {table}")` for its documented operation or side effect. Within `main`.
 
 ### Line 92
 
@@ -742,7 +742,7 @@ Evaluate `client.command(f'TRUNCATE TABLE {table}')` for its documented operatio
             results["trials"] = trials
 ```
 
-Set `results&#91;'trials'&#93;` from `trials`. Within `main`.
+Set `results&#91;"trials"&#93;` from `trials`. Within `main`.
 
 ### Line 93
 
@@ -750,7 +750,7 @@ Set `results&#91;'trials'&#93;` from `trials`. Within `main`.
             results["process_cpu_seconds"] = time.process_time()
 ```
 
-Set `results&#91;'process_cpu_seconds'&#93;` from `time.process_time()`. Within `main`.
+Set `results&#91;"process_cpu_seconds"&#93;` from `time.process_time()`. Within `main`.
 
 ### Line 94
 
@@ -758,7 +758,7 @@ Set `results&#91;'process_cpu_seconds'&#93;` from `time.process_time()`. Within 
             results["peak_rss_native"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
 ```
 
-Set `results&#91;'peak_rss_native'&#93;` from `resource.getrusage(resource.RUSAGE_SELF).ru_maxrss`. Within `main`.
+Set `results&#91;"peak_rss_native"&#93;` from `resource.getrusage(resource.RUSAGE_SELF).ru_maxrss`. Within `main`.
 
 ### Line 95
 
@@ -766,7 +766,7 @@ Set `results&#91;'peak_rss_native'&#93;` from `resource.getrusage(resource.RUSAG
             results["rss_unit"] = "bytes on macOS; KiB on Linux"
 ```
 
-Set `results&#91;'rss_unit'&#93;` from `'bytes on macOS; KiB on Linux'`. Within `main`.
+Set `results&#91;"rss_unit"&#93;` from `"bytes on macOS; KiB on Linux"`. Within `main`.
 
 ### Line 96
 
@@ -774,7 +774,7 @@ Set `results&#91;'rss_unit'&#93;` from `'bytes on macOS; KiB on Linux'`. Within 
             results["limitation"] = (
 ```
 
-Set `results&#91;'limitation'&#93;` from `'single-process peak RSS/CPU includes both clients; fixed trial order'`. Within `main`.
+Set `results&#91;"limitation"&#93;` from `"single-process peak RSS/CPU includes both clients; fixed trial order"`. Within `main`.
 
 ### Line 97
 
@@ -782,7 +782,7 @@ Set `results&#91;'limitation'&#93;` from `'single-process peak RSS/CPU includes 
                 "single-process peak RSS/CPU includes both clients; fixed trial order"
 ```
 
-Set `results&#91;'limitation'&#93;` from `'single-process peak RSS/CPU includes both clients; fixed trial order'`. Within `main`.
+Set `results&#91;"limitation"&#93;` from `"single-process peak RSS/CPU includes both clients; fixed trial order"`. Within `main`.
 
 ### Line 98
 
@@ -806,7 +806,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             client.command(f"DROP TABLE {table}")
 ```
 
-Evaluate `client.command(f'DROP TABLE {table}')` for its documented operation or side effect. Within `main`.
+Evaluate `client.command(f"DROP TABLE {table}")` for its documented operation or side effect. Within `main`.
 
 ### Line 101
 
@@ -830,7 +830,7 @@ Evaluate `args.output.parent.mkdir(parents=True, exist_ok=True)` for its documen
     args.output.write_text(json.dumps(results, indent=2) + "\n")
 ```
 
-Evaluate `args.output.write_text(json.dumps(results, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `args.output.write_text(json.dumps(results, indent=2) + "\n")` for its documented operation or side effect. Within `main`.
 
 ### Line 104
 
@@ -862,7 +862,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 108
 

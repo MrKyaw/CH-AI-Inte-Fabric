@@ -70,7 +70,7 @@ Separate logical steps without changing execution.
 CORPUS = [
 ```
 
-Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similarity between numerical embeddings.'), ('feature', 'Historical features require both event time and availability time cutoffs.'), ('stream', 'Kafka replay is at least once; stable document identifiers resolve duplicates.')&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     ("vector", "Vector retrieval ranks documents by similarity between numerical embeddings."),     ("feature", "Historical features require both event time and availability time cutoffs."),     ("stream", "Kafka replay is at least once; stable document identifiers resolve duplicates."), &#93;`. At module initialization.
 
 ### Line 9
 
@@ -78,7 +78,7 @@ Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similari
     ("vector", "Vector retrieval ranks documents by similarity between numerical embeddings."),
 ```
 
-Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similarity between numerical embeddings.'), ('feature', 'Historical features require both event time and availability time cutoffs.'), ('stream', 'Kafka replay is at least once; stable document identifiers resolve duplicates.')&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     ("vector", "Vector retrieval ranks documents by similarity between numerical embeddings."),     ("feature", "Historical features require both event time and availability time cutoffs."),     ("stream", "Kafka replay is at least once; stable document identifiers resolve duplicates."), &#93;`. At module initialization.
 
 ### Line 10
 
@@ -86,7 +86,7 @@ Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similari
     ("feature", "Historical features require both event time and availability time cutoffs."),
 ```
 
-Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similarity between numerical embeddings.'), ('feature', 'Historical features require both event time and availability time cutoffs.'), ('stream', 'Kafka replay is at least once; stable document identifiers resolve duplicates.')&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     ("vector", "Vector retrieval ranks documents by similarity between numerical embeddings."),     ("feature", "Historical features require both event time and availability time cutoffs."),     ("stream", "Kafka replay is at least once; stable document identifiers resolve duplicates."), &#93;`. At module initialization.
 
 ### Line 11
 
@@ -94,7 +94,7 @@ Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similari
     ("stream", "Kafka replay is at least once; stable document identifiers resolve duplicates."),
 ```
 
-Set `CORPUS` from `&#91;('vector', 'Vector retrieval ranks documents by similarity between numerical embeddings.'), ('feature', 'Historical features require both event time and availability time cutoffs.'), ('stream', 'Kafka replay is at least once; stable document identifiers resolve duplicates.')&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     ("vector", "Vector retrieval ranks documents by similarity between numerical embeddings."),     ("feature", "Historical features require both event time and availability time cutoffs."),     ("stream", "Kafka replay is at least once; stable document identifiers resolve duplicates."), &#93;`. At module initialization.
 
 ### Line 12
 
@@ -158,7 +158,7 @@ Enter resource context `FabricClient(FabricConfig.from_env())` and run its clean
         client.insert_documents(
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
             [
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                 Document(
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     tenant_id=client.config.tenant_id,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     document_id=doc_id,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     text=text,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     embedding=vector,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     model_version=client.config.model_version,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_i
                     metadata={"source": "project-authored-demo"},
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 28
 
@@ -238,7 +238,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=client.config.model_version, metadata={'source': 'project-authored-demo'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id=doc_id,                     text=text,                     embedding=vector,                     model_version=client.config.model_version,                     metadata={"source": "project-authored-demo"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 30
 
@@ -262,7 +262,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
         query = embedder.embed(["How do historical features prevent future data leakage?"])[0]
 ```
 
-Set `query` from `embedder.embed(&#91;'How do historical features prevent future data leakage?'&#93;)&#91;0&#93;`. Within `main`.
+Set `query` from `embedder.embed(&#91;"How do historical features prevent future data leakage?"&#93;)&#91;0&#93;`. Within `main`.
 
 ### Line 33
 
@@ -302,7 +302,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 38
 

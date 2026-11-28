@@ -454,7 +454,7 @@ Set `settings` from `config or FabricConfig.from_env()`. Within `create_app`.
     credentials = (
 ```
 
-Set `credentials` from `tokens if tokens is not None else json.loads(os.environ.get('FABRIC_API_TOKENS', '{}'))`. Within `create_app`.
+Set `credentials` from `tokens if tokens is not None else json.loads(os.environ.get("FABRIC_API_TOKENS", "{}"))`. Within `create_app`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Set `credentials` from `tokens if tokens is not None else json.loads(os.environ.
         tokens if tokens is not None else json.loads(os.environ.get("FABRIC_API_TOKENS", "{}"))
 ```
 
-Set `credentials` from `tokens if tokens is not None else json.loads(os.environ.get('FABRIC_API_TOKENS', '{}'))`. Within `create_app`.
+Set `credentials` from `tokens if tokens is not None else json.loads(os.environ.get("FABRIC_API_TOKENS", "{}"))`. Within `create_app`.
 
 ### Line 58
 
@@ -478,7 +478,7 @@ Close the multi-line expression for the surrounding statement. Within `create_ap
     if not isinstance(credentials, dict) or not all(
 ```
 
-Select the branch using `not isinstance(credentials, dict) or not all((isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value for key, value in credentials.items()))`. Within `create_app`.
+Select the branch using `not isinstance(credentials, dict) or not all(         isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value         for key, value in credentials.items()     )`. Within `create_app`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Select the branch using `not isinstance(credentials, dict) or not all((isinstanc
         isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value
 ```
 
-Select the branch using `not isinstance(credentials, dict) or not all((isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value for key, value in credentials.items()))`. Within `create_app`.
+Select the branch using `not isinstance(credentials, dict) or not all(         isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value         for key, value in credentials.items()     )`. Within `create_app`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Select the branch using `not isinstance(credentials, dict) or not all((isinstanc
         for key, value in credentials.items()
 ```
 
-Select the branch using `not isinstance(credentials, dict) or not all((isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value for key, value in credentials.items()))`. Within `create_app`.
+Select the branch using `not isinstance(credentials, dict) or not all(         isinstance(key, str) and len(key) >= 16 and isinstance(value, str) and value         for key, value in credentials.items()     )`. Within `create_app`.
 
 ### Line 62
 
@@ -510,7 +510,7 @@ Close the multi-line expression for the surrounding statement. Within `create_ap
         raise ValueError("API credentials must map tokens of at least 16 characters to tenants")
 ```
 
-Stop this path with `ValueError('API credentials must map tokens of at least 16 characters to tenants')`; preserve the failure rather than reporting success. Within `create_app`.
+Stop this path with `ValueError("API credentials must map tokens of at least 16 characters to tenants")`; preserve the failure rather than reporting success. Within `create_app`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Stop this path with `ValueError('API credentials must map tokens of at least 16 
     app = FastAPI(title="AI Integration Fabric", version="0.1.0")
 ```
 
-Set `app` from `FastAPI(title='AI Integration Fabric', version='0.1.0')`. Within `create_app`.
+Set `app` from `FastAPI(title="AI Integration Fabric", version="0.1.0")`. Within `create_app`.
 
 ### Line 65
 
@@ -574,7 +574,7 @@ Define asynchronous `fabric_error(_: Request, exc: FabricError)` with return typ
         return JSONResponse(
 ```
 
-Return `JSONResponse(status_code=403 if isinstance(exc, TenantError) else 503, content={'detail': str(exc), 'query_id': exc.query_id})` to the caller. Within `fabric_error`.
+Return `JSONResponse(             status_code=403 if isinstance(exc, TenantError) else 503,             content={"detail": str(exc), "query_id": exc.query_id},         )` to the caller. Within `fabric_error`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Return `JSONResponse(status_code=403 if isinstance(exc, TenantError) else 503, c
             status_code=403 if isinstance(exc, TenantError) else 503,
 ```
 
-Return `JSONResponse(status_code=403 if isinstance(exc, TenantError) else 503, content={'detail': str(exc), 'query_id': exc.query_id})` to the caller. Within `fabric_error`.
+Return `JSONResponse(             status_code=403 if isinstance(exc, TenantError) else 503,             content={"detail": str(exc), "query_id": exc.query_id},         )` to the caller. Within `fabric_error`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Return `JSONResponse(status_code=403 if isinstance(exc, TenantError) else 503, c
             content={"detail": str(exc), "query_id": exc.query_id},
 ```
 
-Return `JSONResponse(status_code=403 if isinstance(exc, TenantError) else 503, content={'detail': str(exc), 'query_id': exc.query_id})` to the caller. Within `fabric_error`.
+Return `JSONResponse(             status_code=403 if isinstance(exc, TenantError) else 503,             content={"detail": str(exc), "query_id": exc.query_id},         )` to the caller. Within `fabric_error`.
 
 ### Line 74
 
@@ -630,7 +630,7 @@ Define asynchronous `invalid_body(_: Request, exc: RequestValidationError)` with
         return JSONResponse(status_code=422, content={"detail": "invalid request body"})
 ```
 
-Return `JSONResponse(status_code=422, content={'detail': 'invalid request body'})` to the caller. Within `invalid_body`.
+Return `JSONResponse(status_code=422, content={"detail": "invalid request body"})` to the caller. Within `invalid_body`.
 
 ### Line 79
 
@@ -670,7 +670,7 @@ Record the implementation rationale or boundary: Validation details may contain 
         return JSONResponse(status_code=422, content={"detail": "invalid scoped operation"})
 ```
 
-Return `JSONResponse(status_code=422, content={'detail': 'invalid scoped operation'})` to the caller. Within `bad_value`.
+Return `JSONResponse(status_code=422, content={"detail": "invalid scoped operation"})` to the caller. Within `bad_value`.
 
 ### Line 84
 
@@ -710,7 +710,7 @@ Close the multi-line expression for the surrounding statement. Within `scoped_cl
         token = (authorization or "").removeprefix("Bearer ")
 ```
 
-Set `token` from `(authorization or '').removeprefix('Bearer ')`. Within `scoped_client`.
+Set `token` from `(authorization or "").removeprefix("Bearer ")`. Within `scoped_client`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Set `token` from `(authorization or '').removeprefix('Bearer ')`. Within `scoped
         tenant = next(
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Set `tenant` from `next((value for key, value in credentials.items() if hmac.com
             (
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Set `tenant` from `next((value for key, value in credentials.items() if hmac.com
                 value
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 92
 
@@ -742,7 +742,7 @@ Set `tenant` from `next((value for key, value in credentials.items() if hmac.com
                 for key, value in credentials.items()
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 93
 
@@ -750,7 +750,7 @@ Set `tenant` from `next((value for key, value in credentials.items() if hmac.com
                 if hmac.compare_digest(key.encode(), token.encode())
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 94
 
@@ -766,7 +766,7 @@ Close the multi-line expression for the surrounding statement. Within `scoped_cl
             None,
 ```
 
-Set `tenant` from `next((value for key, value in credentials.items() if hmac.compare_digest(key.encode(), token.encode())), None)`. Within `scoped_client`.
+Set `tenant` from `next(             (                 value                 for key, value in credentials.items()                 if hmac.compare_digest(key.encode(), token.encode())             ),             None,         )`. Within `scoped_client`.
 
 ### Line 96
 
@@ -782,7 +782,7 @@ Close the multi-line expression for the surrounding statement. Within `scoped_cl
         if not tenant or not (authorization or "").startswith("Bearer "):
 ```
 
-Select the branch using `not tenant or not (authorization or '').startswith('Bearer ')`. Within `scoped_client`.
+Select the branch using `not tenant or not (authorization or "").startswith("Bearer ")`. Within `scoped_client`.
 
 ### Line 98
 
@@ -790,7 +790,7 @@ Select the branch using `not tenant or not (authorization or '').startswith('Bea
             raise HTTPException(status_code=401, detail="valid bearer credential required")
 ```
 
-Stop this path with `HTTPException(status_code=401, detail='valid bearer credential required')`; preserve the failure rather than reporting success. Within `scoped_client`.
+Stop this path with `HTTPException(status_code=401, detail="valid bearer credential required")`; preserve the failure rather than reporting success. Within `scoped_client`.
 
 ### Line 99
 
@@ -806,7 +806,7 @@ Select the branch using `not admission.acquire(blocking=False)`. Within `scoped_
             raise HTTPException(status_code=503, detail="request capacity exhausted")
 ```
 
-Stop this path with `HTTPException(status_code=503, detail='request capacity exhausted')`; preserve the failure rather than reporting success. Within `scoped_client`.
+Stop this path with `HTTPException(status_code=503, detail="request capacity exhausted")`; preserve the failure rather than reporting success. Within `scoped_client`.
 
 ### Line 101
 
@@ -822,7 +822,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             scoped = settings.model_copy(update={"tenant_id": tenant})
 ```
 
-Set `scoped` from `settings.model_copy(update={'tenant_id': tenant})`. Within `scoped_client`.
+Set `scoped` from `settings.model_copy(update={"tenant_id": tenant})`. Within `scoped_client`.
 
 ### Line 103
 
@@ -838,7 +838,7 @@ Enter resource context `FabricClient(scoped)` and run its cleanup on exit. Withi
                 yield client
 ```
 
-Evaluate `(yield client)` for its documented operation or side effect. Within `scoped_client`.
+Evaluate `yield client` for its documented operation or side effect. Within `scoped_client`.
 
 ### Line 105
 
@@ -902,7 +902,7 @@ Define `health()` with return type `dict&#91;str, str&#93;`.
         return {"status": "ok"}
 ```
 
-Return `{'status': 'ok'}` to the caller. Within `health`.
+Return `{"status": "ok"}` to the caller. Within `health`.
 
 ### Line 113
 
@@ -934,7 +934,7 @@ Define `ready(client: Client)` with return type `dict&#91;str, str&#93;`.
         client.query("SELECT 1")
 ```
 
-Evaluate `client.query('SELECT 1')` for its documented operation or side effect. Within `ready`.
+Evaluate `client.query("SELECT 1")` for its documented operation or side effect. Within `ready`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Evaluate `client.query('SELECT 1')` for its documented operation or side effect.
         return {"status": "ready"}
 ```
 
-Return `{'status': 'ready'}` to the caller. Within `ready`.
+Return `{"status": "ready"}` to the caller. Within `ready`.
 
 ### Line 118
 
@@ -1142,7 +1142,7 @@ Handle `ValidationError` failures in the bounded recovery path. Within `as_of`.
             raise HTTPException(status_code=422, detail="invalid feature request") from None
 ```
 
-Stop this path with `HTTPException(status_code=422, detail='invalid feature request')`; preserve the failure rather than reporting success. Within `as_of`.
+Stop this path with `HTTPException(status_code=422, detail="invalid feature request")`; preserve the failure rather than reporting success. Within `as_of`.
 
 ### Line 143
 

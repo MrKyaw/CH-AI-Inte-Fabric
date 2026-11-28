@@ -4,7 +4,7 @@ Generated; edit the source or generator, then regenerate.
 
 Purpose: the behavior defined by this source file.
 
-SHA-256: `8942da6a44976b6ad80362ec82ea2417c8e685997418c9a36b75f1e1d4a6ba30` · 34 source lines.
+SHA-256: `24d100b3d9c2b584bacbde975a1db9aa02e9f757cf4d6ca832617ecda56db64b` · 43 source lines.
 
 [Source](../../../../.github/workflows/ci.yml) · [Walkthrough index](../../index.md)
 
@@ -235,47 +235,119 @@ Set `- run` to `uv build` in `with`.
 ### Line 29
 
 ```text
-      - run: uv venv /tmp/fabric-clean && uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl && /tmp/fabric-clean/bin/python -c "from ai_fabric import FabricConfig; assert FabricConfig().dimensions == 384"
+      - run: |
 ```
 
-Set `- run` to `uv venv /tmp/fabric-clean && uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl && /tmp/fabric-clean/bin/python -c "from ai_fabric import FabricConfig; assert FabricConfig().dimensions == 384"` in `with`.
+Set `- run` to `|` in `with`.
 
 ### Line 30
+
+```text
+          uv venv /tmp/fabric-clean
+```
+
+Continue the `with` configuration expression `uv venv /tmp/fabric-clean`.
+
+### Line 31
+
+```text
+          uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl
+```
+
+Continue the `with` configuration expression `uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl`.
+
+### Line 32
+
+```text
+          /tmp/fabric-clean/bin/python - <<'PY'
+```
+
+Continue the `with` configuration expression `/tmp/fabric-clean/bin/python - <<'PY'`.
+
+### Line 33
+
+```text
+          import importlib.util
+```
+
+Continue the `with` configuration expression `import importlib.util`.
+
+### Line 34
+
+```text
+          from ai_fabric import FabricClient, FabricConfig
+```
+
+Continue the `with` configuration expression `from ai_fabric import FabricClient, FabricConfig`.
+
+### Line 35
+
+```text
+          assert importlib.util.find_spec("numpy") is None
+```
+
+Continue the `with` configuration expression `assert importlib.util.find_spec("numpy") is None`.
+
+### Line 36
+
+```text
+          with FabricClient(FabricConfig(database="default")) as client:
+```
+
+Begin the `with FabricClient(FabricConfig(database="default")) as client` configuration group.
+
+### Line 37
+
+```text
+              assert client.query("SELECT 1").rows == ((1,),)
+```
+
+Continue the `with FabricClient(FabricConfig(database="default")) as client` configuration expression `assert client.query("SELECT 1").rows == ((1,),)`.
+
+### Line 38
+
+```text
+          PY
+```
+
+Continue the `with FabricClient(FabricConfig(database="default")) as client` configuration expression `PY`.
+
+### Line 39
 
 ```text
       - run: uv run fabric init
 ```
 
-Set `- run` to `uv run fabric init` in `with`.
+Set `- run` to `uv run fabric init` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 31
+### Line 40
 
 ```text
       - run: docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api
 ```
 
-Set `- run` to `docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api` in `with`.
+Set `- run` to `docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 32
+### Line 41
 
 ```text
       - run: uv run python tools/verify_workflow.py
 ```
 
-Set `- run` to `uv run python tools/verify_workflow.py` in `with`.
+Set `- run` to `uv run python tools/verify_workflow.py` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 33
+### Line 42
 
 ```text
       - if: always()
 ```
 
-Set `- if` to `always()` in `with`.
+Set `- if` to `always()` in `with FabricClient(FabricConfig(database="default")) as client`.
 
-### Line 34
+### Line 43
 
 ```text
         run: docker compose -f infra/compose.yaml --profile streaming --profile workflows --profile telemetry down
 ```
 
-Set `run` to `docker compose -f infra/compose.yaml --profile streaming --profile workflows --profile telemetry down` in `with`.
+Set `run` to `docker compose -f infra/compose.yaml --profile streaming --profile workflows --profile telemetry down` in `with FabricClient(FabricConfig(database="default")) as client`.

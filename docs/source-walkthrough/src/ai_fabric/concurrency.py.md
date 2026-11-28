@@ -118,7 +118,7 @@ Separate logical steps without changing execution.
 T = TypeVar("T")
 ```
 
-Set `T` from `TypeVar('T')`. At module initialization.
+Set `T` from `TypeVar("T")`. At module initialization.
 
 ### Line 15
 
@@ -174,7 +174,7 @@ Set `self._client` from `client`. Within `__init__`.
         self._executor = ThreadPoolExecutor(
 ```
 
-Set `self._executor` from `ThreadPoolExecutor(max_workers=config.max_concurrency, thread_name_prefix='fabric')`. Within `__init__`.
+Set `self._executor` from `ThreadPoolExecutor(             max_workers=config.max_concurrency, thread_name_prefix="fabric"         )`. Within `__init__`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Set `self._executor` from `ThreadPoolExecutor(max_workers=config.max_concurrency
             max_workers=config.max_concurrency, thread_name_prefix="fabric"
 ```
 
-Set `self._executor` from `ThreadPoolExecutor(max_workers=config.max_concurrency, thread_name_prefix='fabric')`. Within `__init__`.
+Set `self._executor` from `ThreadPoolExecutor(             max_workers=config.max_concurrency, thread_name_prefix="fabric"         )`. Within `__init__`.
 
 ### Line 23
 
@@ -254,7 +254,7 @@ Select the branch using `self._closing`. Within `__aenter__`.
             raise ClosedError("async client is closed")
 ```
 
-Stop this path with `ClosedError('async client is closed')`; preserve the failure rather than reporting success. Within `__aenter__`.
+Stop this path with `ClosedError("async client is closed")`; preserve the failure rather than reporting success. Within `__aenter__`.
 
 ### Line 32
 
@@ -270,7 +270,7 @@ Select the branch using `self._client is None`. Within `__aenter__`.
             future = asyncio.get_running_loop().run_in_executor(
 ```
 
-Set `future` from `asyncio.get_running_loop().run_in_executor(self._executor, FabricClient, self.config)`. Within `__aenter__`.
+Set `future` from `asyncio.get_running_loop().run_in_executor(                 self._executor, FabricClient, self.config             )`. Within `__aenter__`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `future` from `asyncio.get_running_loop().run_in_executor(self._executor, Fa
                 self._executor, FabricClient, self.config
 ```
 
-Set `future` from `asyncio.get_running_loop().run_in_executor(self._executor, FabricClient, self.config)`. Within `__aenter__`.
+Set `future` from `asyncio.get_running_loop().run_in_executor(                 self._executor, FabricClient, self.config             )`. Within `__aenter__`.
 
 ### Line 35
 
@@ -390,7 +390,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
                         await asyncio.get_running_loop().run_in_executor(
 ```
 
-Evaluate `await asyncio.get_running_loop().run_in_executor(self._executor, initialized.close)` for its documented operation or side effect. Within `cleanup`.
+Evaluate `await asyncio.get_running_loop().run_in_executor(                             self._executor, initialized.close                         )` for its documented operation or side effect. Within `cleanup`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Evaluate `await asyncio.get_running_loop().run_in_executor(self._executor, initi
                             self._executor, initialized.close
 ```
 
-Evaluate `await asyncio.get_running_loop().run_in_executor(self._executor, initialized.close)` for its documented operation or side effect. Within `cleanup`.
+Evaluate `await asyncio.get_running_loop().run_in_executor(                             self._executor, initialized.close                         )` for its documented operation or side effect. Within `cleanup`.
 
 ### Line 50
 
@@ -518,7 +518,7 @@ Select the branch using `self._closing or self._client is None`. Within `_run`.
             raise ClosedError("async client is not open")
 ```
 
-Stop this path with `ClosedError('async client is not open')`; preserve the failure rather than reporting success. Within `_run`.
+Stop this path with `ClosedError("async client is not open")`; preserve the failure rather than reporting success. Within `_run`.
 
 ### Line 65
 
@@ -534,7 +534,7 @@ Select the branch using `len(self._pending) >= self.config.max_concurrency + sel
             raise QueueFullError("async admission queue is full")
 ```
 
-Stop this path with `QueueFullError('async admission queue is full')`; preserve the failure rather than reporting success. Within `_run`.
+Stop this path with `QueueFullError("async admission queue is full")`; preserve the failure rather than reporting success. Within `_run`.
 
 ### Line 67
 
@@ -566,7 +566,7 @@ Enter resource context `self._semaphore` and run its cleanup on exit. Within `ex
                 return await asyncio.get_running_loop().run_in_executor(
 ```
 
-Return `await asyncio.get_running_loop().run_in_executor(self._executor, partial(function, *args, **kwargs))` to the caller. Within `execute`.
+Return `await asyncio.get_running_loop().run_in_executor(                     self._executor, partial(function, *args, **kwargs)                 )` to the caller. Within `execute`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Return `await asyncio.get_running_loop().run_in_executor(self._executor, partial
                     self._executor, partial(function, *args, **kwargs)
 ```
 
-Return `await asyncio.get_running_loop().run_in_executor(self._executor, partial(function, *args, **kwargs))` to the caller. Within `execute`.
+Return `await asyncio.get_running_loop().run_in_executor(                     self._executor, partial(function, *args, **kwargs)                 )` to the caller. Within `execute`.
 
 ### Line 72
 
@@ -710,7 +710,7 @@ Select the branch using `self._client is None`. Within `_open_client`.
             raise ClosedError("enter the async context before calling methods")
 ```
 
-Stop this path with `ClosedError('enter the async context before calling methods')`; preserve the failure rather than reporting success. Within `_open_client`.
+Stop this path with `ClosedError("enter the async context before calling methods")`; preserve the failure rather than reporting success. Within `_open_client`.
 
 ### Line 89
 
@@ -782,7 +782,7 @@ Close the multi-line expression for the surrounding statement. Within `insert_ro
         return await self._run(
 ```
 
-Return `await self._run(self._open_client().insert_rows, table, rows, column_names=column_names)` to the caller. Within `insert_rows`.
+Return `await self._run(             self._open_client().insert_rows, table, rows, column_names=column_names         )` to the caller. Within `insert_rows`.
 
 ### Line 98
 
@@ -790,7 +790,7 @@ Return `await self._run(self._open_client().insert_rows, table, rows, column_nam
             self._open_client().insert_rows, table, rows, column_names=column_names
 ```
 
-Return `await self._run(self._open_client().insert_rows, table, rows, column_names=column_names)` to the caller. Within `insert_rows`.
+Return `await self._run(             self._open_client().insert_rows, table, rows, column_names=column_names         )` to the caller. Within `insert_rows`.
 
 ### Line 99
 
@@ -862,7 +862,7 @@ Close the multi-line expression for the surrounding statement. Within `search_ve
         return await self._run(
 ```
 
-Return `await self._run(self._open_client().search_vectors, embedding, k=k, metadata=metadata)` to the caller. Within `search_vectors`.
+Return `await self._run(             self._open_client().search_vectors, embedding, k=k, metadata=metadata         )` to the caller. Within `search_vectors`.
 
 ### Line 108
 
@@ -870,7 +870,7 @@ Return `await self._run(self._open_client().search_vectors, embedding, k=k, meta
             self._open_client().search_vectors, embedding, k=k, metadata=metadata
 ```
 
-Return `await self._run(self._open_client().search_vectors, embedding, k=k, metadata=metadata)` to the caller. Within `search_vectors`.
+Return `await self._run(             self._open_client().search_vectors, embedding, k=k, metadata=metadata         )` to the caller. Within `search_vectors`.
 
 ### Line 109
 

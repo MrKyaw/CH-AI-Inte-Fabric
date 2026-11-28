@@ -222,7 +222,7 @@ Define `embed_query(self, text: str)` with return type `list&#91;float&#93;`.
         return [1.0, 0.0, 0.0] if "alpha" in text else [0.0, 1.0, 0.0]
 ```
 
-Return `&#91;1.0, 0.0, 0.0&#93; if 'alpha' in text else &#91;0.0, 1.0, 0.0&#93;` to the caller. Within `embed_query`.
+Return `&#91;1.0, 0.0, 0.0&#93; if "alpha" in text else &#91;0.0, 1.0, 0.0&#93;` to the caller. Within `embed_query`.
 
 ### Line 28
 
@@ -278,7 +278,7 @@ Set `identifiers` from `&#91;str(uuid4()), str(uuid4())&#93;`. Within `test_lang
     store = LangChainStore.from_texts(
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta documen
         ["alpha document", "beta document"],
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta documen
         TestEmbeddings(),
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta documen
         metadatas=[{"source": source}, {"source": source}],
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta documen
         client=client,
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta documen
         ids=identifiers,
 ```
 
-Set `store` from `LangChainStore.from_texts(&#91;'alpha document', 'beta document'&#93;, TestEmbeddings(), metadatas=&#91;{'source': source}, {'source': source}&#93;, client=client, ids=identifiers)`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `store` from `LangChainStore.from_texts(         &#91;"alpha document", "beta document"&#93;,         TestEmbeddings(),         metadatas=&#91;{"source": source}, {"source": source}&#93;,         client=client,         ids=identifiers,     )`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 40
 
@@ -342,7 +342,7 @@ Require `store.embeddings is not None`; a false result fails this assertion. Wit
     docs = store.as_retriever(search_kwargs={"k": 1, "filter": {"source": source}}).invoke("alpha")
 ```
 
-Set `docs` from `store.as_retriever(search_kwargs={'k': 1, 'filter': {'source': source}}).invoke('alpha')`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `docs` from `store.as_retriever(search_kwargs={"k": 1, "filter": {"source": source}}).invoke("alpha")`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 43
 
@@ -358,7 +358,7 @@ Require `docs&#91;0&#93;.id == identifiers&#91;0&#93;`; a false result fails thi
     assert docs[0].page_content == "alpha document"
 ```
 
-Require `docs&#91;0&#93;.page_content == 'alpha document'`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
+Require `docs&#91;0&#93;.page_content == "alpha document"`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Require `docs&#91;0&#93;.page_content == 'alpha document'`; a false result fails
     assert docs[0].metadata == {"source": source}
 ```
 
-Require `docs&#91;0&#93;.metadata == {'source': source}`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
+Require `docs&#91;0&#93;.metadata == {"source": source}`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Require `docs&#91;0&#93;.metadata == {'source': source}`; a false result fails t
     scored = store.similarity_search_with_score("alpha", k=2, filter={"source": source})
 ```
 
-Set `scored` from `store.similarity_search_with_score('alpha', k=2, filter={'source': source})`. Within `test_langchain_roundtrip_retriever_and_delete`.
+Set `scored` from `store.similarity_search_with_score("alpha", k=2, filter={"source": source})`. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 47
 
@@ -406,7 +406,7 @@ Require `store.delete(ids=identifiers)`; a false result fails this assertion. Wi
     assert store.similarity_search("alpha", filter={"source": source}) == []
 ```
 
-Require `store.similarity_search('alpha', filter={'source': source}) == &#91;&#93;`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
+Require `store.similarity_search("alpha", filter={"source": source}) == &#91;&#93;`; a false result fails this assertion. Within `test_langchain_roundtrip_retriever_and_delete`.
 
 ### Line 51
 
@@ -454,7 +454,7 @@ Require `store.add_texts(&#91;&#93;) == &#91;&#93;`; a false result fails this a
     with pytest.raises(ValueError, match="matching lengths"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='matching lengths')` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
+Enter resource context `pytest.raises(ValueError, match="matching lengths")` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Enter resource context `pytest.raises(ValueError, match='matching lengths')` and
         store.add_texts(["alpha"], ids=[])
 ```
 
-Evaluate `store.add_texts(&#91;'alpha'&#93;, ids=&#91;&#93;)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
+Evaluate `store.add_texts(&#91;"alpha"&#93;, ids=&#91;&#93;)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Evaluate `store.add_texts(&#91;'alpha'&#93;, ids=&#91;&#93;)` for its documented
     with pytest.raises(ValueError, match="unsupported"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='unsupported')` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
+Enter resource context `pytest.raises(ValueError, match="unsupported")` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Enter resource context `pytest.raises(ValueError, match='unsupported')` and run 
         store.add_texts(["alpha"], unknown=True)
 ```
 
-Evaluate `store.add_texts(&#91;'alpha'&#93;, unknown=True)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
+Evaluate `store.add_texts(&#91;"alpha"&#93;, unknown=True)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Evaluate `store.add_texts(&#91;'alpha'&#93;, unknown=True)` for its documented o
     with pytest.raises(ValueError, match="unsupported"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='unsupported')` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
+Enter resource context `pytest.raises(ValueError, match="unsupported")` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Enter resource context `pytest.raises(ValueError, match='unsupported')` and run 
         store.similarity_search("alpha", unknown=True)
 ```
 
-Evaluate `store.similarity_search('alpha', unknown=True)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
+Evaluate `store.similarity_search("alpha", unknown=True)` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Evaluate `store.similarity_search('alpha', unknown=True)` for its documented ope
     with pytest.raises(ValueError, match="explicit ids"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='explicit ids')` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
+Enter resource context `pytest.raises(ValueError, match="explicit ids")` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 63
 
@@ -518,7 +518,7 @@ Evaluate `store.delete()` for its documented operation or side effect. Within `t
     with pytest.raises(ValueError, match="explicit FabricClient"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='explicit FabricClient')` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
+Enter resource context `pytest.raises(ValueError, match="explicit FabricClient")` and run its cleanup on exit. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Enter resource context `pytest.raises(ValueError, match='explicit FabricClient')
         LangChainStore.from_texts(["alpha"], TestEmbeddings())
 ```
 
-Evaluate `LangChainStore.from_texts(&#91;'alpha'&#93;, TestEmbeddings())` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
+Evaluate `LangChainStore.from_texts(&#91;"alpha"&#93;, TestEmbeddings())` for its documented operation or side effect. Within `test_langchain_rejects_unsupported_controls`.
 
 ### Line 66
 
@@ -582,7 +582,7 @@ Set `reference` from `str(uuid4())`. Within `test_llama_roundtrip_filters_and_re
     nodes = [
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
         TextNode(
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 74
 
@@ -598,7 +598,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             id_=str(uuid4()),
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             text=text,
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             metadata={"source": source},
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             embedding=vector,
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 78
 
@@ -630,7 +630,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 79
 
@@ -646,7 +646,7 @@ Close the multi-line expression for the surrounding statement. Within `test_llam
         for text, vector in [
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             ("alpha document", [1.0, 0.0, 0.0]),
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 82
 
@@ -662,7 +662,7 @@ Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source':
             ("beta document", [0.0, 1.0, 0.0]),
 ```
 
-Set `nodes` from `&#91;TextNode(id_=str(uuid4()), text=text, metadata={'source': source}, embedding=vector, relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)}) for text, vector in &#91;('alpha document', &#91;1.0, 0.0, 0.0&#93;), ('beta document', &#91;0.0, 1.0, 0.0&#93;)&#93;&#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `nodes` from `&#91;         TextNode(             id_=str(uuid4()),             text=text,             metadata={"source": source},             embedding=vector,             relationships={NodeRelationship.SOURCE: RelatedNodeInfo(node_id=reference)},         )         for text, vector in &#91;             ("alpha document", &#91;1.0, 0.0, 0.0&#93;),             ("beta document", &#91;0.0, 1.0, 0.0&#93;),         &#93;     &#93;`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 83
 
@@ -710,7 +710,7 @@ Require `store.add(nodes) == &#91;node.node_id for node in nodes&#93;`; a false 
     query = VectorStoreQuery(
 ```
 
-Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, similarity_top_k=2, filters=MetadataFilters(filters=&#91;MetadataFilter(key='source', value=source)&#93;))`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `query` from `VectorStoreQuery(         query_embedding=&#91;1.0, 0.0, 0.0&#93;,         similarity_top_k=2,         filters=MetadataFilters(filters=&#91;MetadataFilter(key="source", value=source)&#93;),     )`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, simi
         query_embedding=[1.0, 0.0, 0.0],
 ```
 
-Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, similarity_top_k=2, filters=MetadataFilters(filters=&#91;MetadataFilter(key='source', value=source)&#93;))`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `query` from `VectorStoreQuery(         query_embedding=&#91;1.0, 0.0, 0.0&#93;,         similarity_top_k=2,         filters=MetadataFilters(filters=&#91;MetadataFilter(key="source", value=source)&#93;),     )`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, simi
         similarity_top_k=2,
 ```
 
-Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, similarity_top_k=2, filters=MetadataFilters(filters=&#91;MetadataFilter(key='source', value=source)&#93;))`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `query` from `VectorStoreQuery(         query_embedding=&#91;1.0, 0.0, 0.0&#93;,         similarity_top_k=2,         filters=MetadataFilters(filters=&#91;MetadataFilter(key="source", value=source)&#93;),     )`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, simi
         filters=MetadataFilters(filters=[MetadataFilter(key="source", value=source)]),
 ```
 
-Set `query` from `VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, similarity_top_k=2, filters=MetadataFilters(filters=&#91;MetadataFilter(key='source', value=source)&#93;))`. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Set `query` from `VectorStoreQuery(         query_embedding=&#91;1.0, 0.0, 0.0&#93;,         similarity_top_k=2,         filters=MetadataFilters(filters=&#91;MetadataFilter(key="source", value=source)&#93;),     )`. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 92
 
@@ -774,7 +774,7 @@ Require `result.nodes is not None`; a false result fails this assertion. Within 
     assert result.nodes[0].get_content() == "alpha document"
 ```
 
-Require `result.nodes&#91;0&#93;.get_content() == 'alpha document'`; a false result fails this assertion. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Require `result.nodes&#91;0&#93;.get_content() == "alpha document"`; a false result fails this assertion. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 97
 
@@ -782,7 +782,7 @@ Require `result.nodes&#91;0&#93;.get_content() == 'alpha document'`; a false res
     assert result.nodes[0].metadata == {"source": source}
 ```
 
-Require `result.nodes&#91;0&#93;.metadata == {'source': source}`; a false result fails this assertion. Within `test_llama_roundtrip_filters_and_reference_delete`.
+Require `result.nodes&#91;0&#93;.metadata == {"source": source}`; a false result fails this assertion. Within `test_llama_roundtrip_filters_and_reference_delete`.
 
 ### Line 98
 
@@ -878,7 +878,7 @@ Set `store` from `LlamaStore(client)`. Within `test_llama_rejects_unimplemented_
     for query in [
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 110
 
@@ -886,7 +886,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
         VectorStoreQuery(),
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 111
 
@@ -894,7 +894,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
         VectorStoreQuery(query_embedding=[1.0, 0.0, 0.0], mode=VectorStoreQueryMode.HYBRID),
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 112
 
@@ -902,7 +902,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
         VectorStoreQuery(query_embedding=[1.0, 0.0, 0.0], doc_ids=["one"]),
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 113
 
@@ -910,7 +910,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
         VectorStoreQuery(
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 114
 
@@ -918,7 +918,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             query_embedding=[1.0, 0.0, 0.0],
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 115
 
@@ -926,7 +926,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             filters=MetadataFilters(
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 116
 
@@ -934,7 +934,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
                 filters=[MetadataFilter(key="kind", value="x")], condition=FilterCondition.OR
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 117
 
@@ -958,7 +958,7 @@ Close the multi-line expression for the surrounding statement. Within `test_llam
         VectorStoreQuery(
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 120
 
@@ -966,7 +966,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             query_embedding=[1.0, 0.0, 0.0],
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 121
 
@@ -974,7 +974,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             filters=MetadataFilters(filters=[MetadataFilter(key="kind", value=1)]),
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 122
 
@@ -990,7 +990,7 @@ Close the multi-line expression for the surrounding statement. Within `test_llam
         VectorStoreQuery(
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 124
 
@@ -998,7 +998,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             query_embedding=[1.0, 0.0, 0.0],
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 125
 
@@ -1006,7 +1006,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
             filters=MetadataFilters(
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 126
 
@@ -1014,7 +1014,7 @@ Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embed
                 filters=[MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)]
 ```
 
-Process each `query` from `&#91;VectorStoreQuery(), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;'one'&#93;), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x')&#93;, condition=FilterCondition.OR)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value=1)&#93;)), VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, filters=MetadataFilters(filters=&#91;MetadataFilter(key='kind', value='x', operator=FilterOperator.NE)&#93;))&#93;`. Within `test_llama_rejects_unimplemented_search_options`.
+Process each `query` from `&#91;         VectorStoreQuery(),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, mode=VectorStoreQueryMode.HYBRID),         VectorStoreQuery(query_embedding=&#91;1.0, 0.0, 0.0&#93;, doc_ids=&#91;"one"&#93;),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x")&#93;, condition=FilterCondition.OR             ),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(filters=&#91;MetadataFilter(key="kind", value=1)&#93;),         ),         VectorStoreQuery(             query_embedding=&#91;1.0, 0.0, 0.0&#93;,             filters=MetadataFilters(                 filters=&#91;MetadataFilter(key="kind", value="x", operator=FilterOperator.NE)&#93;             ),         ),     &#93;`. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 127
 
@@ -1062,7 +1062,7 @@ Evaluate `store.query(query)` for its documented operation or side effect. Withi
     with pytest.raises(ValueError, match="unsupported add"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='unsupported add')` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
+Enter resource context `pytest.raises(ValueError, match="unsupported add")` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 133
 
@@ -1078,7 +1078,7 @@ Evaluate `store.add(&#91;&#93;, unknown=True)` for its documented operation or s
     with pytest.raises(ValueError, match="unsupported delete"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='unsupported delete')` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
+Enter resource context `pytest.raises(ValueError, match="unsupported delete")` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 135
 
@@ -1086,7 +1086,7 @@ Enter resource context `pytest.raises(ValueError, match='unsupported delete')` a
         store.delete("one", unknown=True)
 ```
 
-Evaluate `store.delete('one', unknown=True)` for its documented operation or side effect. Within `test_llama_rejects_unimplemented_search_options`.
+Evaluate `store.delete("one", unknown=True)` for its documented operation or side effect. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 136
 
@@ -1094,7 +1094,7 @@ Evaluate `store.delete('one', unknown=True)` for its documented operation or sid
     with pytest.raises(ValueError, match="explicit node IDs"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='explicit node IDs')` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
+Enter resource context `pytest.raises(ValueError, match="explicit node IDs")` and run its cleanup on exit. Within `test_llama_rejects_unimplemented_search_options`.
 
 ### Line 137
 

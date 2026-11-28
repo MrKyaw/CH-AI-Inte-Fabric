@@ -110,7 +110,7 @@ Separate logical steps without changing execution.
 MODEL = "BAAI/bge-small-en-v1.5"
 ```
 
-Set `MODEL` from `'BAAI/bge-small-en-v1.5'`. At module initialization.
+Set `MODEL` from `"BAAI/bge-small-en-v1.5"`. At module initialization.
 
 ### Line 14
 
@@ -118,7 +118,7 @@ Set `MODEL` from `'BAAI/bge-small-en-v1.5'`. At module initialization.
 REVISION = "aa8f8b060edb00e03bfdd08813a2949946c8ba55"
 ```
 
-Set `REVISION` from `'aa8f8b060edb00e03bfdd08813a2949946c8ba55'`. At module initialization.
+Set `REVISION` from `"aa8f8b060edb00e03bfdd08813a2949946c8ba55"`. At module initialization.
 
 ### Line 15
 
@@ -126,7 +126,7 @@ Set `REVISION` from `'aa8f8b060edb00e03bfdd08813a2949946c8ba55'`. At module init
 MODEL_VERSION = f"{MODEL}@{REVISION}"
 ```
 
-Set `MODEL_VERSION` from `f'{MODEL}@{REVISION}'`. At module initialization.
+Set `MODEL_VERSION` from `f"{MODEL}@{REVISION}"`. At module initialization.
 
 ### Line 16
 
@@ -254,7 +254,7 @@ Handle `ImportError` failures in the bounded recovery path. Within `__init__`.
             raise FabricError("install the embeddings extra to use the local model") from None
 ```
 
-Stop this path with `FabricError('install the embeddings extra to use the local model')`; preserve the failure rather than reporting success. Within `__init__`.
+Stop this path with `FabricError("install the embeddings extra to use the local model")`; preserve the failure rather than reporting success. Within `__init__`.
 
 ### Line 32
 
@@ -270,7 +270,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             model_path = snapshot_download(
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 revision=REVISION,
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 token=False,
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 cache_dir=str(cache_dir),
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 local_files_only=offline,
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                 allow_patterns=[
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "model_optimized.onnx",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "config.json",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "tokenizer.json",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "special_tokens_map.json",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "tokenizer_config.json",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-
                     "vocab.txt",
 ```
 
-Set `model_path` from `snapshot_download(repo_id='qdrant/bge-small-en-v1.5-onnx-q', revision=REVISION, token=False, cache_dir=str(cache_dir), local_files_only=offline, allow_patterns=&#91;'model_optimized.onnx', 'config.json', 'tokenizer.json', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.txt'&#93;)`. Within `__init__`.
+Set `model_path` from `snapshot_download(                 repo_id="qdrant/bge-small-en-v1.5-onnx-q",                 revision=REVISION,                 token=False,                 cache_dir=str(cache_dir),                 local_files_only=offline,                 allow_patterns=&#91;                     "model_optimized.onnx",                     "config.json",                     "tokenizer.json",                     "special_tokens_map.json",                     "tokenizer_config.json",                     "vocab.txt",                 &#93;,             )`. Within `__init__`.
 
 ### Line 46
 
@@ -390,7 +390,7 @@ Close the multi-line expression for the surrounding statement. Within `__init__`
             self._model: TextEmbedding = TextEmbedding(
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, c
                 model_name=MODEL,
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, c
                 cache_dir=str(cache_dir),
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, c
                 threads=2,
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, c
                 local_files_only=True,
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 53
 
@@ -430,7 +430,7 @@ Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, c
                 specific_model_path=model_path,
 ```
 
-Declare `self._model` as `TextEmbedding` with `TextEmbedding(model_name=MODEL, cache_dir=str(cache_dir), threads=2, local_files_only=True, specific_model_path=model_path)`. Within `__init__`.
+Declare `self._model` as `TextEmbedding` with `TextEmbedding(                 model_name=MODEL,                 cache_dir=str(cache_dir),                 threads=2,                 local_files_only=True,                 specific_model_path=model_path,             )`. Within `__init__`.
 
 ### Line 54
 
@@ -454,7 +454,7 @@ Handle `Exception` failures in the bounded recovery path. Within `__init__`.
             raise FabricError(
 ```
 
-Stop this path with `FabricError('embedding model unavailable; download it once or verify the local cache')`; preserve the failure rather than reporting success. Within `__init__`.
+Stop this path with `FabricError(                 "embedding model unavailable; download it once or verify the local cache"             )`; preserve the failure rather than reporting success. Within `__init__`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Stop this path with `FabricError('embedding model unavailable; download it once 
                 "embedding model unavailable; download it once or verify the local cache"
 ```
 
-Stop this path with `FabricError('embedding model unavailable; download it once or verify the local cache')`; preserve the failure rather than reporting success. Within `__init__`.
+Stop this path with `FabricError(                 "embedding model unavailable; download it once or verify the local cache"             )`; preserve the failure rather than reporting success. Within `__init__`.
 
 ### Line 58
 
@@ -510,7 +510,7 @@ Return `&#91;&#93;` to the caller. Within `embed`.
         if any(not text.strip() or len(text) > 100_000 for text in texts):
 ```
 
-Select the branch using `any((not text.strip() or len(text) > 100000 for text in texts))`. Within `embed`.
+Select the branch using `any(not text.strip() or len(text) > 100_000 for text in texts)`. Within `embed`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Select the branch using `any((not text.strip() or len(text) > 100000 for text in
             raise ValueError("each embedding input must contain 1–100000 characters")
 ```
 
-Stop this path with `ValueError('each embedding input must contain 1–100000 characters')`; preserve the failure rather than reporting success. Within `embed`.
+Stop this path with `ValueError("each embedding input must contain 1–100000 characters")`; preserve the failure rather than reporting success. Within `embed`.
 
 ### Line 65
 
@@ -550,4 +550,4 @@ Handle `Exception` failures in the bounded recovery path. Within `embed`.
             raise FabricError("local embedding computation failed") from None
 ```
 
-Stop this path with `FabricError('local embedding computation failed')`; preserve the failure rather than reporting success. Within `embed`.
+Stop this path with `FabricError("local embedding computation failed")`; preserve the failure rather than reporting success. Within `embed`.

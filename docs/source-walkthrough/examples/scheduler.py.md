@@ -102,7 +102,7 @@ Set `parser` from `argparse.ArgumentParser(description=__doc__)`. Within `main`.
     parser.add_argument("--iterations", type=int, default=3)
 ```
 
-Evaluate `parser.add_argument('--iterations', type=int, default=3)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--iterations", type=int, default=3)` for its documented operation or side effect. Within `main`.
 
 ### Line 13
 
@@ -110,7 +110,7 @@ Evaluate `parser.add_argument('--iterations', type=int, default=3)` for its docu
     parser.add_argument("--interval", type=float, default=1)
 ```
 
-Evaluate `parser.add_argument('--interval', type=float, default=1)` for its documented operation or side effect. Within `main`.
+Evaluate `parser.add_argument("--interval", type=float, default=1)` for its documented operation or side effect. Within `main`.
 
 ### Line 14
 
@@ -134,7 +134,7 @@ Select the branch using `not 1 <= args.iterations <= 100 or not 0 <= args.interv
         parser.error("iterations must be 1–100 and interval 0–60 seconds")
 ```
 
-Evaluate `parser.error('iterations must be 1–100 and interval 0–60 seconds')` for its documented operation or side effect. Within `main`.
+Evaluate `parser.error("iterations must be 1–100 and interval 0–60 seconds")` for its documented operation or side effect. Within `main`.
 
 ### Line 17
 
@@ -166,7 +166,7 @@ Set `now` from `datetime.now(UTC)`. Within `main`.
             values = client.get_features_as_of(
 ```
 
-Set `values` from `client.get_features_as_of('example-entity', &#91;'temperature'&#93;, at=now, available_at=now)`. Within `main`.
+Set `values` from `client.get_features_as_of(                 "example-entity", &#91;"temperature"&#93;, at=now, available_at=now             )`. Within `main`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `values` from `client.get_features_as_of('example-entity', &#91;'temperature
                 "example-entity", ["temperature"], at=now, available_at=now
 ```
 
-Set `values` from `client.get_features_as_of('example-entity', &#91;'temperature'&#93;, at=now, available_at=now)`. Within `main`.
+Set `values` from `client.get_features_as_of(                 "example-entity", &#91;"temperature"&#93;, at=now, available_at=now             )`. Within `main`.
 
 ### Line 22
 
@@ -190,7 +190,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             print([value.model_dump(mode="json") for value in values])
 ```
 
-Evaluate `print(&#91;value.model_dump(mode='json') for value in values&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `print(&#91;value.model_dump(mode="json") for value in values&#93;)` for its documented operation or side effect. Within `main`.
 
 ### Line 24
 
@@ -230,7 +230,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 29
 

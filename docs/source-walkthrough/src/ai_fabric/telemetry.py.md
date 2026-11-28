@@ -86,7 +86,7 @@ Separate logical steps without changing execution.
 tracer = trace.get_tracer("ai_fabric")
 ```
 
-Set `tracer` from `trace.get_tracer('ai_fabric')`. At module initialization.
+Set `tracer` from `trace.get_tracer("ai_fabric")`. At module initialization.
 
 ### Line 11
 
@@ -94,7 +94,7 @@ Set `tracer` from `trace.get_tracer('ai_fabric')`. At module initialization.
 meter = metrics.get_meter("ai_fabric")
 ```
 
-Set `meter` from `metrics.get_meter('ai_fabric')`. At module initialization.
+Set `meter` from `metrics.get_meter("ai_fabric")`. At module initialization.
 
 ### Line 12
 
@@ -102,7 +102,7 @@ Set `meter` from `metrics.get_meter('ai_fabric')`. At module initialization.
 duration = meter.create_histogram("fabric.operation.duration", unit="s")
 ```
 
-Set `duration` from `meter.create_histogram('fabric.operation.duration', unit='s')`. At module initialization.
+Set `duration` from `meter.create_histogram("fabric.operation.duration", unit="s")`. At module initialization.
 
 ### Line 13
 
@@ -110,7 +110,7 @@ Set `duration` from `meter.create_histogram('fabric.operation.duration', unit='s
 failures = meter.create_counter("fabric.operation.failures")
 ```
 
-Set `failures` from `meter.create_counter('fabric.operation.failures')`. At module initialization.
+Set `failures` from `meter.create_counter("fabric.operation.failures")`. At module initialization.
 
 ### Line 14
 
@@ -118,7 +118,7 @@ Set `failures` from `meter.create_counter('fabric.operation.failures')`. At modu
 batch_rows = meter.create_histogram("fabric.insert.rows", unit="{row}")
 ```
 
-Set `batch_rows` from `meter.create_histogram('fabric.insert.rows', unit='{row}')`. At module initialization.
+Set `batch_rows` from `meter.create_histogram("fabric.insert.rows", unit="{row}")`. At module initialization.
 
 ### Line 15
 
@@ -166,7 +166,7 @@ Set `start` from `monotonic()`. Within `operation`.
     attributes = {"fabric.operation": name}
 ```
 
-Set `attributes` from `{'fabric.operation': name}`. Within `operation`.
+Set `attributes` from `{"fabric.operation": name}`. Within `operation`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `attributes` from `{'fabric.operation': name}`. Within `operation`.
     with tracer.start_as_current_span(
 ```
 
-Enter resource context `tracer.start_as_current_span(name, attributes=attributes, record_exception=False, set_status_on_exception=False)` and run its cleanup on exit. Within `operation`.
+Enter resource context `tracer.start_as_current_span(         name, attributes=attributes, record_exception=False, set_status_on_exception=False     )` and run its cleanup on exit. Within `operation`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Enter resource context `tracer.start_as_current_span(name, attributes=attributes
         name, attributes=attributes, record_exception=False, set_status_on_exception=False
 ```
 
-Enter resource context `tracer.start_as_current_span(name, attributes=attributes, record_exception=False, set_status_on_exception=False)` and run its cleanup on exit. Within `operation`.
+Enter resource context `tracer.start_as_current_span(         name, attributes=attributes, record_exception=False, set_status_on_exception=False     )` and run its cleanup on exit. Within `operation`.
 
 ### Line 23
 
@@ -206,7 +206,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             yield
 ```
 
-Evaluate `(yield)` for its documented operation or side effect. Within `operation`.
+Evaluate `yield` for its documented operation or side effect. Within `operation`.
 
 ### Line 26
 
@@ -374,7 +374,7 @@ Separate logical steps without changing execution.
     resource = Resource.create({"service.name": "ai-integration-fabric"})
 ```
 
-Set `resource` from `Resource.create({'service.name': 'ai-integration-fabric'})`. Within `configure_telemetry`.
+Set `resource` from `Resource.create({"service.name": "ai-integration-fabric"})`. Within `configure_telemetry`.
 
 ### Line 47
 
@@ -390,7 +390,7 @@ Set `provider` from `TracerProvider(resource=resource)`. Within `configure_telem
     provider.add_span_processor(
 ```
 
-Evaluate `provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter(endpoint=endpoint.rstrip('/') + '/v1/traces', timeout=5)))` for its documented operation or side effect. Within `configure_telemetry`.
+Evaluate `provider.add_span_processor(         BatchSpanProcessor(             OTLPSpanExporter(endpoint=endpoint.rstrip("/") + "/v1/traces", timeout=5)         )     )` for its documented operation or side effect. Within `configure_telemetry`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Evaluate `provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter(endpoi
         BatchSpanProcessor(
 ```
 
-Evaluate `provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter(endpoint=endpoint.rstrip('/') + '/v1/traces', timeout=5)))` for its documented operation or side effect. Within `configure_telemetry`.
+Evaluate `provider.add_span_processor(         BatchSpanProcessor(             OTLPSpanExporter(endpoint=endpoint.rstrip("/") + "/v1/traces", timeout=5)         )     )` for its documented operation or side effect. Within `configure_telemetry`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Evaluate `provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter(endpoi
             OTLPSpanExporter(endpoint=endpoint.rstrip("/") + "/v1/traces", timeout=5)
 ```
 
-Evaluate `provider.add_span_processor(BatchSpanProcessor(OTLPSpanExporter(endpoint=endpoint.rstrip('/') + '/v1/traces', timeout=5)))` for its documented operation or side effect. Within `configure_telemetry`.
+Evaluate `provider.add_span_processor(         BatchSpanProcessor(             OTLPSpanExporter(endpoint=endpoint.rstrip("/") + "/v1/traces", timeout=5)         )     )` for its documented operation or side effect. Within `configure_telemetry`.
 
 ### Line 51
 
@@ -430,7 +430,7 @@ Close the multi-line expression for the surrounding statement. Within `configure
     reader = PeriodicExportingMetricReader(
 ```
 
-Set `reader` from `PeriodicExportingMetricReader(OTLPMetricExporter(endpoint=endpoint.rstrip('/') + '/v1/metrics', timeout=5), export_interval_millis=5000)`. Within `configure_telemetry`.
+Set `reader` from `PeriodicExportingMetricReader(         OTLPMetricExporter(endpoint=endpoint.rstrip("/") + "/v1/metrics", timeout=5),         export_interval_millis=5000,     )`. Within `configure_telemetry`.
 
 ### Line 54
 
@@ -438,7 +438,7 @@ Set `reader` from `PeriodicExportingMetricReader(OTLPMetricExporter(endpoint=end
         OTLPMetricExporter(endpoint=endpoint.rstrip("/") + "/v1/metrics", timeout=5),
 ```
 
-Set `reader` from `PeriodicExportingMetricReader(OTLPMetricExporter(endpoint=endpoint.rstrip('/') + '/v1/metrics', timeout=5), export_interval_millis=5000)`. Within `configure_telemetry`.
+Set `reader` from `PeriodicExportingMetricReader(         OTLPMetricExporter(endpoint=endpoint.rstrip("/") + "/v1/metrics", timeout=5),         export_interval_millis=5000,     )`. Within `configure_telemetry`.
 
 ### Line 55
 
@@ -446,7 +446,7 @@ Set `reader` from `PeriodicExportingMetricReader(OTLPMetricExporter(endpoint=end
         export_interval_millis=5000,
 ```
 
-Set `reader` from `PeriodicExportingMetricReader(OTLPMetricExporter(endpoint=endpoint.rstrip('/') + '/v1/metrics', timeout=5), export_interval_millis=5000)`. Within `configure_telemetry`.
+Set `reader` from `PeriodicExportingMetricReader(         OTLPMetricExporter(endpoint=endpoint.rstrip("/") + "/v1/metrics", timeout=5),         export_interval_millis=5000,     )`. Within `configure_telemetry`.
 
 ### Line 56
 

@@ -286,7 +286,7 @@ Select the branch using `kwargs`. Within `add_texts`.
             raise ValueError("unsupported add_texts arguments")
 ```
 
-Stop this path with `ValueError('unsupported add_texts arguments')`; preserve the failure rather than reporting success. Within `add_texts`.
+Stop this path with `ValueError("unsupported add_texts arguments")`; preserve the failure rather than reporting success. Within `add_texts`.
 
 ### Line 36
 
@@ -326,7 +326,7 @@ Select the branch using `len(identifiers) != len(materialized) or len(metadata) 
             raise ValueError("texts, ids, and metadata must have matching lengths")
 ```
 
-Stop this path with `ValueError('texts, ids, and metadata must have matching lengths')`; preserve the failure rather than reporting success. Within `add_texts`.
+Stop this path with `ValueError("texts, ids, and metadata must have matching lengths")`; preserve the failure rather than reporting success. Within `add_texts`.
 
 ### Line 41
 
@@ -358,7 +358,7 @@ Set `vectors` from `self._embedding.embed_documents(materialized)`. Within `add_
         documents = [
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
             Document(
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 tenant_id=self._client.config.tenant_id,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 document_id=doc_id,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 text=text,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 embedding=vector,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 model_version=self._client.config.model_version,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 metadata=meta,
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 52
 
@@ -430,7 +430,7 @@ Close the multi-line expression for the surrounding statement. Within `add_texts
             for doc_id, text, vector, meta in zip(
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 54
 
@@ -438,7 +438,7 @@ Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, doc
                 identifiers, materialized, vectors, metadata, strict=True
 ```
 
-Set `documents` from `&#91;Document(tenant_id=self._client.config.tenant_id, document_id=doc_id, text=text, embedding=vector, model_version=self._client.config.model_version, metadata=meta) for doc_id, text, vector, meta in zip(identifiers, materialized, vectors, metadata, strict=True)&#93;`. Within `add_texts`.
+Set `documents` from `&#91;             Document(                 tenant_id=self._client.config.tenant_id,                 document_id=doc_id,                 text=text,                 embedding=vector,                 model_version=self._client.config.model_version,                 metadata=meta,             )             for doc_id, text, vector, meta in zip(                 identifiers, materialized, vectors, metadata, strict=True             )         &#93;`. Within `add_texts`.
 
 ### Line 55
 
@@ -534,7 +534,7 @@ Close the multi-line expression for the surrounding statement. Within `similarit
         filters = kwargs.pop("filter", None)
 ```
 
-Set `filters` from `kwargs.pop('filter', None)`. Within `similarity_search_with_score`.
+Set `filters` from `kwargs.pop("filter", None)`. Within `similarity_search_with_score`.
 
 ### Line 67
 
@@ -550,7 +550,7 @@ Select the branch using `kwargs`. Within `similarity_search_with_score`.
             raise ValueError("unsupported similarity_search arguments")
 ```
 
-Stop this path with `ValueError('unsupported similarity_search arguments')`; preserve the failure rather than reporting success. Within `similarity_search_with_score`.
+Stop this path with `ValueError("unsupported similarity_search arguments")`; preserve the failure rather than reporting success. Within `similarity_search_with_score`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Stop this path with `ValueError('unsupported similarity_search arguments')`; pre
         if filters is not None and (
 ```
 
-Select the branch using `filters is not None and (not isinstance(filters, dict) or not all((isinstance(key, str) and isinstance(value, str) for key, value in filters.items())))`. Within `similarity_search_with_score`.
+Select the branch using `filters is not None and (             not isinstance(filters, dict)             or not all(                 isinstance(key, str) and isinstance(value, str) for key, value in filters.items()             )         )`. Within `similarity_search_with_score`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Select the branch using `filters is not None and (not isinstance(filters, dict) 
             not isinstance(filters, dict)
 ```
 
-Select the branch using `filters is not None and (not isinstance(filters, dict) or not all((isinstance(key, str) and isinstance(value, str) for key, value in filters.items())))`. Within `similarity_search_with_score`.
+Select the branch using `filters is not None and (             not isinstance(filters, dict)             or not all(                 isinstance(key, str) and isinstance(value, str) for key, value in filters.items()             )         )`. Within `similarity_search_with_score`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Select the branch using `filters is not None and (not isinstance(filters, dict) 
             or not all(
 ```
 
-Select the branch using `filters is not None and (not isinstance(filters, dict) or not all((isinstance(key, str) and isinstance(value, str) for key, value in filters.items())))`. Within `similarity_search_with_score`.
+Select the branch using `filters is not None and (             not isinstance(filters, dict)             or not all(                 isinstance(key, str) and isinstance(value, str) for key, value in filters.items()             )         )`. Within `similarity_search_with_score`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Select the branch using `filters is not None and (not isinstance(filters, dict) 
                 isinstance(key, str) and isinstance(value, str) for key, value in filters.items()
 ```
 
-Select the branch using `filters is not None and (not isinstance(filters, dict) or not all((isinstance(key, str) and isinstance(value, str) for key, value in filters.items())))`. Within `similarity_search_with_score`.
+Select the branch using `filters is not None and (             not isinstance(filters, dict)             or not all(                 isinstance(key, str) and isinstance(value, str) for key, value in filters.items()             )         )`. Within `similarity_search_with_score`.
 
 ### Line 73
 
@@ -606,7 +606,7 @@ Close the multi-line expression for the surrounding statement. Within `similarit
             raise ValueError("filter must map string metadata keys to string values")
 ```
 
-Stop this path with `ValueError('filter must map string metadata keys to string values')`; preserve the failure rather than reporting success. Within `similarity_search_with_score`.
+Stop this path with `ValueError("filter must map string metadata keys to string values")`; preserve the failure rather than reporting success. Within `similarity_search_with_score`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Stop this path with `ValueError('filter must map string metadata keys to string 
         hits = self._client.search_vectors(
 ```
 
-Set `hits` from `self._client.search_vectors(self._embedding.embed_query(query), k=k, metadata=filters)`. Within `similarity_search_with_score`.
+Set `hits` from `self._client.search_vectors(             self._embedding.embed_query(query), k=k, metadata=filters         )`. Within `similarity_search_with_score`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Set `hits` from `self._client.search_vectors(self._embedding.embed_query(query),
             self._embedding.embed_query(query), k=k, metadata=filters
 ```
 
-Set `hits` from `self._client.search_vectors(self._embedding.embed_query(query), k=k, metadata=filters)`. Within `similarity_search_with_score`.
+Set `hits` from `self._client.search_vectors(             self._embedding.embed_query(query), k=k, metadata=filters         )`. Within `similarity_search_with_score`.
 
 ### Line 78
 
@@ -638,7 +638,7 @@ Close the multi-line expression for the surrounding statement. Within `similarit
         return [
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 80
 
@@ -646,7 +646,7 @@ Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.do
             (
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.do
                 LangChainDocument(
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 82
 
@@ -662,7 +662,7 @@ Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.do
                     id=hit.document.document_id,
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.do
                     page_content=hit.document.text,
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.do
                     metadata=dict(hit.document.metadata),
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 85
 
@@ -694,7 +694,7 @@ Close the multi-line expression for the surrounding statement. Within `similarit
                 hit.score,
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 87
 
@@ -710,7 +710,7 @@ Close the multi-line expression for the surrounding statement. Within `similarit
             for hit in hits
 ```
 
-Return `&#91;(LangChainDocument(id=hit.document.document_id, page_content=hit.document.text, metadata=dict(hit.document.metadata)), hit.score) for hit in hits&#93;` to the caller. Within `similarity_search_with_score`.
+Return `&#91;             (                 LangChainDocument(                     id=hit.document.document_id,                     page_content=hit.document.text,                     metadata=dict(hit.document.metadata),                 ),                 hit.score,             )             for hit in hits         &#93;` to the caller. Within `similarity_search_with_score`.
 
 ### Line 89
 
@@ -750,7 +750,7 @@ Select the branch using `ids is None or kwargs`. Within `delete`.
             raise ValueError("delete requires explicit ids and no additional arguments")
 ```
 
-Stop this path with `ValueError('delete requires explicit ids and no additional arguments')`; preserve the failure rather than reporting success. Within `delete`.
+Stop this path with `ValueError("delete requires explicit ids and no additional arguments")`; preserve the failure rather than reporting success. Within `delete`.
 
 ### Line 94
 
@@ -846,7 +846,7 @@ Close the multi-line expression for the surrounding statement. Within `from_text
         client = kwargs.pop("client", None)
 ```
 
-Set `client` from `kwargs.pop('client', None)`. Within `from_texts`.
+Set `client` from `kwargs.pop("client", None)`. Within `from_texts`.
 
 ### Line 106
 
@@ -862,7 +862,7 @@ Select the branch using `not isinstance(client, FabricClient)`. Within `from_tex
             raise ValueError("from_texts requires an explicit FabricClient")
 ```
 
-Stop this path with `ValueError('from_texts requires an explicit FabricClient')`; preserve the failure rather than reporting success. Within `from_texts`.
+Stop this path with `ValueError("from_texts requires an explicit FabricClient")`; preserve the failure rather than reporting success. Within `from_texts`.
 
 ### Line 108
 

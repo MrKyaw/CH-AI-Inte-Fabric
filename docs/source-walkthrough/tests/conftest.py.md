@@ -118,7 +118,7 @@ Define `pytest_collection_modifyitems(items: list&#91;pytest.Item&#93;)` with re
     if os.environ.get("FABRIC_INTEGRATION") != "1":
 ```
 
-Select the branch using `os.environ.get('FABRIC_INTEGRATION') != '1'`. Within `pytest_collection_modifyitems`.
+Select the branch using `os.environ.get("FABRIC_INTEGRATION") != "1"`. Within `pytest_collection_modifyitems`.
 
 ### Line 15
 
@@ -134,7 +134,7 @@ Process each `item` from `items`. Within `pytest_collection_modifyitems`.
             if "integration" in item.keywords:
 ```
 
-Select the branch using `'integration' in item.keywords`. Within `pytest_collection_modifyitems`.
+Select the branch using `"integration" in item.keywords`. Within `pytest_collection_modifyitems`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Select the branch using `'integration' in item.keywords`. Within `pytest_collect
                 item.add_marker(
 ```
 
-Evaluate `item.add_marker(pytest.mark.skip(reason='set FABRIC_INTEGRATION=1 for real database'))` for its documented operation or side effect. Within `pytest_collection_modifyitems`.
+Evaluate `item.add_marker(                     pytest.mark.skip(reason="set FABRIC_INTEGRATION=1 for real database")                 )` for its documented operation or side effect. Within `pytest_collection_modifyitems`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Evaluate `item.add_marker(pytest.mark.skip(reason='set FABRIC_INTEGRATION=1 for 
                     pytest.mark.skip(reason="set FABRIC_INTEGRATION=1 for real database")
 ```
 
-Evaluate `item.add_marker(pytest.mark.skip(reason='set FABRIC_INTEGRATION=1 for real database'))` for its documented operation or side effect. Within `pytest_collection_modifyitems`.
+Evaluate `item.add_marker(                     pytest.mark.skip(reason="set FABRIC_INTEGRATION=1 for real database")                 )` for its documented operation or side effect. Within `pytest_collection_modifyitems`.
 
 ### Line 19
 
@@ -198,7 +198,7 @@ Define `client()` with return type `Iterator&#91;FabricClient&#93;`.
     if os.environ.get("FABRIC_INTEGRATION") != "1":
 ```
 
-Select the branch using `os.environ.get('FABRIC_INTEGRATION') != '1'`. Within `client`.
+Select the branch using `os.environ.get("FABRIC_INTEGRATION") != "1"`. Within `client`.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Select the branch using `os.environ.get('FABRIC_INTEGRATION') != '1'`. Within `c
         pytest.skip("set FABRIC_INTEGRATION=1 for real database")
 ```
 
-Evaluate `pytest.skip('set FABRIC_INTEGRATION=1 for real database')` for its documented operation or side effect. Within `client`.
+Evaluate `pytest.skip("set FABRIC_INTEGRATION=1 for real database")` for its documented operation or side effect. Within `client`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Evaluate `pytest.skip('set FABRIC_INTEGRATION=1 for real database')` for its doc
     base = FabricConfig.from_env().model_copy(
 ```
 
-Set `base` from `FabricConfig.from_env().model_copy(update={'database': 'default', 'dimensions': 3, 'model_version': 'test', 'batch_size': 2})`. Within `client`.
+Set `base` from `FabricConfig.from_env().model_copy(         update={"database": "default", "dimensions": 3, "model_version": "test", "batch_size": 2}     )`. Within `client`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Set `base` from `FabricConfig.from_env().model_copy(update={'database': 'default
         update={"database": "default", "dimensions": 3, "model_version": "test", "batch_size": 2}
 ```
 
-Set `base` from `FabricConfig.from_env().model_copy(update={'database': 'default', 'dimensions': 3, 'model_version': 'test', 'batch_size': 2})`. Within `client`.
+Set `base` from `FabricConfig.from_env().model_copy(         update={"database": "default", "dimensions": 3, "model_version": "test", "batch_size": 2}     )`. Within `client`.
 
 ### Line 28
 
@@ -238,7 +238,7 @@ Close the multi-line expression for the surrounding statement. Within `client`.
     database = "test_" + uuid4().hex
 ```
 
-Set `database` from `'test_' + uuid4().hex`. Within `client`.
+Set `database` from `"test_" + uuid4().hex`. Within `client`.
 
 ### Line 30
 
@@ -278,7 +278,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             with FabricClient(base.model_copy(update={"database": database})) as scoped:
 ```
 
-Enter resource context `FabricClient(base.model_copy(update={'database': database}))` and run its cleanup on exit. Within `client`.
+Enter resource context `FabricClient(base.model_copy(update={"database": database}))` and run its cleanup on exit. Within `client`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Enter resource context `FabricClient(base.model_copy(update={'database': databas
                 yield scoped
 ```
 
-Evaluate `(yield scoped)` for its documented operation or side effect. Within `client`.
+Evaluate `yield scoped` for its documented operation or side effect. Within `client`.
 
 ### Line 36
 
@@ -302,7 +302,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             admin.command(f"DROP DATABASE {database} SYNC")
 ```
 
-Evaluate `admin.command(f'DROP DATABASE {database} SYNC')` for its documented operation or side effect. Within `client`.
+Evaluate `admin.command(f"DROP DATABASE {database} SYNC")` for its documented operation or side effect. Within `client`.
 
 ### Line 38
 

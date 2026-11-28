@@ -222,7 +222,7 @@ Handle `ImportError` failures in the bounded recovery path. Within `publish_docu
         raise FabricError("install the streaming extra to publish Kafka documents") from None
 ```
 
-Stop this path with `FabricError('install the streaming extra to publish Kafka documents')`; preserve the failure rather than reporting success. Within `publish_documents`.
+Stop this path with `FabricError("install the streaming extra to publish Kafka documents")`; preserve the failure rather than reporting success. Within `publish_documents`.
 
 ### Line 28
 
@@ -238,7 +238,7 @@ Separate logical steps without changing execution.
     if not 0 < timeout <= 300 or len(documents) > 10_000:
 ```
 
-Select the branch using `not 0 < timeout <= 300 or len(documents) > 10000`. Within `publish_documents`.
+Select the branch using `not 0 < timeout <= 300 or len(documents) > 10_000`. Within `publish_documents`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Select the branch using `not 0 < timeout <= 300 or len(documents) > 10000`. With
         raise ValueError("timeout must be in (0,300] and publish batch at most 10000 documents")
 ```
 
-Stop this path with `ValueError('timeout must be in (0,300&#93; and publish batch at most 10000 documents')`; preserve the failure rather than reporting success. Within `publish_documents`.
+Stop this path with `ValueError("timeout must be in (0,300&#93; and publish batch at most 10000 documents")`; preserve the failure rather than reporting success. Within `publish_documents`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Stop this path with `ValueError('timeout must be in (0,300&#93; and publish batc
     producer = Producer(
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.i
         {
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.i
             "bootstrap.servers": bootstrap_servers,
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.i
             "enable.idempotence": True,
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.i
             "message.timeout.ms": int(timeout * 1000),
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.i
             "queue.buffering.max.messages": 10_000,
 ```
 
-Set `producer` from `Producer({'bootstrap.servers': bootstrap_servers, 'enable.idempotence': True, 'message.timeout.ms': int(timeout * 1000), 'queue.buffering.max.messages': 10000})`. Within `publish_documents`.
+Set `producer` from `Producer(         {             "bootstrap.servers": bootstrap_servers,             "enable.idempotence": True,             "message.timeout.ms": int(timeout * 1000),             "queue.buffering.max.messages": 10_000,         }     )`. Within `publish_documents`.
 
 ### Line 37
 
@@ -382,7 +382,7 @@ Process each `document` from `documents`. Within `publish_documents`.
             key = f"{document.tenant_id}:{document.document_id}:{document.chunk_id}"
 ```
 
-Set `key` from `f'{document.tenant_id}:{document.document_id}:{document.chunk_id}'`. Within `publish_documents`.
+Set `key` from `f"{document.tenant_id}:{document.document_id}:{document.chunk_id}"`. Within `publish_documents`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `key` from `f'{document.tenant_id}:{document.document_id}:{document.chunk_id
             producer.produce(
 ```
 
-Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_json().encode(), on_delivery=delivered)` for its documented operation or side effect. Within `publish_documents`.
+Evaluate `producer.produce(                 topic,                 key=key.encode(),                 value=document.model_dump_json().encode(),                 on_delivery=delivered,             )` for its documented operation or side effect. Within `publish_documents`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_js
                 topic,
 ```
 
-Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_json().encode(), on_delivery=delivered)` for its documented operation or side effect. Within `publish_documents`.
+Evaluate `producer.produce(                 topic,                 key=key.encode(),                 value=document.model_dump_json().encode(),                 on_delivery=delivered,             )` for its documented operation or side effect. Within `publish_documents`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_js
                 key=key.encode(),
 ```
 
-Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_json().encode(), on_delivery=delivered)` for its documented operation or side effect. Within `publish_documents`.
+Evaluate `producer.produce(                 topic,                 key=key.encode(),                 value=document.model_dump_json().encode(),                 on_delivery=delivered,             )` for its documented operation or side effect. Within `publish_documents`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_js
                 value=document.model_dump_json().encode(),
 ```
 
-Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_json().encode(), on_delivery=delivered)` for its documented operation or side effect. Within `publish_documents`.
+Evaluate `producer.produce(                 topic,                 key=key.encode(),                 value=document.model_dump_json().encode(),                 on_delivery=delivered,             )` for its documented operation or side effect. Within `publish_documents`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_js
                 on_delivery=delivered,
 ```
 
-Evaluate `producer.produce(topic, key=key.encode(), value=document.model_dump_json().encode(), on_delivery=delivered)` for its documented operation or side effect. Within `publish_documents`.
+Evaluate `producer.produce(                 topic,                 key=key.encode(),                 value=document.model_dump_json().encode(),                 on_delivery=delivered,             )` for its documented operation or side effect. Within `publish_documents`.
 
 ### Line 53
 
@@ -462,7 +462,7 @@ Handle `Exception` failures in the bounded recovery path. Within `publish_docume
         raise FabricError("Kafka publish failed; delivery may be incomplete") from None
 ```
 
-Stop this path with `FabricError('Kafka publish failed; delivery may be incomplete')`; preserve the failure rather than reporting success. Within `publish_documents`.
+Stop this path with `FabricError("Kafka publish failed; delivery may be incomplete")`; preserve the failure rather than reporting success. Within `publish_documents`.
 
 ### Line 58
 
@@ -478,7 +478,7 @@ Select the branch using `remaining or errors`. Within `publish_documents`.
         raise FabricError("Kafka publish acknowledgement incomplete; outcome may be ambiguous")
 ```
 
-Stop this path with `FabricError('Kafka publish acknowledgement incomplete; outcome may be ambiguous')`; preserve the failure rather than reporting success. Within `publish_documents`.
+Stop this path with `FabricError("Kafka publish acknowledgement incomplete; outcome may be ambiguous")`; preserve the failure rather than reporting success. Within `publish_documents`.
 
 ### Line 60
 
@@ -646,7 +646,7 @@ Handle `ImportError` failures in the bounded recovery path. Within `replay_docum
         raise FabricError("install the streaming extra to replay Kafka documents") from None
 ```
 
-Stop this path with `FabricError('install the streaming extra to replay Kafka documents')`; preserve the failure rather than reporting success. Within `replay_documents`.
+Stop this path with `FabricError("install the streaming extra to replay Kafka documents")`; preserve the failure rather than reporting success. Within `replay_documents`.
 
 ### Line 81
 
@@ -662,7 +662,7 @@ Separate logical steps without changing execution.
     if not 1 <= max_messages <= 10_000 or not 0 < timeout <= 300:
 ```
 
-Select the branch using `not 1 <= max_messages <= 10000 or not 0 < timeout <= 300`. Within `replay_documents`.
+Select the branch using `not 1 <= max_messages <= 10_000 or not 0 < timeout <= 300`. Within `replay_documents`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Select the branch using `not 1 <= max_messages <= 10000 or not 0 < timeout <= 30
         raise ValueError("max_messages must be 1–10000 and timeout in (0,300]")
 ```
 
-Stop this path with `ValueError('max_messages must be 1–10000 and timeout in (0,300&#93;')`; preserve the failure rather than reporting success. Within `replay_documents`.
+Stop this path with `ValueError("max_messages must be 1–10000 and timeout in (0,300&#93;")`; preserve the failure rather than reporting success. Within `replay_documents`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Stop this path with `ValueError('max_messages must be 1–10000 and timeout in (
     consumer = Consumer(
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
         {
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "bootstrap.servers": bootstrap_servers,
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "group.id": group_id,
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "auto.offset.reset": "earliest",
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "enable.auto.commit": False,
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "enable.auto.offset.store": False,
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id
             "socket.timeout.ms": max(1000, int(timeout * 1000)),
 ```
 
-Set `consumer` from `Consumer({'bootstrap.servers': bootstrap_servers, 'group.id': group_id, 'auto.offset.reset': 'earliest', 'enable.auto.commit': False, 'enable.auto.offset.store': False, 'socket.timeout.ms': max(1000, int(timeout * 1000))})`. Within `replay_documents`.
+Set `consumer` from `Consumer(         {             "bootstrap.servers": bootstrap_servers,             "group.id": group_id,             "auto.offset.reset": "earliest",             "enable.auto.commit": False,             "enable.auto.offset.store": False,             "socket.timeout.ms": max(1000, int(timeout * 1000)),         }     )`. Within `replay_documents`.
 
 ### Line 92
 
@@ -830,7 +830,7 @@ Select the branch using `message.error() is not None`. Within `replay_documents`
                 raise FabricError("Kafka consumer returned a broker error")
 ```
 
-Stop this path with `FabricError('Kafka consumer returned a broker error')`; preserve the failure rather than reporting success. Within `replay_documents`.
+Stop this path with `FabricError("Kafka consumer returned a broker error")`; preserve the failure rather than reporting success. Within `replay_documents`.
 
 ### Line 104
 
@@ -854,7 +854,7 @@ Select the branch using `payload is None`. Within `replay_documents`.
                 raise FabricError("Kafka tombstones are not document insertions")
 ```
 
-Stop this path with `FabricError('Kafka tombstones are not document insertions')`; preserve the failure rather than reporting success. Within `replay_documents`.
+Stop this path with `FabricError("Kafka tombstones are not document insertions")`; preserve the failure rather than reporting success. Within `replay_documents`.
 
 ### Line 107
 
@@ -886,7 +886,7 @@ Handle `(ValueError, TypeError)` failures in the bounded recovery path. Within `
                 raise FabricError("Kafka record does not match the document schema") from None
 ```
 
-Stop this path with `FabricError('Kafka record does not match the document schema')`; preserve the failure rather than reporting success. Within `replay_documents`.
+Stop this path with `FabricError("Kafka record does not match the document schema")`; preserve the failure rather than reporting success. Within `replay_documents`.
 
 ### Line 111
 

@@ -286,7 +286,7 @@ Set `driver` from `Mock()`. Within `transport`.
     driver.query.return_value = SimpleNamespace(column_names=["answer"], result_rows=[[42]])
 ```
 
-Set `driver.query.return_value` from `SimpleNamespace(column_names=&#91;'answer'&#93;, result_rows=&#91;&#91;42&#93;&#93;)`. Within `transport`.
+Set `driver.query.return_value` from `SimpleNamespace(column_names=&#91;"answer"&#93;, result_rows=&#91;&#91;42&#93;&#93;)`. Within `transport`.
 
 ### Line 36
 
@@ -334,7 +334,7 @@ Define `fake(transport: Mock)` with return type `FabricClient`.
     return FabricClient(
 ```
 
-Return `FabricClient(FabricConfig(dimensions=3, model_version='test', batch_size=2), transport=transport)` to the caller. Within `fake`.
+Return `FabricClient(         FabricConfig(dimensions=3, model_version="test", batch_size=2), transport=transport     )` to the caller. Within `fake`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Return `FabricClient(FabricConfig(dimensions=3, model_version='test', batch_size
         FabricConfig(dimensions=3, model_version="test", batch_size=2), transport=transport
 ```
 
-Return `FabricClient(FabricConfig(dimensions=3, model_version='test', batch_size=2), transport=transport)` to the caller. Within `fake`.
+Return `FabricClient(         FabricConfig(dimensions=3, model_version="test", batch_size=2), transport=transport     )` to the caller. Within `fake`.
 
 ### Line 43
 
@@ -382,7 +382,7 @@ Define `document(**updates: object)` with return type `Document`.
     values = {
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic
         "tenant_id": "demo",
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic
         "document_id": "d1",
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic
         "text": "Synthetic sample",
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic
         "embedding": [1, 0, 0],
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic
         "model_version": "test",
 ```
 
-Set `values` from `{'tenant_id': 'demo', 'document_id': 'd1', 'text': 'Synthetic sample', 'embedding': &#91;1, 0, 0&#93;, 'model_version': 'test'}`. Within `document`.
+Set `values` from `{         "tenant_id": "demo",         "document_id": "d1",         "text": "Synthetic sample",         "embedding": &#91;1, 0, 0&#93;,         "model_version": "test",     }`. Within `document`.
 
 ### Line 53
 
@@ -470,7 +470,7 @@ Define `test_config_bounds_tls_redaction_and_environment(monkeypatch: pytest.Mon
     secret = "synthetic-test-only-password"
 ```
 
-Set `secret` from `'synthetic-test-only-password'`. Within `test_config_bounds_tls_redaction_and_environment`.
+Set `secret` from `"synthetic-test-only-password"`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 59
 
@@ -502,7 +502,7 @@ Require `secret not in config.model_dump_json()`; a false result fails this asse
     for values in (
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 63
 
@@ -510,7 +510,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"database": "db;DROP TABLE data"},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"max_concurrency": 0},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"queue_capacity": 0},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"batch_size": 0},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"dimensions": 0},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurren
         {"host": "external.example", "secure": False},
 ```
 
-Process each `values` from `({'database': 'db;DROP TABLE data'}, {'max_concurrency': 0}, {'queue_capacity': 0}, {'batch_size': 0}, {'dimensions': 0}, {'host': 'external.example', 'secure': False})`. Within `test_config_bounds_tls_redaction_and_environment`.
+Process each `values` from `(         {"database": "db;DROP TABLE data"},         {"max_concurrency": 0},         {"queue_capacity": 0},         {"batch_size": 0},         {"dimensions": 0},         {"host": "external.example", "secure": False},     )`. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 69
 
@@ -582,7 +582,7 @@ Evaluate `FabricConfig.model_validate(values)` for its documented operation or s
     assert FabricConfig(host="external.example", secure=True).secure
 ```
 
-Require `FabricConfig(host='external.example', secure=True).secure`; a false result fails this assertion. Within `test_config_bounds_tls_redaction_and_environment`.
+Require `FabricConfig(host="external.example", secure=True).secure`; a false result fails this assertion. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Require `FabricConfig(host='external.example', secure=True).secure`; a false res
     monkeypatch.setenv("FABRIC_DIMENSIONS", "3")
 ```
 
-Evaluate `monkeypatch.setenv('FABRIC_DIMENSIONS', '3')` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
+Evaluate `monkeypatch.setenv("FABRIC_DIMENSIONS", "3")` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 74
 
@@ -598,7 +598,7 @@ Evaluate `monkeypatch.setenv('FABRIC_DIMENSIONS', '3')` for its documented opera
     monkeypatch.setenv("FABRIC_SECURE", "true")
 ```
 
-Evaluate `monkeypatch.setenv('FABRIC_SECURE', 'true')` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
+Evaluate `monkeypatch.setenv("FABRIC_SECURE", "true")` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 75
 
@@ -622,7 +622,7 @@ Require `FabricConfig.from_env().secure`; a false result fails this assertion. W
     assert identifier("safe_123") == "safe_123"
 ```
 
-Require `identifier('safe_123') == 'safe_123'`; a false result fails this assertion. Within `test_config_bounds_tls_redaction_and_environment`.
+Require `identifier("safe_123") == "safe_123"`; a false result fails this assertion. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 78
 
@@ -638,7 +638,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         identifier("a.b")
 ```
 
-Evaluate `identifier('a.b')` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
+Evaluate `identifier("a.b")` for its documented operation or side effect. Within `test_config_bounds_tls_redaction_and_environment`.
 
 ### Line 80
 
@@ -678,7 +678,7 @@ Enter resource context `fake` and run its cleanup on exit. Within `test_query_pa
         result = scoped.query("SELECT {value:UInt64}", {"value": 42})
 ```
 
-Set `result` from `scoped.query('SELECT {value:UInt64}', {'value': 42})`. Within `test_query_parameters_and_close`.
+Set `result` from `scoped.query("SELECT {value:UInt64}", {"value": 42})`. Within `test_query_parameters_and_close`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Set `result` from `scoped.query('SELECT {value:UInt64}', {'value': 42})`. Within
     assert result.dictionaries() == [{"answer": 42}]
 ```
 
-Require `result.dictionaries() == &#91;{'answer': 42}&#93;`; a false result fails this assertion. Within `test_query_parameters_and_close`.
+Require `result.dictionaries() == &#91;{"answer": 42}&#93;`; a false result fails this assertion. Within `test_query_parameters_and_close`.
 
 ### Line 86
 
@@ -702,7 +702,7 @@ Require `result.query_id`; a false result fails this assertion. Within `test_que
     assert transport.query.call_args.kwargs["parameters"] == {"value": 42}
 ```
 
-Require `transport.query.call_args.kwargs&#91;'parameters'&#93; == {'value': 42}`; a false result fails this assertion. Within `test_query_parameters_and_close`.
+Require `transport.query.call_args.kwargs&#91;"parameters"&#93; == {"value": 42}`; a false result fails this assertion. Within `test_query_parameters_and_close`.
 
 ### Line 88
 
@@ -734,7 +734,7 @@ Enter resource context `pytest.raises(ClosedError)` and run its cleanup on exit.
         fake.query("SELECT 1")
 ```
 
-Evaluate `fake.query('SELECT 1')` for its documented operation or side effect. Within `test_query_parameters_and_close`.
+Evaluate `fake.query("SELECT 1")` for its documented operation or side effect. Within `test_query_parameters_and_close`.
 
 ### Line 92
 
@@ -766,7 +766,7 @@ Enter resource context `pytest.raises(ClosedError)` and run its cleanup on exit.
         fake.insert_rows("data", [], column_names=["x"])
 ```
 
-Evaluate `fake.insert_rows('data', &#91;&#93;, column_names=&#91;'x'&#93;)` for its documented operation or side effect. Within `test_query_parameters_and_close`.
+Evaluate `fake.insert_rows("data", &#91;&#93;, column_names=&#91;"x"&#93;)` for its documented operation or side effect. Within `test_query_parameters_and_close`.
 
 ### Line 96
 
@@ -782,7 +782,7 @@ Enter resource context `pytest.raises(ClosedError)` and run its cleanup on exit.
         fake.command("CREATE TABLE x")
 ```
 
-Evaluate `fake.command('CREATE TABLE x')` for its documented operation or side effect. Within `test_query_parameters_and_close`.
+Evaluate `fake.command("CREATE TABLE x")` for its documented operation or side effect. Within `test_query_parameters_and_close`.
 
 ### Line 98
 
@@ -830,7 +830,7 @@ Close the multi-line expression for the surrounding statement. Within `test_quer
     monkeypatch.setattr("ai_fabric.client.time.sleep", lambda _: None)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.client.time.sleep', lambda _: None)` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
+Evaluate `monkeypatch.setattr("ai_fabric.client.time.sleep", lambda _: None)` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
 
 ### Line 104
 
@@ -846,7 +846,7 @@ Set `result` from `transport.query.return_value`. Within `test_query_retry_only_
     transport.query.side_effect = [ConnectionError("private upstream detail"), result]
 ```
 
-Set `transport.query.side_effect` from `&#91;ConnectionError('private upstream detail'), result&#93;`. Within `test_query_retry_only_transient_reads`.
+Set `transport.query.side_effect` from `&#91;ConnectionError("private upstream detail"), result&#93;`. Within `test_query_retry_only_transient_reads`.
 
 ### Line 106
 
@@ -854,7 +854,7 @@ Set `transport.query.side_effect` from `&#91;ConnectionError('private upstream d
     assert fake.query("SELECT 42").rows == ((42,),)
 ```
 
-Require `fake.query('SELECT 42').rows == ((42,),)`; a false result fails this assertion. Within `test_query_retry_only_transient_reads`.
+Require `fake.query("SELECT 42").rows == ((42,),)`; a false result fails this assertion. Within `test_query_retry_only_transient_reads`.
 
 ### Line 107
 
@@ -878,7 +878,7 @@ Evaluate `transport.query.reset_mock()` for its documented operation or side eff
     transport.query.side_effect = ValueError("private upstream detail")
 ```
 
-Set `transport.query.side_effect` from `ValueError('private upstream detail')`. Within `test_query_retry_only_transient_reads`.
+Set `transport.query.side_effect` from `ValueError("private upstream detail")`. Within `test_query_retry_only_transient_reads`.
 
 ### Line 110
 
@@ -894,7 +894,7 @@ Enter resource context `pytest.raises(QueryError)` and run its cleanup on exit. 
         fake.query("SELECT 42")
 ```
 
-Evaluate `fake.query('SELECT 42')` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
+Evaluate `fake.query("SELECT 42")` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
 
 ### Line 112
 
@@ -902,7 +902,7 @@ Evaluate `fake.query('SELECT 42')` for its documented operation or side effect. 
     assert "private upstream detail" not in str(failure.value)
 ```
 
-Require `'private upstream detail' not in str(failure.value)`; a false result fails this assertion. Within `test_query_retry_only_transient_reads`.
+Require `"private upstream detail" not in str(failure.value)`; a false result fails this assertion. Within `test_query_retry_only_transient_reads`.
 
 ### Line 113
 
@@ -934,7 +934,7 @@ Evaluate `transport.query.reset_mock()` for its documented operation or side eff
     transport.query.side_effect = TimeoutError("private upstream detail")
 ```
 
-Set `transport.query.side_effect` from `TimeoutError('private upstream detail')`. Within `test_query_retry_only_transient_reads`.
+Set `transport.query.side_effect` from `TimeoutError("private upstream detail")`. Within `test_query_retry_only_transient_reads`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Set `transport.query.side_effect` from `TimeoutError('private upstream detail')`
     with pytest.raises(QueryError, match="deadline"):
 ```
 
-Enter resource context `pytest.raises(QueryError, match='deadline')` and run its cleanup on exit. Within `test_query_retry_only_transient_reads`.
+Enter resource context `pytest.raises(QueryError, match="deadline")` and run its cleanup on exit. Within `test_query_retry_only_transient_reads`.
 
 ### Line 118
 
@@ -950,7 +950,7 @@ Enter resource context `pytest.raises(QueryError, match='deadline')` and run its
         fake.query("SELECT 42")
 ```
 
-Evaluate `fake.query('SELECT 42')` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
+Evaluate `fake.query("SELECT 42")` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
 
 ### Line 119
 
@@ -966,7 +966,7 @@ Require `transport.query.call_count == fake.config.read_retries + 1`; a false re
     with pytest.raises(ValueError, match="read statements"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='read statements')` and run its cleanup on exit. Within `test_query_retry_only_transient_reads`.
+Enter resource context `pytest.raises(ValueError, match="read statements")` and run its cleanup on exit. Within `test_query_retry_only_transient_reads`.
 
 ### Line 121
 
@@ -974,7 +974,7 @@ Enter resource context `pytest.raises(ValueError, match='read statements')` and 
         fake.query("INSERT INTO data VALUES (1)")
 ```
 
-Evaluate `fake.query('INSERT INTO data VALUES (1)')` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
+Evaluate `fake.query("INSERT INTO data VALUES (1)")` for its documented operation or side effect. Within `test_query_retry_only_transient_reads`.
 
 ### Line 122
 
@@ -1006,7 +1006,7 @@ Define `test_connection_failure_redacts_driver_error(monkeypatch: pytest.MonkeyP
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.client.clickhouse_connect.get_client', Mock(side_effect=RuntimeError('private credential in driver error')))` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.client.clickhouse_connect.get_client",         Mock(side_effect=RuntimeError("private credential in driver error")),     )` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
 
 ### Line 126
 
@@ -1014,7 +1014,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.client.clickhouse_connect.get_client', 
         "ai_fabric.client.clickhouse_connect.get_client",
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.client.clickhouse_connect.get_client', Mock(side_effect=RuntimeError('private credential in driver error')))` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.client.clickhouse_connect.get_client",         Mock(side_effect=RuntimeError("private credential in driver error")),     )` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
 
 ### Line 127
 
@@ -1022,7 +1022,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.client.clickhouse_connect.get_client', 
         Mock(side_effect=RuntimeError("private credential in driver error")),
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.client.clickhouse_connect.get_client', Mock(side_effect=RuntimeError('private credential in driver error')))` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.client.clickhouse_connect.get_client",         Mock(side_effect=RuntimeError("private credential in driver error")),     )` for its documented operation or side effect. Within `test_connection_failure_redacts_driver_error`.
 
 ### Line 128
 
@@ -1054,7 +1054,7 @@ Evaluate `FabricClient(FabricConfig())` for its documented operation or side eff
     assert str(failure.value) == "database connection failed"
 ```
 
-Require `str(failure.value) == 'database connection failed'`; a false result fails this assertion. Within `test_connection_failure_redacts_driver_error`.
+Require `str(failure.value) == "database connection failed"`; a false result fails this assertion. Within `test_connection_failure_redacts_driver_error`.
 
 ### Line 132
 
@@ -1094,7 +1094,7 @@ Set `fake` from `FabricClient(FabricConfig(timeout=1), transport=transport)`. Wi
     transport.query.side_effect = TimeoutError("upstream detail")
 ```
 
-Set `transport.query.side_effect` from `TimeoutError('upstream detail')`. Within `test_deadline_stops_retry`.
+Set `transport.query.side_effect` from `TimeoutError("upstream detail")`. Within `test_deadline_stops_retry`.
 
 ### Line 137
 
@@ -1110,7 +1110,7 @@ Set `times` from `iter(&#91;0.0, 0.0, 2.0&#93;)`. Within `test_deadline_stops_re
     monkeypatch.setattr("ai_fabric.client.time.monotonic", lambda: next(times, 2.0))
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.client.time.monotonic', lambda: next(times, 2.0))` for its documented operation or side effect. Within `test_deadline_stops_retry`.
+Evaluate `monkeypatch.setattr("ai_fabric.client.time.monotonic", lambda: next(times, 2.0))` for its documented operation or side effect. Within `test_deadline_stops_retry`.
 
 ### Line 139
 
@@ -1126,7 +1126,7 @@ Enter resource context `pytest.raises(QueryError)` and run its cleanup on exit. 
         fake.query("SELECT 1")
 ```
 
-Evaluate `fake.query('SELECT 1')` for its documented operation or side effect. Within `test_deadline_stops_retry`.
+Evaluate `fake.query("SELECT 1")` for its documented operation or side effect. Within `test_deadline_stops_retry`.
 
 ### Line 141
 
@@ -1174,7 +1174,7 @@ Declare `seen` as `list&#91;list&#91;list&#91;int&#93;&#93;&#93;` with `&#91;&#9
     transport.insert.side_effect = lambda table, batch, **kw: seen.append(
 ```
 
-Set `transport.insert.side_effect` from `lambda table, batch, **kw: seen.append(&#91;list(row) for row in batch&#93;)`. Within `test_bounded_streaming_batches_and_partial_failure`.
+Set `transport.insert.side_effect` from `lambda table, batch, **kw: seen.append(         &#91;list(row) for row in batch&#93;     )`. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 147
 
@@ -1182,7 +1182,7 @@ Set `transport.insert.side_effect` from `lambda table, batch, **kw: seen.append(
         [list(row) for row in batch]
 ```
 
-Set `transport.insert.side_effect` from `lambda table, batch, **kw: seen.append(&#91;list(row) for row in batch&#93;)`. Within `test_bounded_streaming_batches_and_partial_failure`.
+Set `transport.insert.side_effect` from `lambda table, batch, **kw: seen.append(         &#91;list(row) for row in batch&#93;     )`. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 148
 
@@ -1198,7 +1198,7 @@ Close the multi-line expression for the surrounding statement. Within `test_boun
     receipt = fake.insert_rows("data", ([i] for i in range(5)), column_names=["n"])
 ```
 
-Set `receipt` from `fake.insert_rows('data', (&#91;i&#93; for i in range(5)), column_names=&#91;'n'&#93;)`. Within `test_bounded_streaming_batches_and_partial_failure`.
+Set `receipt` from `fake.insert_rows("data", (&#91;i&#93; for i in range(5)), column_names=&#91;"n"&#93;)`. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 150
 
@@ -1230,7 +1230,7 @@ Require `len(set(receipt.query_ids)) == 3`; a false result fails this assertion.
     assert fake.insert_rows("data", [], column_names=["n"]).rows == 0
 ```
 
-Require `fake.insert_rows('data', &#91;&#93;, column_names=&#91;'n'&#93;).rows == 0`; a false result fails this assertion. Within `test_bounded_streaming_batches_and_partial_failure`.
+Require `fake.insert_rows("data", &#91;&#93;, column_names=&#91;"n"&#93;).rows == 0`; a false result fails this assertion. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 154
 
@@ -1238,7 +1238,7 @@ Require `fake.insert_rows('data', &#91;&#93;, column_names=&#91;'n'&#93;).rows =
     transport.insert.side_effect = [None, TimeoutError("private payload")]
 ```
 
-Set `transport.insert.side_effect` from `&#91;None, TimeoutError('private payload')&#93;`. Within `test_bounded_streaming_batches_and_partial_failure`.
+Set `transport.insert.side_effect` from `&#91;None, TimeoutError("private payload")&#93;`. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 155
 
@@ -1254,7 +1254,7 @@ Evaluate `transport.insert.reset_mock()` for its documented operation or side ef
     with pytest.raises(AmbiguousWriteError, match="2 earlier rows acknowledged") as failure:
 ```
 
-Enter resource context `pytest.raises(AmbiguousWriteError, match='2 earlier rows acknowledged')` and run its cleanup on exit. Within `test_bounded_streaming_batches_and_partial_failure`.
+Enter resource context `pytest.raises(AmbiguousWriteError, match="2 earlier rows acknowledged")` and run its cleanup on exit. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 157
 
@@ -1262,7 +1262,7 @@ Enter resource context `pytest.raises(AmbiguousWriteError, match='2 earlier rows
         fake.insert_rows("data", [[1], [2], [3], [4]], column_names=["n"])
 ```
 
-Evaluate `fake.insert_rows('data', &#91;&#91;1&#93;, &#91;2&#93;, &#91;3&#93;, &#91;4&#93;&#93;, column_names=&#91;'n'&#93;)` for its documented operation or side effect. Within `test_bounded_streaming_batches_and_partial_failure`.
+Evaluate `fake.insert_rows("data", &#91;&#91;1&#93;, &#91;2&#93;, &#91;3&#93;, &#91;4&#93;&#93;, column_names=&#91;"n"&#93;)` for its documented operation or side effect. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 158
 
@@ -1270,7 +1270,7 @@ Evaluate `fake.insert_rows('data', &#91;&#91;1&#93;, &#91;2&#93;, &#91;3&#93;, &
     assert "private payload" not in str(failure.value)
 ```
 
-Require `'private payload' not in str(failure.value)`; a false result fails this assertion. Within `test_bounded_streaming_batches_and_partial_failure`.
+Require `"private payload" not in str(failure.value)`; a false result fails this assertion. Within `test_bounded_streaming_batches_and_partial_failure`.
 
 ### Line 159
 
@@ -1462,7 +1462,7 @@ Evaluate `transport.command.reset_mock()` for its documented operation or side e
     transport.command.side_effect = ConnectionError("private admin credential")
 ```
 
-Set `transport.command.side_effect` from `ConnectionError('private admin credential')`. Within `test_command_ambiguity_and_schema`.
+Set `transport.command.side_effect` from `ConnectionError("private admin credential")`. Within `test_command_ambiguity_and_schema`.
 
 ### Line 183
 
@@ -1478,7 +1478,7 @@ Enter resource context `pytest.raises(AmbiguousWriteError)` and run its cleanup 
         fake.command("CREATE TABLE test")
 ```
 
-Evaluate `fake.command('CREATE TABLE test')` for its documented operation or side effect. Within `test_command_ambiguity_and_schema`.
+Evaluate `fake.command("CREATE TABLE test")` for its documented operation or side effect. Within `test_command_ambiguity_and_schema`.
 
 ### Line 185
 
@@ -1486,7 +1486,7 @@ Evaluate `fake.command('CREATE TABLE test')` for its documented operation or sid
     assert "private" not in str(failure.value)
 ```
 
-Require `'private' not in str(failure.value)`; a false result fails this assertion. Within `test_command_ambiguity_and_schema`.
+Require `"private" not in str(failure.value)`; a false result fails this assertion. Within `test_command_ambiguity_and_schema`.
 
 ### Line 186
 
@@ -1510,7 +1510,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         statements("bad;sql")
 ```
 
-Evaluate `statements('bad;sql')` for its documented operation or side effect. Within `test_command_ambiguity_and_schema`.
+Evaluate `statements("bad;sql")` for its documented operation or side effect. Within `test_command_ambiguity_and_schema`.
 
 ### Line 189
 
@@ -1550,7 +1550,7 @@ Set `batches` from `&#91;&#93;`. Within `test_conversion_preserves_nulls`.
     transport.insert.side_effect = lambda table, batch, **kw: batches.extend(
 ```
 
-Set `transport.insert.side_effect` from `lambda table, batch, **kw: batches.extend(&#91;list(r) for r in batch&#93;)`. Within `test_conversion_preserves_nulls`.
+Set `transport.insert.side_effect` from `lambda table, batch, **kw: batches.extend(         &#91;list(r) for r in batch&#93;     )`. Within `test_conversion_preserves_nulls`.
 
 ### Line 194
 
@@ -1558,7 +1558,7 @@ Set `transport.insert.side_effect` from `lambda table, batch, **kw: batches.exte
         [list(r) for r in batch]
 ```
 
-Set `transport.insert.side_effect` from `lambda table, batch, **kw: batches.extend(&#91;list(r) for r in batch&#93;)`. Within `test_conversion_preserves_nulls`.
+Set `transport.insert.side_effect` from `lambda table, batch, **kw: batches.extend(         &#91;list(r) for r in batch&#93;     )`. Within `test_conversion_preserves_nulls`.
 
 ### Line 195
 
@@ -1574,7 +1574,7 @@ Close the multi-line expression for the surrounding statement. Within `test_conv
     fake.insert_dataframe("data", pd.DataFrame({"x": [1.0, None], "t": [pd.NaT, pd.NaT]}))
 ```
 
-Evaluate `fake.insert_dataframe('data', pd.DataFrame({'x': &#91;1.0, None&#93;, 't': &#91;pd.NaT, pd.NaT&#93;}))` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
+Evaluate `fake.insert_dataframe("data", pd.DataFrame({"x": &#91;1.0, None&#93;, "t": &#91;pd.NaT, pd.NaT&#93;}))` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
 
 ### Line 197
 
@@ -1598,7 +1598,7 @@ Evaluate `batches.clear()` for its documented operation or side effect. Within `
     fake.insert_numpy("data", np.array([[1, 2], [3, 4]]), column_names=["a", "b"])
 ```
 
-Evaluate `fake.insert_numpy('data', np.array(&#91;&#91;1, 2&#93;, &#91;3, 4&#93;&#93;), column_names=&#91;'a', 'b'&#93;)` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
+Evaluate `fake.insert_numpy("data", np.array(&#91;&#91;1, 2&#93;, &#91;3, 4&#93;&#93;), column_names=&#91;"a", "b"&#93;)` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
 
 ### Line 200
 
@@ -1622,7 +1622,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         fake.insert_numpy("data", np.array([1, 2]), column_names=["a"])
 ```
 
-Evaluate `fake.insert_numpy('data', np.array(&#91;1, 2&#93;), column_names=&#91;'a'&#93;)` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
+Evaluate `fake.insert_numpy("data", np.array(&#91;1, 2&#93;), column_names=&#91;"a"&#93;)` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
 
 ### Line 203
 
@@ -1638,7 +1638,7 @@ Evaluate `batches.clear()` for its documented operation or side effect. Within `
     fake.insert_arrow("data", pa.table({"n": [1, None], "v": [[1, 2], None]}))
 ```
 
-Evaluate `fake.insert_arrow('data', pa.table({'n': &#91;1, None&#93;, 'v': &#91;&#91;1, 2&#93;, None&#93;}))` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
+Evaluate `fake.insert_arrow("data", pa.table({"n": &#91;1, None&#93;, "v": &#91;&#91;1, 2&#93;, None&#93;}))` for its documented operation or side effect. Within `test_conversion_preserves_nulls`.
 
 ### Line 205
 
@@ -1678,7 +1678,7 @@ Define `test_scope_model_and_vector_guards(fake: FabricClient, transport: Mock)`
     for vector in ([0, 0, 0], [float("inf"), 0, 1], [float("nan"), 1, 0]):
 ```
 
-Process each `vector` from `(&#91;0, 0, 0&#93;, &#91;float('inf'), 0, 1&#93;, &#91;float('nan'), 1, 0&#93;)`. Within `test_scope_model_and_vector_guards`.
+Process each `vector` from `(&#91;0, 0, 0&#93;, &#91;float("inf"), 0, 1&#93;, &#91;float("nan"), 1, 0&#93;)`. Within `test_scope_model_and_vector_guards`.
 
 ### Line 210
 
@@ -1718,7 +1718,7 @@ Evaluate `fake.search_vectors(vector)` for its documented operation or side effe
     with pytest.raises(ValueError, match="dimension"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='dimension')` and run its cleanup on exit. Within `test_scope_model_and_vector_guards`.
+Enter resource context `pytest.raises(ValueError, match="dimension")` and run its cleanup on exit. Within `test_scope_model_and_vector_guards`.
 
 ### Line 215
 
@@ -1742,7 +1742,7 @@ Enter resource context `pytest.raises(TenantError)` and run its cleanup on exit.
         fake.insert_documents([document(tenant_id="other")])
 ```
 
-Evaluate `fake.insert_documents(&#91;document(tenant_id='other')&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
+Evaluate `fake.insert_documents(&#91;document(tenant_id="other")&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
 
 ### Line 218
 
@@ -1750,7 +1750,7 @@ Evaluate `fake.insert_documents(&#91;document(tenant_id='other')&#93;)` for its 
     with pytest.raises(ValueError, match="model"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='model')` and run its cleanup on exit. Within `test_scope_model_and_vector_guards`.
+Enter resource context `pytest.raises(ValueError, match="model")` and run its cleanup on exit. Within `test_scope_model_and_vector_guards`.
 
 ### Line 219
 
@@ -1758,7 +1758,7 @@ Enter resource context `pytest.raises(ValueError, match='model')` and run its cl
         fake.insert_documents([document(model_version="other")])
 ```
 
-Evaluate `fake.insert_documents(&#91;document(model_version='other')&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
+Evaluate `fake.insert_documents(&#91;document(model_version="other")&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
 
 ### Line 220
 
@@ -1798,7 +1798,7 @@ Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;&#93;
     assert fake.search_vectors([1, 0, 0], metadata={"x' OR 1=1": "secret-value"}) == []
 ```
 
-Require `fake.search_vectors(&#91;1, 0, 0&#93;, metadata={"x' OR 1=1": 'secret-value'}) == &#91;&#93;`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
+Require `fake.search_vectors(&#91;1, 0, 0&#93;, metadata={"x' OR 1=1": "secret-value"}) == &#91;&#93;`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
 
 ### Line 225
 
@@ -1814,7 +1814,7 @@ Set `call` from `transport.query.call_args`. Within `test_scope_model_and_vector
     assert "secret-value" not in call.args[0]
 ```
 
-Require `'secret-value' not in call.args&#91;0&#93;`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
+Require `"secret-value" not in call.args&#91;0&#93;`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
 
 ### Line 227
 
@@ -1822,7 +1822,7 @@ Require `'secret-value' not in call.args&#91;0&#93;`; a false result fails this 
     assert call.kwargs["parameters"]["tenant"] == "demo"
 ```
 
-Require `call.kwargs&#91;'parameters'&#93;&#91;'tenant'&#93; == 'demo'`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
+Require `call.kwargs&#91;"parameters"&#93;&#91;"tenant"&#93; == "demo"`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
 
 ### Line 228
 
@@ -1830,7 +1830,7 @@ Require `call.kwargs&#91;'parameters'&#93;&#91;'tenant'&#93; == 'demo'`; a false
     assert call.kwargs["parameters"]["key0"] == "x' OR 1=1"
 ```
 
-Require `call.kwargs&#91;'parameters'&#93;&#91;'key0'&#93; == "x' OR 1=1"`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
+Require `call.kwargs&#91;"parameters"&#93;&#91;"key0"&#93; == "x' OR 1=1"`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
 
 ### Line 229
 
@@ -1854,7 +1854,7 @@ Evaluate `transport.command.assert_not_called()` for its documented operation or
     fake.delete_documents(["d1"])
 ```
 
-Evaluate `fake.delete_documents(&#91;'d1'&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
+Evaluate `fake.delete_documents(&#91;"d1"&#93;)` for its documented operation or side effect. Within `test_scope_model_and_vector_guards`.
 
 ### Line 232
 
@@ -1862,7 +1862,7 @@ Evaluate `fake.delete_documents(&#91;'d1'&#93;)` for its documented operation or
     assert transport.command.call_args.kwargs["parameters"]["tenant"] == "demo"
 ```
 
-Require `transport.command.call_args.kwargs&#91;'parameters'&#93;&#91;'tenant'&#93; == 'demo'`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
+Require `transport.command.call_args.kwargs&#91;"parameters"&#93;&#91;"tenant"&#93; == "demo"`; a false result fails this assertion. Within `test_scope_model_and_vector_guards`.
 
 ### Line 233
 
@@ -1918,7 +1918,7 @@ Set `now` from `datetime.now(UTC)`. Within `test_aware_timestamp_and_feature_sco
     event = FeatureEvent(
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 240
 
@@ -1926,7 +1926,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         tenant_id="other",
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 241
 
@@ -1934,7 +1934,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         entity_id="e",
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 242
 
@@ -1942,7 +1942,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         feature_name="x",
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 243
 
@@ -1950,7 +1950,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         value=1,
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 244
 
@@ -1958,7 +1958,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         event_time=now,
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 245
 
@@ -1966,7 +1966,7 @@ Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x
         available_at=now,
 ```
 
-Set `event` from `FeatureEvent(tenant_id='other', entity_id='e', feature_name='x', value=1, event_time=now, available_at=now)`. Within `test_aware_timestamp_and_feature_scope`.
+Set `event` from `FeatureEvent(         tenant_id="other",         entity_id="e",         feature_name="x",         value=1,         event_time=now,         available_at=now,     )`. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 246
 
@@ -2006,7 +2006,7 @@ Enter resource context `pytest.raises(ValidationError)` and run its cleanup on e
         FeatureEvent.model_validate(event.model_dump() | {"event_time": now.replace(tzinfo=None)})
 ```
 
-Evaluate `FeatureEvent.model_validate(event.model_dump() | {'event_time': now.replace(tzinfo=None)})` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
+Evaluate `FeatureEvent.model_validate(event.model_dump() | {"event_time": now.replace(tzinfo=None)})` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 251
 
@@ -2030,7 +2030,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         fake.get_features_as_of("e", ["x"], at=now.replace(tzinfo=None))
 ```
 
-Evaluate `fake.get_features_as_of('e', &#91;'x'&#93;, at=now.replace(tzinfo=None))` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
+Evaluate `fake.get_features_as_of("e", &#91;"x"&#93;, at=now.replace(tzinfo=None))` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 254
 
@@ -2046,7 +2046,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         fake.get_features_as_of("e", ["x"], at=now, max_age_seconds=-1)
 ```
 
-Evaluate `fake.get_features_as_of('e', &#91;'x'&#93;, at=now, max_age_seconds=-1)` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
+Evaluate `fake.get_features_as_of("e", &#91;"x"&#93;, at=now, max_age_seconds=-1)` for its documented operation or side effect. Within `test_aware_timestamp_and_feature_scope`.
 
 ### Line 256
 
@@ -2086,7 +2086,7 @@ Set `now` from `datetime.now(UTC)`. Within `test_feature_missing_and_freshness`.
     transport.query.return_value = SimpleNamespace(
 ```
 
-Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;'feature_name', 'value', 'event_time', 'available_at'&#93;, result_rows=&#91;&#91;'x', 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;)`. Within `test_feature_missing_and_freshness`.
+Set `transport.query.return_value` from `SimpleNamespace(         column_names=&#91;"feature_name", "value", "event_time", "available_at"&#93;,         result_rows=&#91;&#91;"x", 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;,     )`. Within `test_feature_missing_and_freshness`.
 
 ### Line 261
 
@@ -2094,7 +2094,7 @@ Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;'feat
         column_names=["feature_name", "value", "event_time", "available_at"],
 ```
 
-Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;'feature_name', 'value', 'event_time', 'available_at'&#93;, result_rows=&#91;&#91;'x', 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;)`. Within `test_feature_missing_and_freshness`.
+Set `transport.query.return_value` from `SimpleNamespace(         column_names=&#91;"feature_name", "value", "event_time", "available_at"&#93;,         result_rows=&#91;&#91;"x", 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;,     )`. Within `test_feature_missing_and_freshness`.
 
 ### Line 262
 
@@ -2102,7 +2102,7 @@ Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;'feat
         result_rows=[["x", 3.0, now - timedelta(hours=2), now - timedelta(hours=1)]],
 ```
 
-Set `transport.query.return_value` from `SimpleNamespace(column_names=&#91;'feature_name', 'value', 'event_time', 'available_at'&#93;, result_rows=&#91;&#91;'x', 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;)`. Within `test_feature_missing_and_freshness`.
+Set `transport.query.return_value` from `SimpleNamespace(         column_names=&#91;"feature_name", "value", "event_time", "available_at"&#93;,         result_rows=&#91;&#91;"x", 3.0, now - timedelta(hours=2), now - timedelta(hours=1)&#93;&#93;,     )`. Within `test_feature_missing_and_freshness`.
 
 ### Line 263
 
@@ -2118,7 +2118,7 @@ Close the multi-line expression for the surrounding statement. Within `test_feat
     rows = fake.get_features_as_of("e", ["x", "missing"], at=now, max_age_seconds=60)
 ```
 
-Set `rows` from `fake.get_features_as_of('e', &#91;'x', 'missing'&#93;, at=now, max_age_seconds=60)`. Within `test_feature_missing_and_freshness`.
+Set `rows` from `fake.get_features_as_of("e", &#91;"x", "missing"&#93;, at=now, max_age_seconds=60)`. Within `test_feature_missing_and_freshness`.
 
 ### Line 265
 
@@ -2134,7 +2134,7 @@ Require `rows&#91;0&#93;.value == 3.0 and rows&#91;0&#93;.stale`; a false result
     assert rows[1].value is None and not rows[1].stale
 ```
 
-Require `rows&#91;1&#93;.value is None and (not rows&#91;1&#93;.stale)`; a false result fails this assertion. Within `test_feature_missing_and_freshness`.
+Require `rows&#91;1&#93;.value is None and not rows&#91;1&#93;.stale`; a false result fails this assertion. Within `test_feature_missing_and_freshness`.
 
 ### Line 267
 
@@ -2142,7 +2142,7 @@ Require `rows&#91;1&#93;.value is None and (not rows&#91;1&#93;.stale)`; a false
     assert transport.query.call_args.kwargs["parameters"]["available"] == now
 ```
 
-Require `transport.query.call_args.kwargs&#91;'parameters'&#93;&#91;'available'&#93; == now`; a false result fails this assertion. Within `test_feature_missing_and_freshness`.
+Require `transport.query.call_args.kwargs&#91;"parameters"&#93;&#91;"available"&#93; == now`; a false result fails this assertion. Within `test_feature_missing_and_freshness`.
 
 ### Line 268
 
@@ -2174,7 +2174,7 @@ Define asynchronous `test_async_queue_cancellation_retains_slot_and_drains()` wi
     started, release = threading.Event(), threading.Event()
 ```
 
-Set `(started, release)` from `(threading.Event(), threading.Event())`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Set `started, release` from `threading.Event(), threading.Event()`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 272
 
@@ -2294,7 +2294,7 @@ Update `active` using `Sub` and `1`. Within `blocking`.
         return QueryResult(columns=("n",), rows=((1,),), query_id="synthetic")
 ```
 
-Return `QueryResult(columns=('n',), rows=((1,),), query_id='synthetic')` to the caller. Within `blocking`.
+Return `QueryResult(columns=("n",), rows=((1,),), query_id="synthetic")` to the caller. Within `blocking`.
 
 ### Line 287
 
@@ -2334,7 +2334,7 @@ Enter resource context `AsyncFabricClient(config, client=driver)` and run its cl
         first = asyncio.create_task(client.query("SELECT 1"))
 ```
 
-Set `first` from `asyncio.create_task(client.query('SELECT 1'))`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Set `first` from `asyncio.create_task(client.query("SELECT 1"))`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 292
 
@@ -2350,7 +2350,7 @@ Require `await asyncio.to_thread(started.wait, 3)`; a false result fails this as
         second = asyncio.create_task(client.query("SELECT 1"))
 ```
 
-Set `second` from `asyncio.create_task(client.query('SELECT 1'))`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Set `second` from `asyncio.create_task(client.query("SELECT 1"))`. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 294
 
@@ -2374,7 +2374,7 @@ Enter resource context `pytest.raises(QueueFullError)` and run its cleanup on ex
             await client.query("SELECT 1")
 ```
 
-Evaluate `await client.query('SELECT 1')` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Evaluate `await client.query("SELECT 1")` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 297
 
@@ -2414,7 +2414,7 @@ Enter resource context `pytest.raises(QueueFullError)` and run its cleanup on ex
             await client.query("SELECT 1")
 ```
 
-Evaluate `await client.query('SELECT 1')` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Evaluate `await client.query("SELECT 1")` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 302
 
@@ -2502,7 +2502,7 @@ Enter resource context `pytest.raises(ClosedError)` and run its cleanup on exit.
         await client.query("SELECT 1")
 ```
 
-Evaluate `await client.query('SELECT 1')` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
+Evaluate `await client.query("SELECT 1")` for its documented operation or side effect. Within `test_async_queue_cancellation_retains_slot_and_drains`.
 
 ### Line 313
 
@@ -2550,7 +2550,7 @@ Enter resource context `pytest.raises(ClosedError)` and run its cleanup on exit.
         await client.query("SELECT 1")
 ```
 
-Evaluate `await client.query('SELECT 1')` for its documented operation or side effect. Within `test_async_unopened_and_failure_cleanup`.
+Evaluate `await client.query("SELECT 1")` for its documented operation or side effect. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 319
 
@@ -2574,7 +2574,7 @@ Set `driver` from `Mock()`. Within `test_async_unopened_and_failure_cleanup`.
     driver.query.side_effect = QueryError("safe failure")
 ```
 
-Set `driver.query.side_effect` from `QueryError('safe failure')`. Within `test_async_unopened_and_failure_cleanup`.
+Set `driver.query.side_effect` from `QueryError("safe failure")`. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 322
 
@@ -2598,7 +2598,7 @@ Enter resource context `pytest.raises(QueryError)` and run its cleanup on exit. 
             await scoped.query("SELECT 1")
 ```
 
-Evaluate `await scoped.query('SELECT 1')` for its documented operation or side effect. Within `test_async_unopened_and_failure_cleanup`.
+Evaluate `await scoped.query("SELECT 1")` for its documented operation or side effect. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 325
 
@@ -2606,7 +2606,7 @@ Evaluate `await scoped.query('SELECT 1')` for its documented operation or side e
         driver.insert_rows.return_value = "receipt"
 ```
 
-Set `driver.insert_rows.return_value` from `'receipt'`. Within `test_async_unopened_and_failure_cleanup`.
+Set `driver.insert_rows.return_value` from `"receipt"`. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 326
 
@@ -2614,7 +2614,7 @@ Set `driver.insert_rows.return_value` from `'receipt'`. Within `test_async_unope
         assert await scoped.insert_rows("x", [[1]], column_names=["v"]) == "receipt"
 ```
 
-Require `await scoped.insert_rows('x', &#91;&#91;1&#93;&#93;, column_names=&#91;'v'&#93;) == 'receipt'`; a false result fails this assertion. Within `test_async_unopened_and_failure_cleanup`.
+Require `await scoped.insert_rows("x", &#91;&#91;1&#93;&#93;, column_names=&#91;"v"&#93;) == "receipt"`; a false result fails this assertion. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 327
 
@@ -2622,7 +2622,7 @@ Require `await scoped.insert_rows('x', &#91;&#91;1&#93;&#93;, column_names=&#91;
         driver.insert_documents.return_value = "documents"
 ```
 
-Set `driver.insert_documents.return_value` from `'documents'`. Within `test_async_unopened_and_failure_cleanup`.
+Set `driver.insert_documents.return_value` from `"documents"`. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 328
 
@@ -2630,7 +2630,7 @@ Set `driver.insert_documents.return_value` from `'documents'`. Within `test_asyn
         assert await scoped.insert_documents([]) == "documents"
 ```
 
-Require `await scoped.insert_documents(&#91;&#93;) == 'documents'`; a false result fails this assertion. Within `test_async_unopened_and_failure_cleanup`.
+Require `await scoped.insert_documents(&#91;&#93;) == "documents"`; a false result fails this assertion. Within `test_async_unopened_and_failure_cleanup`.
 
 ### Line 329
 
@@ -2694,7 +2694,7 @@ Close the multi-line expression for the surrounding statement. Within `test_asyn
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', Mock(side_effect=QueryError('safe connection failure')))` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.concurrency.FabricClient",         Mock(side_effect=QueryError("safe connection failure")),     )` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
 
 ### Line 337
 
@@ -2702,7 +2702,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', Mock(side_ef
         "ai_fabric.concurrency.FabricClient",
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', Mock(side_effect=QueryError('safe connection failure')))` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.concurrency.FabricClient",         Mock(side_effect=QueryError("safe connection failure")),     )` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
 
 ### Line 338
 
@@ -2710,7 +2710,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', Mock(side_ef
         Mock(side_effect=QueryError("safe connection failure")),
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', Mock(side_effect=QueryError('safe connection failure')))` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
+Evaluate `monkeypatch.setattr(         "ai_fabric.concurrency.FabricClient",         Mock(side_effect=QueryError("safe connection failure")),     )` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
 
 ### Line 339
 
@@ -2742,7 +2742,7 @@ Set `shutdown` from `Mock(wraps=client._executor.shutdown)`. Within `test_async_
     monkeypatch.setattr(client._executor, "shutdown", shutdown)
 ```
 
-Evaluate `monkeypatch.setattr(client._executor, 'shutdown', shutdown)` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
+Evaluate `monkeypatch.setattr(client._executor, "shutdown", shutdown)` for its documented operation or side effect. Within `test_async_constructor_failure_shuts_down_executor`.
 
 ### Line 343
 
@@ -2758,7 +2758,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
         with pytest.raises(QueryError, match="safe connection failure"):
 ```
 
-Enter resource context `pytest.raises(QueryError, match='safe connection failure')` and run its cleanup on exit. Within `test_async_constructor_failure_shuts_down_executor`.
+Enter resource context `pytest.raises(QueryError, match="safe connection failure")` and run its cleanup on exit. Within `test_async_constructor_failure_shuts_down_executor`.
 
 ### Line 345
 
@@ -2846,7 +2846,7 @@ Close the multi-line expression for the surrounding statement. Within `test_asyn
     started, release = threading.Event(), threading.Event()
 ```
 
-Set `(started, release)` from `(threading.Event(), threading.Event())`. Within `test_async_cancelled_startup_closes_late_connection`.
+Set `started, release` from `threading.Event(), threading.Event()`. Within `test_async_cancelled_startup_closes_late_connection`.
 
 ### Line 356
 
@@ -2910,7 +2910,7 @@ Separate logical steps without changing execution.
     monkeypatch.setattr("ai_fabric.concurrency.FabricClient", connect)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.concurrency.FabricClient', connect)` for its documented operation or side effect. Within `test_async_cancelled_startup_closes_late_connection`.
+Evaluate `monkeypatch.setattr("ai_fabric.concurrency.FabricClient", connect)` for its documented operation or side effect. Within `test_async_cancelled_startup_closes_late_connection`.
 
 ### Line 364
 

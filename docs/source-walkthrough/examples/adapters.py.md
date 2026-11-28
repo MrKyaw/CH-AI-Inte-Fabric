@@ -230,7 +230,7 @@ Set `langchain` from `LangChainStore(client, embedding)`. Within `main`.
         langchain.add_texts(["Features use point-in-time joins."], ids=["langchain-example"])
 ```
 
-Evaluate `langchain.add_texts(&#91;'Features use point-in-time joins.'&#93;, ids=&#91;'langchain-example'&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `langchain.add_texts(&#91;"Features use point-in-time joins."&#93;, ids=&#91;"langchain-example"&#93;)` for its documented operation or side effect. Within `main`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Evaluate `langchain.add_texts(&#91;'Features use point-in-time joins.'&#93;, ids
         print(langchain.as_retriever(search_kwargs={"k": 1}).invoke("historical feature joins"))
 ```
 
-Evaluate `print(langchain.as_retriever(search_kwargs={'k': 1}).invoke('historical feature joins'))` for its documented operation or side effect. Within `main`.
+Evaluate `print(langchain.as_retriever(search_kwargs={"k": 1}).invoke("historical feature joins"))` for its documented operation or side effect. Within `main`.
 
 ### Line 30
 
@@ -254,7 +254,7 @@ Set `llama` from `LlamaStore(client)`. Within `main`.
         llama.add(
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable sema
             [
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable sema
                 TextNode(
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable sema
                     id_="llama-example",
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable sema
                     text="Vectors enable semantic retrieval.",
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable sema
                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),
 ```
 
-Evaluate `llama.add(&#91;TextNode(id_='llama-example', text='Vectors enable semantic retrieval.', embedding=embedding.embed_query('Vectors enable semantic retrieval.'))&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `llama.add(             &#91;                 TextNode(                     id_="llama-example",                     text="Vectors enable semantic retrieval.",                     embedding=embedding.embed_query("Vectors enable semantic retrieval."),                 )             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 37
 
@@ -326,7 +326,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
         print(
 ```
 
-Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_query('semantic retrieval'), similarity_top_k=1)))` for its documented operation or side effect. Within `main`.
+Evaluate `print(             llama.query(                 VectorStoreQuery(                     query_embedding=embedding.embed_query("semantic retrieval"), similarity_top_k=1                 )             )         )` for its documented operation or side effect. Within `main`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_que
             llama.query(
 ```
 
-Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_query('semantic retrieval'), similarity_top_k=1)))` for its documented operation or side effect. Within `main`.
+Evaluate `print(             llama.query(                 VectorStoreQuery(                     query_embedding=embedding.embed_query("semantic retrieval"), similarity_top_k=1                 )             )         )` for its documented operation or side effect. Within `main`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_que
                 VectorStoreQuery(
 ```
 
-Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_query('semantic retrieval'), similarity_top_k=1)))` for its documented operation or side effect. Within `main`.
+Evaluate `print(             llama.query(                 VectorStoreQuery(                     query_embedding=embedding.embed_query("semantic retrieval"), similarity_top_k=1                 )             )         )` for its documented operation or side effect. Within `main`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_que
                     query_embedding=embedding.embed_query("semantic retrieval"), similarity_top_k=1
 ```
 
-Evaluate `print(llama.query(VectorStoreQuery(query_embedding=embedding.embed_query('semantic retrieval'), similarity_top_k=1)))` for its documented operation or side effect. Within `main`.
+Evaluate `print(             llama.query(                 VectorStoreQuery(                     query_embedding=embedding.embed_query("semantic retrieval"), similarity_top_k=1                 )             )         )` for its documented operation or side effect. Within `main`.
 
 ### Line 44
 
@@ -398,7 +398,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 50
 

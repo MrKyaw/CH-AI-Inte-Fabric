@@ -102,7 +102,7 @@ Define `Record` with base contract `BaseModel`.
     model_config = ConfigDict(extra="forbid", frozen=True)
 ```
 
-Set `model_config` from `ConfigDict(extra='forbid', frozen=True)`. Within `Record`.
+Set `model_config` from `ConfigDict(extra="forbid", frozen=True)`. Within `Record`.
 
 ### Line 13
 
@@ -270,7 +270,7 @@ Declare `document_id` as `str` with `Field(min_length=1, max_length=256)`. Withi
     chunk_id: str = "0"
 ```
 
-Declare `chunk_id` as `str` with `'0'`. Within `Document`.
+Declare `chunk_id` as `str` with `"0"`. Within `Document`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Declare `chunk_id` as `str` with `'0'`. Within `Document`.
     text: str = Field(min_length=1, max_length=100_000)
 ```
 
-Declare `text` as `str` with `Field(min_length=1, max_length=100000)`. Within `Document`.
+Declare `text` as `str` with `Field(min_length=1, max_length=100_000)`. Within `Document`.
 
 ### Line 35
 
@@ -358,7 +358,7 @@ Define `valid_vector(cls, value: list&#91;float&#93;)` with return type `list&#9
         if not all(math.isfinite(x) for x in value) or not any(value):
 ```
 
-Select the branch using `not all((math.isfinite(x) for x in value)) or not any(value)`. Within `valid_vector`.
+Select the branch using `not all(math.isfinite(x) for x in value) or not any(value)`. Within `valid_vector`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Select the branch using `not all((math.isfinite(x) for x in value)) or not any(v
             raise ValueError("embedding must be finite and nonzero")
 ```
 
-Stop this path with `ValueError('embedding must be finite and nonzero')`; preserve the failure rather than reporting success. Within `valid_vector`.
+Stop this path with `ValueError("embedding must be finite and nonzero")`; preserve the failure rather than reporting success. Within `valid_vector`.
 
 ### Line 46
 
@@ -422,7 +422,7 @@ Select the branch using `value.tzinfo is None`. Within `aware`.
             raise ValueError("timestamp requires timezone")
 ```
 
-Stop this path with `ValueError('timestamp requires timezone')`; preserve the failure rather than reporting success. Within `aware`.
+Stop this path with `ValueError("timestamp requires timezone")`; preserve the failure rather than reporting success. Within `aware`.
 
 ### Line 53
 
@@ -606,7 +606,7 @@ Select the branch using `value.tzinfo is None`. Within `aware`.
             raise ValueError("timestamp requires timezone")
 ```
 
-Stop this path with `ValueError('timestamp requires timezone')`; preserve the failure rather than reporting success. Within `aware`.
+Stop this path with `ValueError("timestamp requires timezone")`; preserve the failure rather than reporting success. Within `aware`.
 
 ### Line 76
 
@@ -726,4 +726,4 @@ Declare `sources` as `list&#91;SearchHit&#93;` with `no value`. Within `RagAnswe
     mode: str = "extracts"
 ```
 
-Declare `mode` as `str` with `'extracts'`. Within `RagAnswer`.
+Declare `mode` as `str` with `"extracts"`. Within `RagAnswer`.

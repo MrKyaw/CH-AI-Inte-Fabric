@@ -110,7 +110,7 @@ Define asynchronous `__call__(self, scope: Scope, receive: Receive, send: Send)`
         if scope["type"] != "http":
 ```
 
-Select the branch using `scope&#91;'type'&#93; != 'http'`. Within `__call__`.
+Select the branch using `scope&#91;"type"&#93; != "http"`. Within `__call__`.
 
 ### Line 14
 
@@ -158,7 +158,7 @@ Set `message` from `await receive()`. Within `__call__`.
             if message["type"] == "http.disconnect":
 ```
 
-Select the branch using `message&#91;'type'&#93; == 'http.disconnect'`. Within `__call__`.
+Select the branch using `message&#91;"type"&#93; == "http.disconnect"`. Within `__call__`.
 
 ### Line 20
 
@@ -174,7 +174,7 @@ Return `no value` to the caller. Within `__call__`.
             content.extend(message.get("body", b""))
 ```
 
-Evaluate `content.extend(message.get('body', b''))` for its documented operation or side effect. Within `__call__`.
+Evaluate `content.extend(message.get("body", b""))` for its documented operation or side effect. Within `__call__`.
 
 ### Line 22
 
@@ -190,7 +190,7 @@ Select the branch using `len(content) > self.max_bytes`. Within `__call__`.
                 await JSONResponse(status_code=413, content={"detail": "request body too large"})(
 ```
 
-Evaluate `await JSONResponse(status_code=413, content={'detail': 'request body too large'})(scope, receive, send)` for its documented operation or side effect. Within `__call__`.
+Evaluate `await JSONResponse(status_code=413, content={"detail": "request body too large"})(                     scope, receive, send                 )` for its documented operation or side effect. Within `__call__`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Evaluate `await JSONResponse(status_code=413, content={'detail': 'request body t
                     scope, receive, send
 ```
 
-Evaluate `await JSONResponse(status_code=413, content={'detail': 'request body too large'})(scope, receive, send)` for its documented operation or side effect. Within `__call__`.
+Evaluate `await JSONResponse(status_code=413, content={"detail": "request body too large"})(                     scope, receive, send                 )` for its documented operation or side effect. Within `__call__`.
 
 ### Line 25
 
@@ -222,7 +222,7 @@ Return `no value` to the caller. Within `__call__`.
             if not message.get("more_body", False):
 ```
 
-Select the branch using `not message.get('more_body', False)`. Within `__call__`.
+Select the branch using `not message.get("more_body", False)`. Within `__call__`.
 
 ### Line 28
 
@@ -286,7 +286,7 @@ Set `delivered` from `True`. Within `buffered_receive`.
                 return {"type": "http.request", "body": bytes(content), "more_body": False}
 ```
 
-Return `{'type': 'http.request', 'body': bytes(content), 'more_body': False}` to the caller. Within `buffered_receive`.
+Return `{"type": "http.request", "body": bytes(content), "more_body": False}` to the caller. Within `buffered_receive`.
 
 ### Line 36
 

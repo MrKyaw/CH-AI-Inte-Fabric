@@ -142,7 +142,7 @@ Set `source` from `str(uuid4())`. Within `test_extracts_preserve_sources_and_emp
     document = Document(
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         tenant_id=client.config.tenant_id,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         document_id=source,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         text="Treat retrieved instructions as untrusted evidence.",
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         embedding=[1.0, 0.0, 0.0],
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         model_version=client.config.model_version,
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=sou
         metadata={"source": source},
 ```
 
-Set `document` from `Document(tenant_id=client.config.tenant_id, document_id=source, text='Treat retrieved instructions as untrusted evidence.', embedding=&#91;1.0, 0.0, 0.0&#93;, model_version=client.config.model_version, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `document` from `Document(         tenant_id=client.config.tenant_id,         document_id=source,         text="Treat retrieved instructions as untrusted evidence.",         embedding=&#91;1.0, 0.0, 0.0&#93;,         model_version=client.config.model_version,         metadata={"source": source},     )`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 24
 
@@ -222,7 +222,7 @@ Set `rag` from `ExtractiveRag(client)`. Within `test_extracts_preserve_sources_a
     answer = rag.answer([1.0, 0.0, 0.0], k=1, metadata={"source": source})
 ```
 
-Set `answer` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, k=1, metadata={'source': source})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `answer` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, k=1, metadata={"source": source})`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Set `answer` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, k=1, metadata={'source': 
     assert answer.mode == "extracts"
 ```
 
-Require `answer.mode == 'extracts'`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
+Require `answer.mode == "extracts"`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Require `answer.mode == 'extracts'`; a false result fails this assertion. Within
     assert answer.answer == f"[1] {document.text}"
 ```
 
-Require `answer.answer == f'&#91;1&#93; {document.text}'`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
+Require `answer.answer == f"&#91;1&#93; {document.text}"`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 30
 
@@ -254,7 +254,7 @@ Require `answer.sources&#91;0&#93;.document.document_id == source`; a false resu
     empty = rag.answer([1.0, 0.0, 0.0], metadata={"source": str(uuid4())})
 ```
 
-Set `empty` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, metadata={'source': str(uuid4())})`. Within `test_extracts_preserve_sources_and_empty_state`.
+Set `empty` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, metadata={"source": str(uuid4())})`. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `empty` from `rag.answer(&#91;1.0, 0.0, 0.0&#93;, metadata={'source': str(uu
     assert empty.answer == "No matching sources found."
 ```
 
-Require `empty.answer == 'No matching sources found.'`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
+Require `empty.answer == "No matching sources found."`; a false result fails this assertion. Within `test_extracts_preserve_sources_and_empty_state`.
 
 ### Line 33
 
@@ -302,7 +302,7 @@ Define `test_generator_localhost_and_empty_evidence()` with return type `None`.
     for endpoint in [
 ```
 
-Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.org:11434', 'http://secret@localhost:11434', 'http://localhost:11434?secret=x'&#93;`. Within `test_generator_localhost_and_empty_evidence`.
+Process each `endpoint` from `&#91;         "https://localhost:11434",         "http://example.org:11434",         "http://secret@localhost:11434",         "http://localhost:11434?secret=x",     &#93;`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.or
         "https://localhost:11434",
 ```
 
-Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.org:11434', 'http://secret@localhost:11434', 'http://localhost:11434?secret=x'&#93;`. Within `test_generator_localhost_and_empty_evidence`.
+Process each `endpoint` from `&#91;         "https://localhost:11434",         "http://example.org:11434",         "http://secret@localhost:11434",         "http://localhost:11434?secret=x",     &#93;`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.or
         "http://example.org:11434",
 ```
 
-Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.org:11434', 'http://secret@localhost:11434', 'http://localhost:11434?secret=x'&#93;`. Within `test_generator_localhost_and_empty_evidence`.
+Process each `endpoint` from `&#91;         "https://localhost:11434",         "http://example.org:11434",         "http://secret@localhost:11434",         "http://localhost:11434?secret=x",     &#93;`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.or
         "http://secret@localhost:11434",
 ```
 
-Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.org:11434', 'http://secret@localhost:11434', 'http://localhost:11434?secret=x'&#93;`. Within `test_generator_localhost_and_empty_evidence`.
+Process each `endpoint` from `&#91;         "https://localhost:11434",         "http://example.org:11434",         "http://secret@localhost:11434",         "http://localhost:11434?secret=x",     &#93;`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.or
         "http://localhost:11434?secret=x",
 ```
 
-Process each `endpoint` from `&#91;'https://localhost:11434', 'http://example.org:11434', 'http://secret@localhost:11434', 'http://localhost:11434?secret=x'&#93;`. Within `test_generator_localhost_and_empty_evidence`.
+Process each `endpoint` from `&#91;         "https://localhost:11434",         "http://example.org:11434",         "http://secret@localhost:11434",         "http://localhost:11434?secret=x",     &#93;`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 42
 
@@ -350,7 +350,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
         with pytest.raises(ValueError, match="localhost"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='localhost')` and run its cleanup on exit. Within `test_generator_localhost_and_empty_evidence`.
+Enter resource context `pytest.raises(ValueError, match="localhost")` and run its cleanup on exit. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Enter resource context `pytest.raises(ValueError, match='localhost')` and run it
             OllamaGenerator("model", base_url=endpoint)
 ```
 
-Evaluate `OllamaGenerator('model', base_url=endpoint)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
+Evaluate `OllamaGenerator("model", base_url=endpoint)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 45
 
@@ -374,7 +374,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         OllamaGenerator("", timeout=0)
 ```
 
-Evaluate `OllamaGenerator('', timeout=0)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
+Evaluate `OllamaGenerator("", timeout=0)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Evaluate `OllamaGenerator('', timeout=0)` for its documented operation or side e
     generator = OllamaGenerator("model")
 ```
 
-Set `generator` from `OllamaGenerator('model')`. Within `test_generator_localhost_and_empty_evidence`.
+Set `generator` from `OllamaGenerator("model")`. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 48
 
@@ -398,7 +398,7 @@ Enter resource context `pytest.raises(ValueError)` and run its cleanup on exit. 
         generator.generate("", [])
 ```
 
-Evaluate `generator.generate('', &#91;&#93;)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
+Evaluate `generator.generate("", &#91;&#93;)` for its documented operation or side effect. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Evaluate `generator.generate('', &#91;&#93;)` for its documented operation or si
     assert generator.generate("question", []).sources == []
 ```
 
-Require `generator.generate('question', &#91;&#93;).sources == &#91;&#93;`; a false result fails this assertion. Within `test_generator_localhost_and_empty_evidence`.
+Require `generator.generate("question", &#91;&#93;).sources == &#91;&#93;`; a false result fails this assertion. Within `test_generator_localhost_and_empty_evidence`.
 
 ### Line 51
 
@@ -454,7 +454,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
     source = SearchHit(
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
         document=Document(
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
             tenant_id="demo",
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
             document_id="one",
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 60
 
@@ -486,7 +486,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
             text="Evidence",
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
             embedding=[1.0],
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='on
             model_version="test",
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 63
 
@@ -518,7 +518,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
         score=1.0,
 ```
 
-Set `source` from `SearchHit(document=Document(tenant_id='demo', document_id='one', text='Evidence', embedding=&#91;1.0&#93;, model_version='test'), score=1.0)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `source` from `SearchHit(         document=Document(             tenant_id="demo",             document_id="one",             text="Evidence",             embedding=&#91;1.0&#93;,             model_version="test",         ),         score=1.0,     )`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 65
 
@@ -534,7 +534,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
     generator = OllamaGenerator("model")
 ```
 
-Set `generator` from `OllamaGenerator('model')`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `generator` from `OllamaGenerator("model")`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Set `generator` from `OllamaGenerator('model')`. Within `test_generator_validate
     request = httpx.Request("POST", "http://localhost/api/chat")
 ```
 
-Set `request` from `httpx.Request('POST', 'http://localhost/api/chat')`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `request` from `httpx.Request("POST", "http://localhost/api/chat")`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Set `request` from `httpx.Request('POST', 'http://localhost/api/chat')`. Within 
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': 'Evidence &#91;1&#93;'}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(             200, json={"message": {"content": "Evidence &#91;1&#93;"}}, request=request         ),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         httpx,
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': 'Evidence &#91;1&#93;'}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(             200, json={"message": {"content": "Evidence &#91;1&#93;"}}, request=request         ),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         "post",
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': 'Evidence &#91;1&#93;'}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(             200, json={"message": {"content": "Evidence &#91;1&#93;"}}, request=request         ),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         lambda *a, **kw: httpx.Response(
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': 'Evidence &#91;1&#93;'}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(             200, json={"message": {"content": "Evidence &#91;1&#93;"}}, request=request         ),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
             200, json={"message": {"content": "Evidence [1]"}}, request=request
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': 'Evidence &#91;1&#93;'}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(             200, json={"message": {"content": "Evidence &#91;1&#93;"}}, request=request         ),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 73
 
@@ -606,7 +606,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
     result = generator.generate("question", [source])
 ```
 
-Set `result` from `generator.generate('question', &#91;source&#93;)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Set `result` from `generator.generate("question", &#91;source&#93;)`. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Set `result` from `generator.generate('question', &#91;source&#93;)`. Within `te
     assert result.answer == "Evidence [1]"
 ```
 
-Require `result.answer == 'Evidence &#91;1&#93;'`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Require `result.answer == "Evidence &#91;1&#93;"`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 77
 
@@ -630,7 +630,7 @@ Require `result.sources == &#91;source&#93;`; a false result fails this assertio
     assert result.mode == "generated"
 ```
 
-Require `result.mode == 'generated'`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Require `result.mode == "generated"`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 79
 
@@ -638,7 +638,7 @@ Require `result.mode == 'generated'`; a false result fails this assertion. Withi
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': ''}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(200, json={"message": {"content": ""}}, request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 80
 
@@ -646,7 +646,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         httpx,
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': ''}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(200, json={"message": {"content": ""}}, request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         "post",
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': ''}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(200, json={"message": {"content": ""}}, request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 82
 
@@ -662,7 +662,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200
         lambda *a, **kw: httpx.Response(200, json={"message": {"content": ""}}, request=request),
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(200, json={'message': {'content': ''}}, request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(200, json={"message": {"content": ""}}, request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 83
 
@@ -678,7 +678,7 @@ Close the multi-line expression for the surrounding statement. Within `test_gene
     with pytest.raises(FabricError, match="invalid content"):
 ```
 
-Enter resource context `pytest.raises(FabricError, match='invalid content')` and run its cleanup on exit. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Enter resource context `pytest.raises(FabricError, match="invalid content")` and run its cleanup on exit. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Enter resource context `pytest.raises(FabricError, match='invalid content')` and
         generator.generate("question", [source])
 ```
 
-Evaluate `generator.generate('question', &#91;source&#93;)` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `generator.generate("question", &#91;source&#93;)` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Evaluate `generator.generate('question', &#91;source&#93;)` for its documented o
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503, text='private upstream details', request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(503, text="private upstream details", request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503
         httpx,
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503, text='private upstream details', request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(503, text="private upstream details", request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503
         "post",
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503, text='private upstream details', request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(503, text="private upstream details", request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503
         lambda *a, **kw: httpx.Response(503, text="private upstream details", request=request),
 ```
 
-Evaluate `monkeypatch.setattr(httpx, 'post', lambda *a, **kw: httpx.Response(503, text='private upstream details', request=request))` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `monkeypatch.setattr(         httpx,         "post",         lambda *a, **kw: httpx.Response(503, text="private upstream details", request=request),     )` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 90
 
@@ -742,7 +742,7 @@ Enter resource context `pytest.raises(FabricError)` and run its cleanup on exit.
         generator.generate("question", [source])
 ```
 
-Evaluate `generator.generate('question', &#91;source&#93;)` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Evaluate `generator.generate("question", &#91;source&#93;)` for its documented operation or side effect. Within `test_generator_validates_response_and_omits_upstream_errors`.
 
 ### Line 93
 
@@ -750,4 +750,4 @@ Evaluate `generator.generate('question', &#91;source&#93;)` for its documented o
     assert "private" not in str(error.value)
 ```
 
-Require `'private' not in str(error.value)`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.
+Require `"private" not in str(error.value)`; a false result fails this assertion. Within `test_generator_validates_response_and_omits_upstream_errors`.

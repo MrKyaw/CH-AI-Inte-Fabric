@@ -26,7 +26,16 @@ jobs:
       - run: uv export --locked --all-extras --no-dev --format requirements-txt --no-hashes --no-emit-project --output-file /tmp/fabric-requirements.txt
       - run: uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirements.txt
       - run: uv build
-      - run: uv venv /tmp/fabric-clean && uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl && /tmp/fabric-clean/bin/python -c "from ai_fabric import FabricConfig; assert FabricConfig().dimensions == 384"
+      - run: |
+          uv venv /tmp/fabric-clean
+          uv pip install --python /tmp/fabric-clean/bin/python dist/*.whl
+          /tmp/fabric-clean/bin/python - <<'PY'
+          import importlib.util
+          from ai_fabric import FabricClient, FabricConfig
+          assert importlib.util.find_spec("numpy") is None
+          with FabricClient(FabricConfig(database="default")) as client:
+              assert client.query("SELECT 1").rows == ((1,),)
+          PY
       - run: uv run fabric init
       - run: docker compose -f infra/compose.yaml --profile workflows up --build -d --wait api
       - run: uv run python tools/verify_workflow.py

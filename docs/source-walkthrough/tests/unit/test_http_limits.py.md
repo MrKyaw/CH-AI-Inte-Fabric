@@ -134,7 +134,7 @@ Close the multi-line expression for the surrounding statement. Within `test_chun
     chunks = deque(
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_body': True}, {'type': 'http.request', 'body': b'456', 'more_body': True}, {'type': 'http.request', 'body': b'unread-tail', 'more_body': False}&#93;)`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": b"123", "more_body": True},             {"type": "http.request", "body": b"456", "more_body": True},             {"type": "http.request", "body": b"unread-tail", "more_body": False},         &#93;     )`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_bod
         [
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_body': True}, {'type': 'http.request', 'body': b'456', 'more_body': True}, {'type': 'http.request', 'body': b'unread-tail', 'more_body': False}&#93;)`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": b"123", "more_body": True},             {"type": "http.request", "body": b"456", "more_body": True},             {"type": "http.request", "body": b"unread-tail", "more_body": False},         &#93;     )`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_bod
             {"type": "http.request", "body": b"123", "more_body": True},
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_body': True}, {'type': 'http.request', 'body': b'456', 'more_body': True}, {'type': 'http.request', 'body': b'unread-tail', 'more_body': False}&#93;)`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": b"123", "more_body": True},             {"type": "http.request", "body": b"456", "more_body": True},             {"type": "http.request", "body": b"unread-tail", "more_body": False},         &#93;     )`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_bod
             {"type": "http.request", "body": b"456", "more_body": True},
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_body': True}, {'type': 'http.request', 'body': b'456', 'more_body': True}, {'type': 'http.request', 'body': b'unread-tail', 'more_body': False}&#93;)`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": b"123", "more_body": True},             {"type": "http.request", "body": b"456", "more_body": True},             {"type": "http.request", "body": b"unread-tail", "more_body": False},         &#93;     )`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_bod
             {"type": "http.request", "body": b"unread-tail", "more_body": False},
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': b'123', 'more_body': True}, {'type': 'http.request', 'body': b'456', 'more_body': True}, {'type': 'http.request', 'body': b'unread-tail', 'more_body': False}&#93;)`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": b"123", "more_body": True},             {"type": "http.request", "body": b"456", "more_body": True},             {"type": "http.request", "body": b"unread-tail", "more_body": False},         &#93;     )`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 21
 
@@ -198,7 +198,7 @@ Set `receive` from `AsyncMock(side_effect=lambda: chunks.popleft())`. Within `te
     send, application = AsyncMock(), AsyncMock()
 ```
 
-Set `(send, application)` from `(AsyncMock(), AsyncMock())`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Set `send, application` from `AsyncMock(), AsyncMock()`. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 25
 
@@ -214,7 +214,7 @@ Set `middleware` from `RequestSizeLimit(application, max_bytes=5)`. Within `test
     await middleware({"type": "http", "headers": headers}, receive, send)
 ```
 
-Evaluate `await middleware({'type': 'http', 'headers': headers}, receive, send)` for its documented operation or side effect. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Evaluate `await middleware({"type": "http", "headers": headers}, receive, send)` for its documented operation or side effect. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 27
 
@@ -254,7 +254,7 @@ Set `messages` from `&#91;call.args&#91;0&#93; for call in send.await_args_list&
     assert messages[0]["type"] == "http.response.start"
 ```
 
-Require `messages&#91;0&#93;&#91;'type'&#93; == 'http.response.start'`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Require `messages&#91;0&#93;&#91;"type"&#93; == "http.response.start"`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Require `messages&#91;0&#93;&#91;'type'&#93; == 'http.response.start'`; a false 
     assert messages[0]["status"] == 413
 ```
 
-Require `messages&#91;0&#93;&#91;'status'&#93; == 413`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Require `messages&#91;0&#93;&#91;"status"&#93; == 413`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Require `messages&#91;0&#93;&#91;'status'&#93; == 413`; a false result fails thi
     assert json.loads(messages[1]["body"]) == {"detail": "request body too large"}
 ```
 
-Require `json.loads(messages&#91;1&#93;&#91;'body'&#93;) == {'detail': 'request body too large'}`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
+Require `json.loads(messages&#91;1&#93;&#91;"body"&#93;) == {"detail": "request body too large"}`; a false result fails this assertion. Within `test_chunked_oversize_is_rejected_before_downstream_app`.
 
 ### Line 34
 
@@ -310,7 +310,7 @@ Define asynchronous `test_small_exact_limit_and_empty_body_forward_once(bodies: 
     chunks = deque(
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body': index < len(bodies) - 1} for index, body in enumerate(bodies)&#93; + &#91;{'type': 'http.disconnect'}&#93;)`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}             for index, body in enumerate(bodies)         &#93;         + &#91;{"type": "http.disconnect"}&#93;     )`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body'
         [
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body': index < len(bodies) - 1} for index, body in enumerate(bodies)&#93; + &#91;{'type': 'http.disconnect'}&#93;)`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}             for index, body in enumerate(bodies)         &#93;         + &#91;{"type": "http.disconnect"}&#93;     )`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body'
             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body': index < len(bodies) - 1} for index, body in enumerate(bodies)&#93; + &#91;{'type': 'http.disconnect'}&#93;)`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}             for index, body in enumerate(bodies)         &#93;         + &#91;{"type": "http.disconnect"}&#93;     )`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body'
             for index, body in enumerate(bodies)
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body': index < len(bodies) - 1} for index, body in enumerate(bodies)&#93; + &#91;{'type': 'http.disconnect'}&#93;)`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}             for index, body in enumerate(bodies)         &#93;         + &#91;{"type": "http.disconnect"}&#93;     )`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 42
 
@@ -350,7 +350,7 @@ Close the multi-line expression for the surrounding statement. Within `test_smal
         + [{"type": "http.disconnect"}]
 ```
 
-Set `chunks` from `deque(&#91;{'type': 'http.request', 'body': body, 'more_body': index < len(bodies) - 1} for index, body in enumerate(bodies)&#93; + &#91;{'type': 'http.disconnect'}&#93;)`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `chunks` from `deque(         &#91;             {"type": "http.request", "body": body, "more_body": index < len(bodies) - 1}             for index, body in enumerate(bodies)         &#93;         + &#91;{"type": "http.disconnect"}&#93;     )`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 44
 
@@ -374,7 +374,7 @@ Set `receive` from `AsyncMock(side_effect=lambda: chunks.popleft())`. Within `te
     scope = {"type": "http"}
 ```
 
-Set `scope` from `{'type': 'http'}`. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Set `scope` from `{"type": "http"}`. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 47
 
@@ -454,7 +454,7 @@ Evaluate `await RequestSizeLimit(downstream, max_bytes=5)(scope, receive, send)`
     assert observed == [
 ```
 
-Require `observed == &#91;{'type': 'http.request', 'body': b''.join(bodies), 'more_body': False}, {'type': 'http.disconnect'}&#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Require `observed == &#91;         {"type": "http.request", "body": b"".join(bodies), "more_body": False},         {"type": "http.disconnect"},     &#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Require `observed == &#91;{'type': 'http.request', 'body': b''.join(bodies), 'mo
         {"type": "http.request", "body": b"".join(bodies), "more_body": False},
 ```
 
-Require `observed == &#91;{'type': 'http.request', 'body': b''.join(bodies), 'more_body': False}, {'type': 'http.disconnect'}&#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Require `observed == &#91;         {"type": "http.request", "body": b"".join(bodies), "more_body": False},         {"type": "http.disconnect"},     &#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Require `observed == &#91;{'type': 'http.request', 'body': b''.join(bodies), 'mo
         {"type": "http.disconnect"},
 ```
 
-Require `observed == &#91;{'type': 'http.request', 'body': b''.join(bodies), 'more_body': False}, {'type': 'http.disconnect'}&#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
+Require `observed == &#91;         {"type": "http.request", "body": b"".join(bodies), "more_body": False},         {"type": "http.disconnect"},     &#93;`; a false result fails this assertion. Within `test_small_exact_limit_and_empty_body_forward_once`.
 
 ### Line 59
 
@@ -526,7 +526,7 @@ Define asynchronous `test_disconnect_during_body_does_not_call_application()` wi
     receive = AsyncMock(
 ```
 
-Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': b'12', 'more_body': True}, {'type': 'http.disconnect'}&#93;)`. Within `test_disconnect_during_body_does_not_call_application`.
+Set `receive` from `AsyncMock(         side_effect=&#91;             {"type": "http.request", "body": b"12", "more_body": True},             {"type": "http.disconnect"},         &#93;     )`. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': 
         side_effect=[
 ```
 
-Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': b'12', 'more_body': True}, {'type': 'http.disconnect'}&#93;)`. Within `test_disconnect_during_body_does_not_call_application`.
+Set `receive` from `AsyncMock(         side_effect=&#91;             {"type": "http.request", "body": b"12", "more_body": True},             {"type": "http.disconnect"},         &#93;     )`. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': 
             {"type": "http.request", "body": b"12", "more_body": True},
 ```
 
-Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': b'12', 'more_body': True}, {'type': 'http.disconnect'}&#93;)`. Within `test_disconnect_during_body_does_not_call_application`.
+Set `receive` from `AsyncMock(         side_effect=&#91;             {"type": "http.request", "body": b"12", "more_body": True},             {"type": "http.disconnect"},         &#93;     )`. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': 
             {"type": "http.disconnect"},
 ```
 
-Set `receive` from `AsyncMock(side_effect=&#91;{'type': 'http.request', 'body': b'12', 'more_body': True}, {'type': 'http.disconnect'}&#93;)`. Within `test_disconnect_during_body_does_not_call_application`.
+Set `receive` from `AsyncMock(         side_effect=&#91;             {"type": "http.request", "body": b"12", "more_body": True},             {"type": "http.disconnect"},         &#93;     )`. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 69
 
@@ -574,7 +574,7 @@ Close the multi-line expression for the surrounding statement. Within `test_disc
     send, application = AsyncMock(), AsyncMock()
 ```
 
-Set `(send, application)` from `(AsyncMock(), AsyncMock())`. Within `test_disconnect_during_body_does_not_call_application`.
+Set `send, application` from `AsyncMock(), AsyncMock()`. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Set `(send, application)` from `(AsyncMock(), AsyncMock())`. Within `test_discon
     await RequestSizeLimit(application, max_bytes=5)({"type": "http"}, receive, send)
 ```
 
-Evaluate `await RequestSizeLimit(application, max_bytes=5)({'type': 'http'}, receive, send)` for its documented operation or side effect. Within `test_disconnect_during_body_does_not_call_application`.
+Evaluate `await RequestSizeLimit(application, max_bytes=5)({"type": "http"}, receive, send)` for its documented operation or side effect. Within `test_disconnect_during_body_does_not_call_application`.
 
 ### Line 73
 
@@ -646,7 +646,7 @@ Define asynchronous `test_non_http_scope_is_passed_through_unchanged(kind: str)`
     scope = {"type": kind}
 ```
 
-Set `scope` from `{'type': kind}`. Within `test_non_http_scope_is_passed_through_unchanged`.
+Set `scope` from `{"type": kind}`. Within `test_non_http_scope_is_passed_through_unchanged`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Set `scope` from `{'type': kind}`. Within `test_non_http_scope_is_passed_through
     receive, send, application = AsyncMock(), AsyncMock(), AsyncMock()
 ```
 
-Set `(receive, send, application)` from `(AsyncMock(), AsyncMock(), AsyncMock())`. Within `test_non_http_scope_is_passed_through_unchanged`.
+Set `receive, send, application` from `AsyncMock(), AsyncMock(), AsyncMock()`. Within `test_non_http_scope_is_passed_through_unchanged`.
 
 ### Line 82
 

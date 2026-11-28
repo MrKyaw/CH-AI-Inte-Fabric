@@ -126,7 +126,7 @@ Define `main()` with return type `None`.
     parser = argparse.ArgumentParser(prog="fabric", description="AI Integration Fabric")
 ```
 
-Set `parser` from `argparse.ArgumentParser(prog='fabric', description='AI Integration Fabric')`. Within `main`.
+Set `parser` from `argparse.ArgumentParser(prog="fabric", description="AI Integration Fabric")`. Within `main`.
 
 ### Line 16
 
@@ -134,7 +134,7 @@ Set `parser` from `argparse.ArgumentParser(prog='fabric', description='AI Integr
     sub = parser.add_subparsers(dest="command", required=True)
 ```
 
-Set `sub` from `parser.add_subparsers(dest='command', required=True)`. Within `main`.
+Set `sub` from `parser.add_subparsers(dest="command", required=True)`. Within `main`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Set `sub` from `parser.add_subparsers(dest='command', required=True)`. Within `m
     sub.add_parser("init", help="initialize schema with administrative credentials")
 ```
 
-Evaluate `sub.add_parser('init', help='initialize schema with administrative credentials')` for its documented operation or side effect. Within `main`.
+Evaluate `sub.add_parser("init", help="initialize schema with administrative credentials")` for its documented operation or side effect. Within `main`.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Evaluate `sub.add_parser('init', help='initialize schema with administrative cre
     for command in ("ingest", "features-load"):
 ```
 
-Process each `command` from `('ingest', 'features-load')`. Within `main`.
+Process each `command` from `("ingest", "features-load")`. Within `main`.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Process each `command` from `('ingest', 'features-load')`. Within `main`.
         sub.add_parser(command).add_argument("file", type=Path)
 ```
 
-Evaluate `sub.add_parser(command).add_argument('file', type=Path)` for its documented operation or side effect. Within `main`.
+Evaluate `sub.add_parser(command).add_argument("file", type=Path)` for its documented operation or side effect. Within `main`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Evaluate `sub.add_parser(command).add_argument('file', type=Path)` for its docum
     for command in ("search", "rag"):
 ```
 
-Process each `command` from `('search', 'rag')`. Within `main`.
+Process each `command` from `("search", "rag")`. Within `main`.
 
 ### Line 21
 
@@ -182,7 +182,7 @@ Set `option` from `sub.add_parser(command)`. Within `main`.
         option.add_argument("--vector", required=True, type=json.loads)
 ```
 
-Evaluate `option.add_argument('--vector', required=True, type=json.loads)` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--vector", required=True, type=json.loads)` for its documented operation or side effect. Within `main`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Evaluate `option.add_argument('--vector', required=True, type=json.loads)` for i
         option.add_argument("--k", default=5, type=int)
 ```
 
-Evaluate `option.add_argument('--k', default=5, type=int)` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--k", default=5, type=int)` for its documented operation or side effect. Within `main`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Evaluate `option.add_argument('--k', default=5, type=int)` for its documented op
     option = sub.add_parser("features-as-of")
 ```
 
-Set `option` from `sub.add_parser('features-as-of')`. Within `main`.
+Set `option` from `sub.add_parser("features-as-of")`. Within `main`.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Set `option` from `sub.add_parser('features-as-of')`. Within `main`.
     option.add_argument("--entity", required=True)
 ```
 
-Evaluate `option.add_argument('--entity', required=True)` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--entity", required=True)` for its documented operation or side effect. Within `main`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Evaluate `option.add_argument('--entity', required=True)` for its documented ope
     option.add_argument("--at", required=True, type=datetime.fromisoformat)
 ```
 
-Evaluate `option.add_argument('--at', required=True, type=datetime.fromisoformat)` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--at", required=True, type=datetime.fromisoformat)` for its documented operation or side effect. Within `main`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Evaluate `option.add_argument('--at', required=True, type=datetime.fromisoformat
     option.add_argument("--names", required=True, nargs="+")
 ```
 
-Evaluate `option.add_argument('--names', required=True, nargs='+')` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--names", required=True, nargs="+")` for its documented operation or side effect. Within `main`.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Evaluate `option.add_argument('--names', required=True, nargs='+')` for its docu
     option = sub.add_parser("serve")
 ```
 
-Set `option` from `sub.add_parser('serve')`. Within `main`.
+Set `option` from `sub.add_parser("serve")`. Within `main`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Set `option` from `sub.add_parser('serve')`. Within `main`.
     option.add_argument("--port", type=int, default=18080)
 ```
 
-Evaluate `option.add_argument('--port', type=int, default=18080)` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--port", type=int, default=18080)` for its documented operation or side effect. Within `main`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Evaluate `option.add_argument('--port', type=int, default=18080)` for its docume
     option.add_argument("--host", default="127.0.0.1")
 ```
 
-Evaluate `option.add_argument('--host', default='127.0.0.1')` for its documented operation or side effect. Within `main`.
+Evaluate `option.add_argument("--host", default="127.0.0.1")` for its documented operation or side effect. Within `main`.
 
 ### Line 31
 
@@ -262,7 +262,7 @@ Set `args` from `parser.parse_args()`. Within `main`.
     if endpoint := os.environ.get("OTEL_EXPORTER_OTLP_ENDPOINT"):
 ```
 
-Select the branch using `(endpoint := os.environ.get('OTEL_EXPORTER_OTLP_ENDPOINT'))`. Within `main`.
+Select the branch using `endpoint := os.environ.get("OTEL_EXPORTER_OTLP_ENDPOINT")`. Within `main`.
 
 ### Line 33
 
@@ -302,7 +302,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
         if args.command == "serve":
 ```
 
-Select the branch using `args.command == 'serve'`. Within `main`.
+Select the branch using `args.command == "serve"`. Within `main`.
 
 ### Line 38
 
@@ -350,7 +350,7 @@ Set `config` from `FabricConfig.from_env()`. Within `main`.
             uvicorn.run(
 ```
 
-Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_concurrency=config.max_concurrency + config.queue_capacity)` for its documented operation or side effect. Within `main`.
+Evaluate `uvicorn.run(                 create_app(config),                 host=args.host,                 port=args.port,                 limit_concurrency=config.max_concurrency + config.queue_capacity,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_
                 create_app(config),
 ```
 
-Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_concurrency=config.max_concurrency + config.queue_capacity)` for its documented operation or side effect. Within `main`.
+Evaluate `uvicorn.run(                 create_app(config),                 host=args.host,                 port=args.port,                 limit_concurrency=config.max_concurrency + config.queue_capacity,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_
                 host=args.host,
 ```
 
-Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_concurrency=config.max_concurrency + config.queue_capacity)` for its documented operation or side effect. Within `main`.
+Evaluate `uvicorn.run(                 create_app(config),                 host=args.host,                 port=args.port,                 limit_concurrency=config.max_concurrency + config.queue_capacity,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_
                 port=args.port,
 ```
 
-Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_concurrency=config.max_concurrency + config.queue_capacity)` for its documented operation or side effect. Within `main`.
+Evaluate `uvicorn.run(                 create_app(config),                 host=args.host,                 port=args.port,                 limit_concurrency=config.max_concurrency + config.queue_capacity,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_
                 limit_concurrency=config.max_concurrency + config.queue_capacity,
 ```
 
-Evaluate `uvicorn.run(create_app(config), host=args.host, port=args.port, limit_concurrency=config.max_concurrency + config.queue_capacity)` for its documented operation or side effect. Within `main`.
+Evaluate `uvicorn.run(                 create_app(config),                 host=args.host,                 port=args.port,                 limit_concurrency=config.max_concurrency + config.queue_capacity,             )` for its documented operation or side effect. Within `main`.
 
 ### Line 48
 
@@ -414,7 +414,7 @@ Set `config` from `FabricConfig.from_env()`. Within `main`.
         if args.command == "init":
 ```
 
-Select the branch using `args.command == 'init'`. Within `main`.
+Select the branch using `args.command == "init"`. Within `main`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Select the branch using `args.command == 'init'`. Within `main`.
             config = config.model_copy(update={"database": "default"})
 ```
 
-Set `config` from `config.model_copy(update={'database': 'default'})`. Within `main`.
+Set `config` from `config.model_copy(update={"database": "default"})`. Within `main`.
 
 ### Line 53
 
@@ -446,7 +446,7 @@ Enter resource context `FabricClient(config)` and run its cleanup on exit. Withi
             if args.command == "init":
 ```
 
-Select the branch using `args.command == 'init'`. Within `main`.
+Select the branch using `args.command == "init"`. Within `main`.
 
 ### Line 56
 
@@ -486,7 +486,7 @@ Evaluate `client.command(sql)` for its documented operation or side effect. With
                 output = {"status": "initialized"}
 ```
 
-Set `output` from `{'status': 'initialized'}`. Within `main`.
+Set `output` from `{"status": "initialized"}`. Within `main`.
 
 ### Line 61
 
@@ -494,7 +494,7 @@ Set `output` from `{'status': 'initialized'}`. Within `main`.
             elif args.command == "ingest":
 ```
 
-Select the branch using `args.command == 'ingest'`. Within `main`.
+Select the branch using `args.command == "ingest"`. Within `main`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Select the branch using `args.command == 'ingest'`. Within `main`.
                 output = client.insert_documents(
 ```
 
-Set `output` from `client.insert_documents(&#91;Document.model_validate(row) for row in json.loads(args.file.read_text())&#93;).model_dump(mode='json')`. Within `main`.
+Set `output` from `client.insert_documents(                     &#91;Document.model_validate(row) for row in json.loads(args.file.read_text())&#93;                 ).model_dump(mode="json")`. Within `main`.
 
 ### Line 63
 
@@ -510,7 +510,7 @@ Set `output` from `client.insert_documents(&#91;Document.model_validate(row) for
                     [Document.model_validate(row) for row in json.loads(args.file.read_text())]
 ```
 
-Set `output` from `client.insert_documents(&#91;Document.model_validate(row) for row in json.loads(args.file.read_text())&#93;).model_dump(mode='json')`. Within `main`.
+Set `output` from `client.insert_documents(                     &#91;Document.model_validate(row) for row in json.loads(args.file.read_text())&#93;                 ).model_dump(mode="json")`. Within `main`.
 
 ### Line 64
 
@@ -526,7 +526,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             elif args.command == "features-load":
 ```
 
-Select the branch using `args.command == 'features-load'`. Within `main`.
+Select the branch using `args.command == "features-load"`. Within `main`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Select the branch using `args.command == 'features-load'`. Within `main`.
                 output = client.insert_features(
 ```
 
-Set `output` from `client.insert_features(&#91;FeatureEvent.model_validate(row) for row in json.loads(args.file.read_text())&#93;).model_dump(mode='json')`. Within `main`.
+Set `output` from `client.insert_features(                     &#91;FeatureEvent.model_validate(row) for row in json.loads(args.file.read_text())&#93;                 ).model_dump(mode="json")`. Within `main`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Set `output` from `client.insert_features(&#91;FeatureEvent.model_validate(row) 
                     [FeatureEvent.model_validate(row) for row in json.loads(args.file.read_text())]
 ```
 
-Set `output` from `client.insert_features(&#91;FeatureEvent.model_validate(row) for row in json.loads(args.file.read_text())&#93;).model_dump(mode='json')`. Within `main`.
+Set `output` from `client.insert_features(                     &#91;FeatureEvent.model_validate(row) for row in json.loads(args.file.read_text())&#93;                 ).model_dump(mode="json")`. Within `main`.
 
 ### Line 68
 
@@ -558,7 +558,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             elif args.command == "features-as-of":
 ```
 
-Select the branch using `args.command == 'features-as-of'`. Within `main`.
+Select the branch using `args.command == "features-as-of"`. Within `main`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Select the branch using `args.command == 'features-as-of'`. Within `main`.
                 output = [
 ```
 
-Set `output` from `&#91;row.model_dump(mode='json') for row in client.get_features_as_of(args.entity, args.names, at=args.at)&#93;`. Within `main`.
+Set `output` from `&#91;                     row.model_dump(mode="json")                     for row in client.get_features_as_of(args.entity, args.names, at=args.at)                 &#93;`. Within `main`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Set `output` from `&#91;row.model_dump(mode='json') for row in client.get_featur
                     row.model_dump(mode="json")
 ```
 
-Set `output` from `&#91;row.model_dump(mode='json') for row in client.get_features_as_of(args.entity, args.names, at=args.at)&#93;`. Within `main`.
+Set `output` from `&#91;                     row.model_dump(mode="json")                     for row in client.get_features_as_of(args.entity, args.names, at=args.at)                 &#93;`. Within `main`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Set `output` from `&#91;row.model_dump(mode='json') for row in client.get_featur
                     for row in client.get_features_as_of(args.entity, args.names, at=args.at)
 ```
 
-Set `output` from `&#91;row.model_dump(mode='json') for row in client.get_features_as_of(args.entity, args.names, at=args.at)&#93;`. Within `main`.
+Set `output` from `&#91;                     row.model_dump(mode="json")                     for row in client.get_features_as_of(args.entity, args.names, at=args.at)                 &#93;`. Within `main`.
 
 ### Line 73
 
@@ -598,7 +598,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             elif args.command == "search":
 ```
 
-Select the branch using `args.command == 'search'`. Within `main`.
+Select the branch using `args.command == "search"`. Within `main`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Select the branch using `args.command == 'search'`. Within `main`.
                 output = [
 ```
 
-Set `output` from `&#91;hit.model_dump(mode='json') for hit in client.search_vectors(args.vector, k=args.k)&#93;`. Within `main`.
+Set `output` from `&#91;                     hit.model_dump(mode="json")                     for hit in client.search_vectors(args.vector, k=args.k)                 &#93;`. Within `main`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Set `output` from `&#91;hit.model_dump(mode='json') for hit in client.search_vec
                     hit.model_dump(mode="json")
 ```
 
-Set `output` from `&#91;hit.model_dump(mode='json') for hit in client.search_vectors(args.vector, k=args.k)&#93;`. Within `main`.
+Set `output` from `&#91;                     hit.model_dump(mode="json")                     for hit in client.search_vectors(args.vector, k=args.k)                 &#93;`. Within `main`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Set `output` from `&#91;hit.model_dump(mode='json') for hit in client.search_vec
                     for hit in client.search_vectors(args.vector, k=args.k)
 ```
 
-Set `output` from `&#91;hit.model_dump(mode='json') for hit in client.search_vectors(args.vector, k=args.k)&#93;`. Within `main`.
+Set `output` from `&#91;                     hit.model_dump(mode="json")                     for hit in client.search_vectors(args.vector, k=args.k)                 &#93;`. Within `main`.
 
 ### Line 78
 
@@ -638,7 +638,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
             else:
 ```
 
-Select the branch using `args.command == 'search'`. Within `main`.
+Select the branch using `args.command == "search"`. Within `main`.
 
 ### Line 80
 
@@ -662,7 +662,7 @@ Separate logical steps without changing execution.
                 output = ExtractiveRag(client).answer(args.vector, k=args.k).model_dump(mode="json")
 ```
 
-Set `output` from `ExtractiveRag(client).answer(args.vector, k=args.k).model_dump(mode='json')`. Within `main`.
+Set `output` from `ExtractiveRag(client).answer(args.vector, k=args.k).model_dump(mode="json")`. Within `main`.
 
 ### Line 83
 
@@ -686,7 +686,7 @@ Handle `(FabricError, ValueError, OSError)` failures in the bounded recovery pat
         print("operation failed; check configuration, input, and service health", file=sys.stderr)
 ```
 
-Evaluate `print('operation failed; check configuration, input, and service health', file=sys.stderr)` for its documented operation or side effect. Within `main`.
+Evaluate `print("operation failed; check configuration, input, and service health", file=sys.stderr)` for its documented operation or side effect. Within `main`.
 
 ### Line 86
 

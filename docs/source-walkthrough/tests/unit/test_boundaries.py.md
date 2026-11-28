@@ -222,7 +222,7 @@ Define `test_http_authentication_and_error_redaction(monkeypatch: pytest.MonkeyP
     config = FabricConfig(dimensions=3, model_version="test")
 ```
 
-Set `config` from `FabricConfig(dimensions=3, model_version='test')`. Within `test_http_authentication_and_error_redaction`.
+Set `config` from `FabricConfig(dimensions=3, model_version="test")`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 28
 
@@ -262,7 +262,7 @@ Set `factory` from `Mock(return_value=transport)`. Within `test_http_authenticat
     monkeypatch.setattr("ai_fabric.api.FabricClient", factory)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its documented operation or side effect. Within `test_http_authentication_and_error_redaction`.
+Evaluate `monkeypatch.setattr("ai_fabric.api.FabricClient", factory)` for its documented operation or side effect. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its do
     token = "synthetic-token-for-unit-tests"
 ```
 
-Set `token` from `'synthetic-token-for-unit-tests'`. Within `test_http_authentication_and_error_redaction`.
+Set `token` from `"synthetic-token-for-unit-tests"`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `token` from `'synthetic-token-for-unit-tests'`. Within `test_http_authentic
     with TestClient(create_app(config, tokens={token: "tenant-a"})) as http:
 ```
 
-Enter resource context `TestClient(create_app(config, tokens={token: 'tenant-a'}))` and run its cleanup on exit. Within `test_http_authentication_and_error_redaction`.
+Enter resource context `TestClient(create_app(config, tokens={token: "tenant-a"}))` and run its cleanup on exit. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Enter resource context `TestClient(create_app(config, tokens={token: 'tenant-a'}
         assert http.get("/health").json() == {"status": "ok"}
 ```
 
-Require `http.get('/health').json() == {'status': 'ok'}`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `http.get("/health").json() == {"status": "ok"}`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Require `http.get('/health').json() == {'status': 'ok'}`; a false result fails t
         for headers in ({}, {"Authorization": token}, {"Authorization": "Bearer wrong"}):
 ```
 
-Process each `headers` from `({}, {'Authorization': token}, {'Authorization': 'Bearer wrong'})`. Within `test_http_authentication_and_error_redaction`.
+Process each `headers` from `({}, {"Authorization": token}, {"Authorization": "Bearer wrong"})`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Process each `headers` from `({}, {'Authorization': token}, {'Authorization': 'B
             assert http.get("/ready", headers=headers).status_code == 401
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 401`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `http.get("/ready", headers=headers).status_code == 401`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Require `http.get('/ready', headers=headers).status_code == 401`; a false result
         headers = {"Authorization": "Bearer " + token}
 ```
 
-Set `headers` from `{'Authorization': 'Bearer ' + token}`. Within `test_http_authentication_and_error_redaction`.
+Set `headers` from `{"Authorization": "Bearer " + token}`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `headers` from `{'Authorization': 'Bearer ' + token}`. Within `test_http_aut
         assert http.get("/ready", headers=headers).status_code == 200
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `http.get("/ready", headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Require `http.get('/ready', headers=headers).status_code == 200`; a false result
         assert factory.call_args.args[0].tenant_id == "tenant-a"
 ```
 
-Require `factory.call_args.args&#91;0&#93;.tenant_id == 'tenant-a'`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `factory.call_args.args&#91;0&#93;.tenant_id == "tenant-a"`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Require `factory.call_args.args&#91;0&#93;.tenant_id == 'tenant-a'`; a false res
         transport.query.side_effect = QueryError("safe outage", query_id="correlation")
 ```
 
-Set `transport.query.side_effect` from `QueryError('safe outage', query_id='correlation')`. Within `test_http_authentication_and_error_redaction`.
+Set `transport.query.side_effect` from `QueryError("safe outage", query_id="correlation")`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Set `transport.query.side_effect` from `QueryError('safe outage', query_id='corr
         response = http.get("/ready", headers=headers)
 ```
 
-Set `response` from `http.get('/ready', headers=headers)`. Within `test_http_authentication_and_error_redaction`.
+Set `response` from `http.get("/ready", headers=headers)`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 43
 
@@ -358,7 +358,7 @@ Require `response.status_code == 503`; a false result fails this assertion. With
         assert response.json() == {"detail": "safe outage", "query_id": "correlation"}
 ```
 
-Require `response.json() == {'detail': 'safe outage', 'query_id': 'correlation'}`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `response.json() == {"detail": "safe outage", "query_id": "correlation"}`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Require `response.json() == {'detail': 'safe outage', 'query_id': 'correlation'}
         transport.search_vectors.side_effect = ValueError("sensitive-query")
 ```
 
-Set `transport.search_vectors.side_effect` from `ValueError('sensitive-query')`. Within `test_http_authentication_and_error_redaction`.
+Set `transport.search_vectors.side_effect` from `ValueError("sensitive-query")`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `transport.search_vectors.side_effect` from `ValueError('sensitive-query')`.
         response = http.post("/search", headers=headers, json={"embedding": [1, 0, 0]})
 ```
 
-Set `response` from `http.post('/search', headers=headers, json={'embedding': &#91;1, 0, 0&#93;})`. Within `test_http_authentication_and_error_redaction`.
+Set `response` from `http.post("/search", headers=headers, json={"embedding": &#91;1, 0, 0&#93;})`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 47
 
@@ -390,7 +390,7 @@ Require `response.status_code == 422`; a false result fails this assertion. With
         assert "sensitive-query" not in response.text
 ```
 
-Require `'sensitive-query' not in response.text`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `"sensitive-query" not in response.text`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Require `'sensitive-query' not in response.text`; a false result fails this asse
         response = http.post(
 ```
 
-Set `response` from `http.post('/search', headers=headers, json={'embedding': 'sensitive-payload-that-must-not-echo'})`. Within `test_http_authentication_and_error_redaction`.
+Set `response` from `http.post(             "/search", headers=headers, json={"embedding": "sensitive-payload-that-must-not-echo"}         )`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `response` from `http.post('/search', headers=headers, json={'embedding': 's
             "/search", headers=headers, json={"embedding": "sensitive-payload-that-must-not-echo"}
 ```
 
-Set `response` from `http.post('/search', headers=headers, json={'embedding': 'sensitive-payload-that-must-not-echo'})`. Within `test_http_authentication_and_error_redaction`.
+Set `response` from `http.post(             "/search", headers=headers, json={"embedding": "sensitive-payload-that-must-not-echo"}         )`. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 51
 
@@ -430,7 +430,7 @@ Require `response.status_code == 422`; a false result fails this assertion. With
         assert "sensitive-payload" not in response.text
 ```
 
-Require `'sensitive-payload' not in response.text`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
+Require `"sensitive-payload" not in response.text`; a false result fails this assertion. Within `test_http_authentication_and_error_redaction`.
 
 ### Line 54
 
@@ -470,7 +470,7 @@ Set `server` from `Mock()`. Within `test_cli_serve_dispatch`.
     monkeypatch.setattr("uvicorn.run", server)
 ```
 
-Evaluate `monkeypatch.setattr('uvicorn.run', server)` for its documented operation or side effect. Within `test_cli_serve_dispatch`.
+Evaluate `monkeypatch.setattr("uvicorn.run", server)` for its documented operation or side effect. Within `test_cli_serve_dispatch`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Evaluate `monkeypatch.setattr('uvicorn.run', server)` for its documented operati
     monkeypatch.setattr(sys, "argv", ["fabric", "serve", "--port", "18081"])
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'serve', '--port', '18081'&#93;)` for its documented operation or side effect. Within `test_cli_serve_dispatch`.
+Evaluate `monkeypatch.setattr(sys, "argv", &#91;"fabric", "serve", "--port", "18081"&#93;)` for its documented operation or side effect. Within `test_cli_serve_dispatch`.
 
 ### Line 60
 
@@ -494,7 +494,7 @@ Evaluate `main()` for its documented operation or side effect. Within `test_cli_
     assert server.call_args.kwargs == {"host": "127.0.0.1", "port": 18081, "limit_concurrency": 20}
 ```
 
-Require `server.call_args.kwargs == {'host': '127.0.0.1', 'port': 18081, 'limit_concurrency': 20}`; a false result fails this assertion. Within `test_cli_serve_dispatch`.
+Require `server.call_args.kwargs == {"host": "127.0.0.1", "port": 18081, "limit_concurrency": 20}`; a false result fails this assertion. Within `test_cli_serve_dispatch`.
 
 ### Line 62
 
@@ -550,7 +550,7 @@ Evaluate `provider.add_span_processor(SimpleSpanProcessor(exporter))` for its do
     monkeypatch.setattr("ai_fabric.telemetry.tracer", provider.get_tracer("unit"))
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.telemetry.tracer', provider.get_tracer('unit'))` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
+Evaluate `monkeypatch.setattr("ai_fabric.telemetry.tracer", provider.get_tracer("unit"))` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.telemetry.tracer', provider.get_tracer(
     duration, failures = Mock(), Mock()
 ```
 
-Set `(duration, failures)` from `(Mock(), Mock())`. Within `test_traces_do_not_capture_sensitive_exception`.
+Set `duration, failures` from `Mock(), Mock()`. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Set `(duration, failures)` from `(Mock(), Mock())`. Within `test_traces_do_not_c
     monkeypatch.setattr("ai_fabric.telemetry.duration", duration)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.telemetry.duration', duration)` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
+Evaluate `monkeypatch.setattr("ai_fabric.telemetry.duration", duration)` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.telemetry.duration', duration)` for its
     monkeypatch.setattr("ai_fabric.telemetry.failures", failures)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.telemetry.failures', failures)` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
+Evaluate `monkeypatch.setattr("ai_fabric.telemetry.failures", failures)` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.telemetry.failures', failures)` for its
     with operation("query"):
 ```
 
-Enter resource context `operation('query')` and run its cleanup on exit. Within `test_traces_do_not_capture_sensitive_exception`.
+Enter resource context `operation("query")` and run its cleanup on exit. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 73
 
@@ -606,7 +606,7 @@ Enter resource context `pytest.raises(RuntimeError)` and run its cleanup on exit
         with operation("query"):
 ```
 
-Enter resource context `operation('query')` and run its cleanup on exit. Within `test_traces_do_not_capture_sensitive_exception`.
+Enter resource context `operation("query")` and run its cleanup on exit. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 76
 
@@ -614,7 +614,7 @@ Enter resource context `operation('query')` and run its cleanup on exit. Within 
             raise RuntimeError("sensitive document and credential")
 ```
 
-Stop this path with `RuntimeError('sensitive document and credential')`; preserve the failure rather than reporting success. Within `test_traces_do_not_capture_sensitive_exception`.
+Stop this path with `RuntimeError("sensitive document and credential")`; preserve the failure rather than reporting success. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 77
 
@@ -638,7 +638,7 @@ Require `len(spans) == 2`; a false result fails this assertion. Within `test_tra
     assert all(not span.events for span in spans)
 ```
 
-Require `all((not span.events for span in spans))`; a false result fails this assertion. Within `test_traces_do_not_capture_sensitive_exception`.
+Require `all(not span.events for span in spans)`; a false result fails this assertion. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 80
 
@@ -646,7 +646,7 @@ Require `all((not span.events for span in spans))`; a false result fails this as
     assert all("sensitive" not in str(span.to_json()) for span in spans)
 ```
 
-Require `all(('sensitive' not in str(span.to_json()) for span in spans))`; a false result fails this assertion. Within `test_traces_do_not_capture_sensitive_exception`.
+Require `all("sensitive" not in str(span.to_json()) for span in spans)`; a false result fails this assertion. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 81
 
@@ -662,7 +662,7 @@ Require `duration.record.call_count == 2`; a false result fails this assertion. 
     failures.add.assert_called_once_with(1, {"fabric.operation": "query"})
 ```
 
-Evaluate `failures.add.assert_called_once_with(1, {'fabric.operation': 'query'})` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
+Evaluate `failures.add.assert_called_once_with(1, {"fabric.operation": "query"})` for its documented operation or side effect. Within `test_traces_do_not_capture_sensitive_exception`.
 
 ### Line 83
 
@@ -718,7 +718,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
     started, release = threading.Event(), threading.Event()
 ```
 
-Set `(started, release)` from `(threading.Event(), threading.Event())`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `started, release` from `threading.Event(), threading.Event()`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 90
 
@@ -758,7 +758,7 @@ Set `factory` from `Mock(return_value=driver)`. Within `test_http_capacity_bound
     monkeypatch.setattr("ai_fabric.api.FabricClient", factory)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its documented operation or side effect. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Evaluate `monkeypatch.setattr("ai_fabric.api.FabricClient", factory)` for its documented operation or side effect. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 95
 
@@ -766,7 +766,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its do
     token = "synthetic-capacity-test-token"
 ```
 
-Set `token` from `'synthetic-capacity-test-token'`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `token` from `"synthetic-capacity-test-token"`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 96
 
@@ -774,7 +774,7 @@ Set `token` from `'synthetic-capacity-test-token'`. Within `test_http_capacity_b
     headers = {"Authorization": "Bearer " + token}
 ```
 
-Set `headers` from `{'Authorization': 'Bearer ' + token}`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `headers` from `{"Authorization": "Bearer " + token}`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 97
 
@@ -830,7 +830,7 @@ Set `driver.query.side_effect` from `blocking_query`. Within `test_http_capacity
     app = create_app(FabricConfig(max_concurrency=1), tokens={token: "demo"})
 ```
 
-Set `app` from `create_app(FabricConfig(max_concurrency=1), tokens={token: 'demo'})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `app` from `create_app(FabricConfig(max_concurrency=1), tokens={token: "demo"})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 104
 
@@ -846,7 +846,7 @@ Enter resource context `TestClient(app), ThreadPoolExecutor(max_workers=1)` and 
         first = workers.submit(http.get, "/ready", headers=headers)
 ```
 
-Set `first` from `workers.submit(http.get, '/ready', headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `first` from `workers.submit(http.get, "/ready", headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 106
 
@@ -870,7 +870,7 @@ Require `started.wait(3)`; a false result fails this assertion. Within `test_htt
             overloaded = http.get("/ready", headers=headers)
 ```
 
-Set `overloaded` from `http.get('/ready', headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `overloaded` from `http.get("/ready", headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 109
 
@@ -886,7 +886,7 @@ Require `overloaded.status_code == 503`; a false result fails this assertion. Wi
             assert overloaded.json() == {"detail": "request capacity exhausted"}
 ```
 
-Require `overloaded.json() == {'detail': 'request capacity exhausted'}`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Require `overloaded.json() == {"detail": "request capacity exhausted"}`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 111
 
@@ -902,7 +902,7 @@ Evaluate `factory.assert_called_once()` for its documented operation or side eff
             assert http.get("/ready").status_code == 401
 ```
 
-Require `http.get('/ready').status_code == 401`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Require `http.get("/ready").status_code == 401`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 113
 
@@ -934,7 +934,7 @@ Require `first.result(timeout=5).status_code == 200`; a false result fails this 
         driver.query.side_effect = QueryError("safe failure")
 ```
 
-Set `driver.query.side_effect` from `QueryError('safe failure')`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `driver.query.side_effect` from `QueryError("safe failure")`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Set `driver.query.side_effect` from `QueryError('safe failure')`. Within `test_h
         failed = http.get("/ready", headers=headers)
 ```
 
-Set `failed` from `http.get('/ready', headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `failed` from `http.get("/ready", headers=headers)`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 118
 
@@ -966,7 +966,7 @@ Set `driver.query.side_effect` from `None`. Within `test_http_capacity_bounds_cl
         assert http.get("/ready", headers=headers).status_code == 200
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Require `http.get("/ready", headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 121
 
@@ -982,7 +982,7 @@ Require `factory.call_count == 3`; a false result fails this assertion. Within `
         invalid = http.post(
 ```
 
-Set `invalid` from `http.post('/documents', headers=headers, json={'documents': &#91;{'text': 'sensitive-document-that-must-not-echo'}&#93;})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `invalid` from `http.post(             "/documents",             headers=headers,             json={"documents": &#91;{"text": "sensitive-document-that-must-not-echo"}&#93;},         )`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 123
 
@@ -990,7 +990,7 @@ Set `invalid` from `http.post('/documents', headers=headers, json={'documents': 
             "/documents",
 ```
 
-Set `invalid` from `http.post('/documents', headers=headers, json={'documents': &#91;{'text': 'sensitive-document-that-must-not-echo'}&#93;})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `invalid` from `http.post(             "/documents",             headers=headers,             json={"documents": &#91;{"text": "sensitive-document-that-must-not-echo"}&#93;},         )`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 124
 
@@ -998,7 +998,7 @@ Set `invalid` from `http.post('/documents', headers=headers, json={'documents': 
             headers=headers,
 ```
 
-Set `invalid` from `http.post('/documents', headers=headers, json={'documents': &#91;{'text': 'sensitive-document-that-must-not-echo'}&#93;})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `invalid` from `http.post(             "/documents",             headers=headers,             json={"documents": &#91;{"text": "sensitive-document-that-must-not-echo"}&#93;},         )`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 125
 
@@ -1006,7 +1006,7 @@ Set `invalid` from `http.post('/documents', headers=headers, json={'documents': 
             json={"documents": [{"text": "sensitive-document-that-must-not-echo"}]},
 ```
 
-Set `invalid` from `http.post('/documents', headers=headers, json={'documents': &#91;{'text': 'sensitive-document-that-must-not-echo'}&#93;})`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Set `invalid` from `http.post(             "/documents",             headers=headers,             json={"documents": &#91;{"text": "sensitive-document-that-must-not-echo"}&#93;},         )`. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 126
 
@@ -1030,7 +1030,7 @@ Require `invalid.status_code == 422`; a false result fails this assertion. Withi
         assert "sensitive-document" not in invalid.text
 ```
 
-Require `'sensitive-document' not in invalid.text`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Require `"sensitive-document" not in invalid.text`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 129
 
@@ -1038,7 +1038,7 @@ Require `'sensitive-document' not in invalid.text`; a false result fails this as
         assert http.get("/ready", headers=headers).status_code == 200
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
+Require `http.get("/ready", headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_bounds_clients_and_releases_after_error`.
 
 ### Line 130
 
@@ -1110,7 +1110,7 @@ Set `driver.__exit__` from `Mock(return_value=False)`. Within `test_http_capacit
     factory = Mock(side_effect=[QueryError("safe connection failure"), driver])
 ```
 
-Set `factory` from `Mock(side_effect=&#91;QueryError('safe connection failure'), driver&#93;)`. Within `test_http_capacity_recovers_after_constructor_failure`.
+Set `factory` from `Mock(side_effect=&#91;QueryError("safe connection failure"), driver&#93;)`. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 139
 
@@ -1118,7 +1118,7 @@ Set `factory` from `Mock(side_effect=&#91;QueryError('safe connection failure'),
     monkeypatch.setattr("ai_fabric.api.FabricClient", factory)
 ```
 
-Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its documented operation or side effect. Within `test_http_capacity_recovers_after_constructor_failure`.
+Evaluate `monkeypatch.setattr("ai_fabric.api.FabricClient", factory)` for its documented operation or side effect. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 140
 
@@ -1126,7 +1126,7 @@ Evaluate `monkeypatch.setattr('ai_fabric.api.FabricClient', factory)` for its do
     token = "synthetic-recovery-test-token"
 ```
 
-Set `token` from `'synthetic-recovery-test-token'`. Within `test_http_capacity_recovers_after_constructor_failure`.
+Set `token` from `"synthetic-recovery-test-token"`. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 141
 
@@ -1134,7 +1134,7 @@ Set `token` from `'synthetic-recovery-test-token'`. Within `test_http_capacity_r
     headers = {"Authorization": "Bearer " + token}
 ```
 
-Set `headers` from `{'Authorization': 'Bearer ' + token}`. Within `test_http_capacity_recovers_after_constructor_failure`.
+Set `headers` from `{"Authorization": "Bearer " + token}`. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 142
 
@@ -1142,7 +1142,7 @@ Set `headers` from `{'Authorization': 'Bearer ' + token}`. Within `test_http_cap
     app = create_app(FabricConfig(max_concurrency=1), tokens={token: "demo"})
 ```
 
-Set `app` from `create_app(FabricConfig(max_concurrency=1), tokens={token: 'demo'})`. Within `test_http_capacity_recovers_after_constructor_failure`.
+Set `app` from `create_app(FabricConfig(max_concurrency=1), tokens={token: "demo"})`. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 143
 
@@ -1158,7 +1158,7 @@ Enter resource context `TestClient(app)` and run its cleanup on exit. Within `te
         assert http.get("/ready", headers=headers).status_code == 503
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 503`; a false result fails this assertion. Within `test_http_capacity_recovers_after_constructor_failure`.
+Require `http.get("/ready", headers=headers).status_code == 503`; a false result fails this assertion. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 145
 
@@ -1166,7 +1166,7 @@ Require `http.get('/ready', headers=headers).status_code == 503`; a false result
         assert http.get("/ready", headers=headers).status_code == 200
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_recovers_after_constructor_failure`.
+Require `http.get("/ready", headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_capacity_recovers_after_constructor_failure`.
 
 ### Line 146
 

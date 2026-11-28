@@ -4,7 +4,7 @@ Generated; edit the source or generator, then regenerate.
 
 Purpose: the behavior defined by this source file.
 
-SHA-256: `dfe4845cc9b1b531d62272416f715da4e499a92956d117be818b0da2257f2d77` · 92 source lines.
+SHA-256: `b3604da582d3a49e7fd6681fdd807f3ad0dbf2bbf2122e5d2a38dae7d1e6e8cf` · 92 source lines.
 
 [Source](../../../infra/compose.yaml) · [Walkthrough index](../index.md)
 
@@ -219,10 +219,10 @@ Set `KAFKA_LISTENERS` to `CONTROLLER://:9093,INTERNAL://:9092,EXTERNAL://:19092`
 ### Line 27
 
 ```text
-      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://localhost:19092
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://127.0.0.1:19092
 ```
 
-Set `KAFKA_ADVERTISED_LISTENERS` to `INTERNAL://kafka:9092,EXTERNAL://localhost:19092` in `environment`.
+Set `KAFKA_ADVERTISED_LISTENERS` to `INTERNAL://kafka:9092,EXTERNAL://127.0.0.1:19092` in `environment`.
 
 ### Line 28
 

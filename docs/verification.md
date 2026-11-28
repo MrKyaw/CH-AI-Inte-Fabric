@@ -1,6 +1,6 @@
 # Verification record
 
-Local verification completed for the initial prototype during the 2026-11-27 America/Toronto session. The full acceptance suite passed with no skipped tests. Results below describe this local environment and the declared synthetic scenarios; they are not a universal correctness guarantee or production-readiness claim.
+Local verification completed for the initial prototype during the 2026-11-27–28 America/Toronto session. The full acceptance suite passed with no skipped tests. Results below describe this local environment and the declared synthetic scenarios; they are not a universal correctness guarantee or production-readiness claim.
 
 Source identities are recorded in the [blueprint inventory](blueprint-inventory.md) and generated [source manifest](source-walkthrough/manifest.json). Dependency versions are locked in `uv.lock`; service images are pinned by digest in `infra/compose.yaml`.
 
@@ -11,10 +11,10 @@ Host: macOS on ARM64, Python 3.12.13, Docker 28.3.2. Docker's VM had 4 GiB memor
 | Check | Observed result |
 |---|---|
 | Complete source archive review | All 13 Markdown documents decoded and read in full; archive/file hashes recorded |
-| `FABRIC_INTEGRATION=1 .venv/bin/pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85 -q` | **60 passed, 0 skipped**, 189.97 seconds |
+| `FABRIC_INTEGRATION=1 .venv/bin/pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85 -q` | **63 passed, 0 skipped**, 112.81 seconds |
 | Coverage | **95.95% combined line/branch coverage**, exceeding the 85% floor; 771/804 executable lines and 177/184 branches covered |
 | Ruff lint | `ruff check .` passed |
-| Ruff formatting | `ruff format --check .` passed; 108 files checked in the final runtime check |
+| Ruff formatting | `ruff format --check .` passed; 110 files checked in the final check |
 | Static types | `mypy` passed for 17 source files |
 | Real storage and domain boundaries | Full suite exercised query/insert and tabular round trips, retrieval, tenant row policies, feature cutoffs/freshness, deadlines, unavailable server, concurrency, startup/shutdown/cancellation, overload and HTTP byte limits |
 | Framework contracts | Pinned LangChain/LlamaIndex interfaces exercised with real database ingestion/retrieval |
@@ -23,10 +23,10 @@ Host: macOS on ARM64, Python 3.12.13, Docker 28.3.2. Docker's VM had 4 GiB memor
 | n8n workflow | Real import and execution passed; four expected nodes and final `n8n-example` cited-extract response validated |
 | Scheduler | Two iterations with zero interval completed; missing feature remained explicit `None` |
 | Telemetry | Local collector debug output received one trace and one metric from a successful `SELECT 1` through the opt-in exporter; suite checked payload-free instrumentation |
-| Build and clean installation | Final `uv build` passed; wheel reinstalled into a clean environment and imported successfully, including default `max_query_threads == 2` |
+| Build and clean installation | Final `uv build` passed; a fresh core-only wheel installation queried the real database successfully without NumPy or AI frameworks, including default `max_query_threads == 2` |
 | Locked runtime dependency audit | 110 dependencies audited, **0 known reported vulnerabilities** in the final scan; raw [audit report](../benchmarks/results/dependency-audit.json) |
 | Source documentation | Walkthrough generation/check and local Markdown destination validation passed; regenerate after executable/configuration changes |
-| GitHub Actions | Pending the initial push/run at the time of this local record; see [verify workflow runs](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/workflows/ci.yml). A local pass is not a CI pass |
+| GitHub Actions | Initial run passed 60 tests but rejected patch-dependent generated pages; corrected follow-up verification pending; see [verify workflow runs](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/workflows/ci.yml). A local pass is not a CI pass |
 
 The full-suite command used the already synchronized Python environment. Reproduction through uv is `FABRIC_INTEGRATION=1 uv run pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85 -q`, after starting the real database/Kafka and satisfying model-download prerequisites. See [testing](testing.md) for setup and focused commands.
 
@@ -59,8 +59,11 @@ The query plan names `vector_idx` as a skip index but retains all five candidate
 - The first n8n attempt timed out during import after 300 seconds, before workflow assertions. Its [failure record](../benchmarks/results/n8n-first-attempt.json) is retained. Restricting enabled nodes to the manual trigger/HTTP request and disabling community packages allowed the actual workflow to run. The [successful record](../benchmarks/results/n8n.json) records all four nodes and the expected final source/mode.
 - An ANN held-out setup attempt hit a 15-second socket timeout during index materialization under concurrent acceptance load; no recall was measured in that attempt. The [failure record](../benchmarks/results/ann-heldout-failed.json) is retained. The later isolated run used a 120-second timeout and produced the reported held-out measurements.
 
+- The [initial Linux CI run](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/runs/46109690442) passed all 60 original tests in 16.58 seconds, then rejected two generated pages because Python 3.12.3 printed f-strings differently from Python 3.12.13. The generator now preserves authored expression spelling, with three regression cases and checks under both patch versions. The [initial CI record](../benchmarks/results/ci-initial.json) retains the failure.
+- A later local rerun passed 62 tests but failed Kafka replay: broker metadata advertised `localhost`, which intermittently resolved to IPv6 while the host port was bound on IPv4. The broker now advertises `127.0.0.1`; the replay assertion and deadline remain unchanged. The [failure record](../benchmarks/results/kafka-ipv6-failed.json) retains this observation.
+
 ## Unverified or excluded claims
 
 Optional Ollama generation was contract-tested but not exercised with a real downloaded language model. Verified remote TLS behavior was not tested against an external live endpoint; local configuration/transport checks do not substitute for that test. The 100,000/1,000,000-row scales were not benchmarked. No production deployment, independent security review, cloud integration, compliance assessment, package release, or universal correctness guarantee is asserted.
 
-Commit/push completion and the GitHub Actions verdict must be recorded for the delivered revision after the authorized repository operation; this local verification record does not predeclare them successful.
+The implementation was pushed to `main` as commit `9670223`. The subsequent portability, optional-dependency, and advertised-address corrections retain their independent regression evidence; their GitHub Actions verdict is recorded separately from the local pass.

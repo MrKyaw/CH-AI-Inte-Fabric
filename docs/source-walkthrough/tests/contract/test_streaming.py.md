@@ -118,7 +118,7 @@ Define `document()` with return type `Document`.
     return Document(
 ```
 
-Return `Document(tenant_id='demo', document_id='stable', text='payload', embedding=&#91;1&#93;, model_version='test')` to the caller. Within `document`.
+Return `Document(         tenant_id="demo", document_id="stable", text="payload", embedding=&#91;1&#93;, model_version="test"     )` to the caller. Within `document`.
 
 ### Line 15
 
@@ -126,7 +126,7 @@ Return `Document(tenant_id='demo', document_id='stable', text='payload', embeddi
         tenant_id="demo", document_id="stable", text="payload", embedding=[1], model_version="test"
 ```
 
-Return `Document(tenant_id='demo', document_id='stable', text='payload', embedding=&#91;1&#93;, model_version='test')` to the caller. Within `document`.
+Return `Document(         tenant_id="demo", document_id="stable", text="payload", embedding=&#91;1&#93;, model_version="test"     )` to the caller. Within `document`.
 
 ### Line 16
 
@@ -214,7 +214,7 @@ Define `__init__(self, config: dict&#91;str, Any&#93;)` with return type `None`.
             assert config["enable.idempotence"] is True
 ```
 
-Require `config&#91;'enable.idempotence'&#93; is True`; a false result fails this assertion. Within `__init__`.
+Require `config&#91;"enable.idempotence"&#93; is True`; a false result fails this assertion. Within `__init__`.
 
 ### Line 27
 
@@ -238,7 +238,7 @@ Define `produce(self, topic: str, **kwargs: Any)` with return type `None`.
             assert kwargs["key"] == b"demo:stable:0"
 ```
 
-Require `kwargs&#91;'key'&#93; == b'demo:stable:0'`; a false result fails this assertion. Within `produce`.
+Require `kwargs&#91;"key"&#93; == b"demo:stable:0"`; a false result fails this assertion. Within `produce`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Require `kwargs&#91;'key'&#93; == b'demo:stable:0'`; a false result fails this a
             assert Document.model_validate_json(kwargs["value"]).document_id == "stable"
 ```
 
-Require `Document.model_validate_json(kwargs&#91;'value'&#93;).document_id == 'stable'`; a false result fails this assertion. Within `produce`.
+Require `Document.model_validate_json(kwargs&#91;"value"&#93;).document_id == "stable"`; a false result fails this assertion. Within `produce`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Require `Document.model_validate_json(kwargs&#91;'value'&#93;).document_id == 's
             calls.append("produce")
 ```
 
-Evaluate `calls.append('produce')` for its documented operation or side effect. Within `produce`.
+Evaluate `calls.append("produce")` for its documented operation or side effect. Within `produce`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Evaluate `calls.append('produce')` for its documented operation or side effect. 
             kwargs["on_delivery"](None, None)
 ```
 
-Evaluate `kwargs&#91;'on_delivery'&#93;(None, None)` for its documented operation or side effect. Within `produce`.
+Evaluate `kwargs&#91;"on_delivery"&#93;(None, None)` for its documented operation or side effect. Within `produce`.
 
 ### Line 33
 
@@ -286,7 +286,7 @@ Define `poll(self, timeout: float)` with return type `None`.
             calls.append("poll")
 ```
 
-Evaluate `calls.append('poll')` for its documented operation or side effect. Within `poll`.
+Evaluate `calls.append("poll")` for its documented operation or side effect. Within `poll`.
 
 ### Line 36
 
@@ -310,7 +310,7 @@ Define `flush(self, timeout: float)` with return type `int`.
             calls.append("flush")
 ```
 
-Evaluate `calls.append('flush')` for its documented operation or side effect. Within `flush`.
+Evaluate `calls.append("flush")` for its documented operation or side effect. Within `flush`.
 
 ### Line 39
 
@@ -334,7 +334,7 @@ Separate logical steps without changing execution.
     monkeypatch.setattr(confluent_kafka, "Producer", Producer)
 ```
 
-Evaluate `monkeypatch.setattr(confluent_kafka, 'Producer', Producer)` for its documented operation or side effect. Within `test_publisher_requires_delivery_acknowledgement`.
+Evaluate `monkeypatch.setattr(confluent_kafka, "Producer", Producer)` for its documented operation or side effect. Within `test_publisher_requires_delivery_acknowledgement`.
 
 ### Line 42
 
@@ -350,7 +350,7 @@ Require `publish_documents(&#91;document()&#93;) == 1`; a false result fails thi
     assert calls == ["produce", "poll", "flush"]
 ```
 
-Require `calls == &#91;'produce', 'poll', 'flush'&#93;`; a false result fails this assertion. Within `test_publisher_requires_delivery_acknowledgement`.
+Require `calls == &#91;"produce", "poll", "flush"&#93;`; a false result fails this assertion. Within `test_publisher_requires_delivery_acknowledgement`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Require `calls == &#91;'produce', 'poll', 'flush'&#93;`; a false result fails th
     monkeypatch.setattr(Producer, "flush", lambda self, timeout: 1)
 ```
 
-Evaluate `monkeypatch.setattr(Producer, 'flush', lambda self, timeout: 1)` for its documented operation or side effect. Within `test_publisher_requires_delivery_acknowledgement`.
+Evaluate `monkeypatch.setattr(Producer, "flush", lambda self, timeout: 1)` for its documented operation or side effect. Within `test_publisher_requires_delivery_acknowledgement`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Evaluate `monkeypatch.setattr(Producer, 'flush', lambda self, timeout: 1)` for i
     with pytest.raises(FabricError, match="ambiguous"):
 ```
 
-Enter resource context `pytest.raises(FabricError, match='ambiguous')` and run its cleanup on exit. Within `test_publisher_requires_delivery_acknowledgement`.
+Enter resource context `pytest.raises(FabricError, match="ambiguous")` and run its cleanup on exit. Within `test_publisher_requires_delivery_acknowledgement`.
 
 ### Line 46
 
@@ -494,7 +494,7 @@ Define `__init__(self, config: dict&#91;str, Any&#93;)` with return type `None`.
             assert config["enable.auto.commit"] is False
 ```
 
-Require `config&#91;'enable.auto.commit'&#93; is False`; a false result fails this assertion. Within `__init__`.
+Require `config&#91;"enable.auto.commit"&#93; is False`; a false result fails this assertion. Within `__init__`.
 
 ### Line 62
 
@@ -502,7 +502,7 @@ Require `config&#91;'enable.auto.commit'&#93; is False`; a false result fails th
             assert config["enable.auto.offset.store"] is False
 ```
 
-Require `config&#91;'enable.auto.offset.store'&#93; is False`; a false result fails this assertion. Within `__init__`.
+Require `config&#91;"enable.auto.offset.store"&#93; is False`; a false result fails this assertion. Within `__init__`.
 
 ### Line 63
 
@@ -526,7 +526,7 @@ Define `subscribe(self, topics: list&#91;str&#93;)` with return type `None`.
             calls.append("subscribe")
 ```
 
-Evaluate `calls.append('subscribe')` for its documented operation or side effect. Within `subscribe`.
+Evaluate `calls.append("subscribe")` for its documented operation or side effect. Within `subscribe`.
 
 ### Line 66
 
@@ -574,7 +574,7 @@ Define `commit(self, **kwargs: Any)` with return type `None`.
             assert kwargs["asynchronous"] is False
 ```
 
-Require `kwargs&#91;'asynchronous'&#93; is False`; a false result fails this assertion. Within `commit`.
+Require `kwargs&#91;"asynchronous"&#93; is False`; a false result fails this assertion. Within `commit`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Require `kwargs&#91;'asynchronous'&#93; is False`; a false result fails this ass
             calls.append("commit")
 ```
 
-Evaluate `calls.append('commit')` for its documented operation or side effect. Within `commit`.
+Evaluate `calls.append("commit")` for its documented operation or side effect. Within `commit`.
 
 ### Line 73
 
@@ -606,7 +606,7 @@ Define `close(self)` with return type `None`.
             calls.append("close")
 ```
 
-Evaluate `calls.append('close')` for its documented operation or side effect. Within `close`.
+Evaluate `calls.append("close")` for its documented operation or side effect. Within `close`.
 
 ### Line 76
 
@@ -622,7 +622,7 @@ Separate logical steps without changing execution.
     monkeypatch.setattr(confluent_kafka, "Consumer", Consumer)
 ```
 
-Evaluate `monkeypatch.setattr(confluent_kafka, 'Consumer', Consumer)` for its documented operation or side effect. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Evaluate `monkeypatch.setattr(confluent_kafka, "Consumer", Consumer)` for its documented operation or side effect. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 78
 
@@ -630,7 +630,7 @@ Evaluate `monkeypatch.setattr(confluent_kafka, 'Consumer', Consumer)` for its do
     client: Any = SimpleNamespace(insert_documents=lambda docs: calls.append("database_ack"))
 ```
 
-Declare `client` as `Any` with `SimpleNamespace(insert_documents=lambda docs: calls.append('database_ack'))`. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Declare `client` as `Any` with `SimpleNamespace(insert_documents=lambda docs: calls.append("database_ack"))`. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 79
 
@@ -646,7 +646,7 @@ Require `replay_documents(client, max_messages=1) == 1`; a false result fails th
     assert calls == ["subscribe", "database_ack", "commit", "close"]
 ```
 
-Require `calls == &#91;'subscribe', 'database_ack', 'commit', 'close'&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Require `calls == &#91;"subscribe", "database_ack", "commit", "close"&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 81
 
@@ -662,7 +662,7 @@ Evaluate `calls.clear()` for its documented operation or side effect. Within `te
     messages.append(SimpleNamespace(error=lambda: None, value=lambda: b"not valid JSON"))
 ```
 
-Evaluate `messages.append(SimpleNamespace(error=lambda: None, value=lambda: b'not valid JSON'))` for its documented operation or side effect. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Evaluate `messages.append(SimpleNamespace(error=lambda: None, value=lambda: b"not valid JSON"))` for its documented operation or side effect. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Evaluate `messages.append(SimpleNamespace(error=lambda: None, value=lambda: b'no
     with pytest.raises(FabricError, match="schema"):
 ```
 
-Enter resource context `pytest.raises(FabricError, match='schema')` and run its cleanup on exit. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Enter resource context `pytest.raises(FabricError, match="schema")` and run its cleanup on exit. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 84
 
@@ -686,7 +686,7 @@ Evaluate `replay_documents(client, max_messages=1)` for its documented operation
     assert calls == ["subscribe", "close"]
 ```
 
-Require `calls == &#91;'subscribe', 'close'&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Require `calls == &#91;"subscribe", "close"&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 86
 
@@ -726,7 +726,7 @@ Define `uncertain_write(docs: list&#91;Document&#93;)` with return type `None`.
         calls.append("write_attempt")
 ```
 
-Evaluate `calls.append('write_attempt')` for its documented operation or side effect. Within `uncertain_write`.
+Evaluate `calls.append("write_attempt")` for its documented operation or side effect. Within `uncertain_write`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Evaluate `calls.append('write_attempt')` for its documented operation or side ef
         raise AmbiguousWriteError("uncertain")
 ```
 
-Stop this path with `AmbiguousWriteError('uncertain')`; preserve the failure rather than reporting success. Within `uncertain_write`.
+Stop this path with `AmbiguousWriteError("uncertain")`; preserve the failure rather than reporting success. Within `uncertain_write`.
 
 ### Line 92
 
@@ -774,7 +774,7 @@ Evaluate `replay_documents(client, max_messages=1)` for its documented operation
     assert calls == ["subscribe", "write_attempt", "close"]
 ```
 
-Require `calls == &#91;'subscribe', 'write_attempt', 'close'&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
+Require `calls == &#91;"subscribe", "write_attempt", "close"&#93;`; a false result fails this assertion. Within `test_consumer_commits_only_after_database_ack_and_closes`.
 
 ### Line 97
 
@@ -870,7 +870,7 @@ Declare `calls` as `list&#91;str&#93;` with `&#91;&#93;`. Within `test_invalid_b
     consumer = SimpleNamespace(
 ```
 
-Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload), commit=lambda **kwargs: calls.append('commit'), close=lambda: calls.append('close'))`. Within `test_invalid_broker_records_never_commit`.
+Set `consumer` from `SimpleNamespace(         subscribe=lambda topics: None,         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),         commit=lambda **kwargs: calls.append("commit"),         close=lambda: calls.append("close"),     )`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 109
 
@@ -878,7 +878,7 @@ Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda 
         subscribe=lambda topics: None,
 ```
 
-Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload), commit=lambda **kwargs: calls.append('commit'), close=lambda: calls.append('close'))`. Within `test_invalid_broker_records_never_commit`.
+Set `consumer` from `SimpleNamespace(         subscribe=lambda topics: None,         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),         commit=lambda **kwargs: calls.append("commit"),         close=lambda: calls.append("close"),     )`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 110
 
@@ -886,7 +886,7 @@ Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda 
         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),
 ```
 
-Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload), commit=lambda **kwargs: calls.append('commit'), close=lambda: calls.append('close'))`. Within `test_invalid_broker_records_never_commit`.
+Set `consumer` from `SimpleNamespace(         subscribe=lambda topics: None,         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),         commit=lambda **kwargs: calls.append("commit"),         close=lambda: calls.append("close"),     )`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 111
 
@@ -894,7 +894,7 @@ Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda 
         commit=lambda **kwargs: calls.append("commit"),
 ```
 
-Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload), commit=lambda **kwargs: calls.append('commit'), close=lambda: calls.append('close'))`. Within `test_invalid_broker_records_never_commit`.
+Set `consumer` from `SimpleNamespace(         subscribe=lambda topics: None,         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),         commit=lambda **kwargs: calls.append("commit"),         close=lambda: calls.append("close"),     )`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 112
 
@@ -902,7 +902,7 @@ Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda 
         close=lambda: calls.append("close"),
 ```
 
-Set `consumer` from `SimpleNamespace(subscribe=lambda topics: None, poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload), commit=lambda **kwargs: calls.append('commit'), close=lambda: calls.append('close'))`. Within `test_invalid_broker_records_never_commit`.
+Set `consumer` from `SimpleNamespace(         subscribe=lambda topics: None,         poll=lambda timeout: SimpleNamespace(error=lambda: None, value=lambda: payload),         commit=lambda **kwargs: calls.append("commit"),         close=lambda: calls.append("close"),     )`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 113
 
@@ -918,7 +918,7 @@ Close the multi-line expression for the surrounding statement. Within `test_inva
     monkeypatch.setattr(confluent_kafka, "Consumer", lambda config: consumer)
 ```
 
-Evaluate `monkeypatch.setattr(confluent_kafka, 'Consumer', lambda config: consumer)` for its documented operation or side effect. Within `test_invalid_broker_records_never_commit`.
+Evaluate `monkeypatch.setattr(confluent_kafka, "Consumer", lambda config: consumer)` for its documented operation or side effect. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 115
 
@@ -926,7 +926,7 @@ Evaluate `monkeypatch.setattr(confluent_kafka, 'Consumer', lambda config: consum
     client: Any = SimpleNamespace(insert_documents=lambda docs: calls.append("write"))
 ```
 
-Declare `client` as `Any` with `SimpleNamespace(insert_documents=lambda docs: calls.append('write'))`. Within `test_invalid_broker_records_never_commit`.
+Declare `client` as `Any` with `SimpleNamespace(insert_documents=lambda docs: calls.append("write"))`. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 116
 
@@ -950,7 +950,7 @@ Evaluate `replay_documents(client, max_messages=1)` for its documented operation
     assert calls == ["close"]
 ```
 
-Require `calls == &#91;'close'&#93;`; a false result fails this assertion. Within `test_invalid_broker_records_never_commit`.
+Require `calls == &#91;"close"&#93;`; a false result fails this assertion. Within `test_invalid_broker_records_never_commit`.
 
 ### Line 119
 
@@ -1014,7 +1014,7 @@ Separate logical steps without changing execution.
     producer = SimpleNamespace(
 ```
 
-Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;'on_delivery'&#93;('broker error', None), poll=lambda timeout: None, flush=lambda timeout: 0)`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Set `producer` from `SimpleNamespace(         produce=lambda topic, **kwargs: kwargs&#91;"on_delivery"&#93;("broker error", None),         poll=lambda timeout: None,         flush=lambda timeout: 0,     )`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 127
 
@@ -1022,7 +1022,7 @@ Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;
         produce=lambda topic, **kwargs: kwargs["on_delivery"]("broker error", None),
 ```
 
-Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;'on_delivery'&#93;('broker error', None), poll=lambda timeout: None, flush=lambda timeout: 0)`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Set `producer` from `SimpleNamespace(         produce=lambda topic, **kwargs: kwargs&#91;"on_delivery"&#93;("broker error", None),         poll=lambda timeout: None,         flush=lambda timeout: 0,     )`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 128
 
@@ -1030,7 +1030,7 @@ Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;
         poll=lambda timeout: None,
 ```
 
-Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;'on_delivery'&#93;('broker error', None), poll=lambda timeout: None, flush=lambda timeout: 0)`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Set `producer` from `SimpleNamespace(         produce=lambda topic, **kwargs: kwargs&#91;"on_delivery"&#93;("broker error", None),         poll=lambda timeout: None,         flush=lambda timeout: 0,     )`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 129
 
@@ -1038,7 +1038,7 @@ Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;
         flush=lambda timeout: 0,
 ```
 
-Set `producer` from `SimpleNamespace(produce=lambda topic, **kwargs: kwargs&#91;'on_delivery'&#93;('broker error', None), poll=lambda timeout: None, flush=lambda timeout: 0)`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Set `producer` from `SimpleNamespace(         produce=lambda topic, **kwargs: kwargs&#91;"on_delivery"&#93;("broker error", None),         poll=lambda timeout: None,         flush=lambda timeout: 0,     )`. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 130
 
@@ -1054,7 +1054,7 @@ Close the multi-line expression for the surrounding statement. Within `test_publ
     monkeypatch.setattr(confluent_kafka, "Producer", lambda config: producer)
 ```
 
-Evaluate `monkeypatch.setattr(confluent_kafka, 'Producer', lambda config: producer)` for its documented operation or side effect. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Evaluate `monkeypatch.setattr(confluent_kafka, "Producer", lambda config: producer)` for its documented operation or side effect. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 132
 
@@ -1062,7 +1062,7 @@ Evaluate `monkeypatch.setattr(confluent_kafka, 'Producer', lambda config: produc
     with pytest.raises(FabricError, match="acknowledgement incomplete"):
 ```
 
-Enter resource context `pytest.raises(FabricError, match='acknowledgement incomplete')` and run its cleanup on exit. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Enter resource context `pytest.raises(FabricError, match="acknowledgement incomplete")` and run its cleanup on exit. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 133
 
@@ -1094,7 +1094,7 @@ Define `exhausted(*args: Any, **kwargs: Any)` with return type `None`.
         raise BufferError("private transport details")
 ```
 
-Stop this path with `BufferError('private transport details')`; preserve the failure rather than reporting success. Within `exhausted`.
+Stop this path with `BufferError("private transport details")`; preserve the failure rather than reporting success. Within `exhausted`.
 
 ### Line 137
 
@@ -1118,7 +1118,7 @@ Set `producer.produce` from `exhausted`. Within `test_publisher_reports_callback
     with pytest.raises(FabricError, match="delivery may be incomplete") as error:
 ```
 
-Enter resource context `pytest.raises(FabricError, match='delivery may be incomplete')` and run its cleanup on exit. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Enter resource context `pytest.raises(FabricError, match="delivery may be incomplete")` and run its cleanup on exit. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
 
 ### Line 140
 
@@ -1134,4 +1134,4 @@ Evaluate `publish_documents(&#91;document()&#93;)` for its documented operation 
     assert "private" not in str(error.value)
 ```
 
-Require `'private' not in str(error.value)`; a false result fails this assertion. Within `test_publisher_reports_callback_failure_and_local_queue_error`.
+Require `"private" not in str(error.value)`; a false result fails this assertion. Within `test_publisher_reports_callback_failure_and_local_queue_error`.

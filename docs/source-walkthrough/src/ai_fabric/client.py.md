@@ -286,7 +286,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
             self._transport = transport or clickhouse_connect.get_client(
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 host=config.host,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 port=config.port,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 username=config.username,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 39
 
@@ -318,7 +318,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 password=config.password.get_secret_value(),
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 database=config.database,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 41
 
@@ -334,7 +334,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 secure=config.secure,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 42
 
@@ -342,7 +342,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 verify=True,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 connect_timeout=config.connect_timeout,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 send_receive_timeout=config.timeout,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 query_retries=0,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 autogenerate_session_id=False,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 47
 
@@ -382,7 +382,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                 settings={
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 48
 
@@ -390,7 +390,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                     "max_execution_time": config.timeout,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 49
 
@@ -398,7 +398,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                     "async_insert": 0,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 50
 
@@ -406,7 +406,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                     "max_threads": config.max_query_threads,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Set `self._transport` from `transport or clickhouse_connect.get_client(host=conf
                     "max_insert_threads": 1,
 ```
 
-Set `self._transport` from `transport or clickhouse_connect.get_client(host=config.host, port=config.port, username=config.username, password=config.password.get_secret_value(), database=config.database, secure=config.secure, verify=True, connect_timeout=config.connect_timeout, send_receive_timeout=config.timeout, query_retries=0, autogenerate_session_id=False, settings={'max_execution_time': config.timeout, 'async_insert': 0, 'max_threads': config.max_query_threads, 'max_insert_threads': 1})`. Within `__init__`.
+Set `self._transport` from `transport or clickhouse_connect.get_client(                 host=config.host,                 port=config.port,                 username=config.username,                 password=config.password.get_secret_value(),                 database=config.database,                 secure=config.secure,                 verify=True,                 connect_timeout=config.connect_timeout,                 send_receive_timeout=config.timeout,                 query_retries=0,                 autogenerate_session_id=False,                 settings={                     "max_execution_time": config.timeout,                     "async_insert": 0,                     "max_threads": config.max_query_threads,                     "max_insert_threads": 1,                 },             )`. Within `__init__`.
 
 ### Line 52
 
@@ -446,7 +446,7 @@ Handle `Exception` failures in the bounded recovery path. Within `__init__`.
             raise QueryError("database connection failed") from None
 ```
 
-Stop this path with `QueryError('database connection failed')`; preserve the failure rather than reporting success. Within `__init__`.
+Stop this path with `QueryError("database connection failed")`; preserve the failure rather than reporting success. Within `__init__`.
 
 ### Line 56
 
@@ -534,7 +534,7 @@ Select the branch using `self._closed`. Within `_ensure_open`.
             raise ClosedError("client is closed")
 ```
 
-Stop this path with `ClosedError('client is closed')`; preserve the failure rather than reporting success. Within `_ensure_open`.
+Stop this path with `ClosedError("client is closed")`; preserve the failure rather than reporting success. Within `_ensure_open`.
 
 ### Line 67
 
@@ -614,7 +614,7 @@ Evaluate `self._ensure_open()` for its documented operation or side effect. With
         if not sql.lstrip().upper().startswith(("SELECT ", "SELECT\n", "EXPLAIN ")):
 ```
 
-Select the branch using `not sql.lstrip().upper().startswith(('SELECT ', 'SELECT\n', 'EXPLAIN '))`. Within `query`.
+Select the branch using `not sql.lstrip().upper().startswith(("SELECT ", "SELECT\n", "EXPLAIN "))`. Within `query`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Select the branch using `not sql.lstrip().upper().startswith(('SELECT ', 'SELECT
             raise ValueError("query accepts read statements; use command for administrative SQL")
 ```
 
-Stop this path with `ValueError('query accepts read statements; use command for administrative SQL')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `ValueError("query accepts read statements; use command for administrative SQL")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 78
 
@@ -646,7 +646,7 @@ Set `deadline` from `time.monotonic() + self.config.timeout`. Within `query`.
         with operation("query"):
 ```
 
-Enter resource context `operation('query')` and run its cleanup on exit. Within `query`.
+Enter resource context `operation("query")` and run its cleanup on exit. Within `query`.
 
 ### Line 81
 
@@ -670,7 +670,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
                     result = self._transport.query(
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                         sql,
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 85
 
@@ -686,7 +686,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                         parameters=parameters,
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 86
 
@@ -694,7 +694,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                         tz_mode="aware",
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 87
 
@@ -702,7 +702,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                         settings={
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                             "query_id": query_id,
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aw
                             "max_execution_time": max(1, int(deadline - time.monotonic())),
 ```
 
-Set `result` from `self._transport.query(sql, parameters=parameters, tz_mode='aware', settings={'query_id': query_id, 'max_execution_time': max(1, int(deadline - time.monotonic()))})`. Within `query`.
+Set `result` from `self._transport.query(                         sql,                         parameters=parameters,                         tz_mode="aware",                         settings={                             "query_id": query_id,                             "max_execution_time": max(1, int(deadline - time.monotonic())),                         },                     )`. Within `query`.
 
 ### Line 90
 
@@ -742,7 +742,7 @@ Close the multi-line expression for the surrounding statement. Within `query`.
                     return QueryResult(
 ```
 
-Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) for row in result.result_rows)), query_id=query_id)` to the caller. Within `query`.
+Return `QueryResult(                         columns=tuple(result.column_names),                         rows=tuple(tuple(row) for row in result.result_rows),                         query_id=query_id,                     )` to the caller. Within `query`.
 
 ### Line 93
 
@@ -750,7 +750,7 @@ Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) f
                         columns=tuple(result.column_names),
 ```
 
-Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) for row in result.result_rows)), query_id=query_id)` to the caller. Within `query`.
+Return `QueryResult(                         columns=tuple(result.column_names),                         rows=tuple(tuple(row) for row in result.result_rows),                         query_id=query_id,                     )` to the caller. Within `query`.
 
 ### Line 94
 
@@ -758,7 +758,7 @@ Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) f
                         rows=tuple(tuple(row) for row in result.result_rows),
 ```
 
-Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) for row in result.result_rows)), query_id=query_id)` to the caller. Within `query`.
+Return `QueryResult(                         columns=tuple(result.column_names),                         rows=tuple(tuple(row) for row in result.result_rows),                         query_id=query_id,                     )` to the caller. Within `query`.
 
 ### Line 95
 
@@ -766,7 +766,7 @@ Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) f
                         query_id=query_id,
 ```
 
-Return `QueryResult(columns=tuple(result.column_names), rows=tuple((tuple(row) for row in result.result_rows)), query_id=query_id)` to the caller. Within `query`.
+Return `QueryResult(                         columns=tuple(result.column_names),                         rows=tuple(tuple(row) for row in result.result_rows),                         query_id=query_id,                     )` to the caller. Within `query`.
 
 ### Line 96
 
@@ -798,7 +798,7 @@ Set `remaining` from `deadline - time.monotonic()`. Within `query`.
                     delay = min(
 ```
 
-Set `delay` from `min(0.1 * 2 ** attempt + random.SystemRandom().uniform(0, 0.05), max(0, remaining))`. Within `query`.
+Set `delay` from `min(                         0.1 * 2**attempt + random.SystemRandom().uniform(0, 0.05), max(0, remaining)                     )`. Within `query`.
 
 ### Line 100
 
@@ -806,7 +806,7 @@ Set `delay` from `min(0.1 * 2 ** attempt + random.SystemRandom().uniform(0, 0.05
                         0.1 * 2**attempt + random.SystemRandom().uniform(0, 0.05), max(0, remaining)
 ```
 
-Set `delay` from `min(0.1 * 2 ** attempt + random.SystemRandom().uniform(0, 0.05), max(0, remaining))`. Within `query`.
+Set `delay` from `min(                         0.1 * 2**attempt + random.SystemRandom().uniform(0, 0.05), max(0, remaining)                     )`. Within `query`.
 
 ### Line 101
 
@@ -830,7 +830,7 @@ Select the branch using `attempt == self.config.read_retries or remaining <= del
                         raise QueryError(
 ```
 
-Stop this path with `QueryError('read failed or deadline exceeded', query_id=query_id)`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `QueryError(                             "read failed or deadline exceeded", query_id=query_id                         )`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 104
 
@@ -838,7 +838,7 @@ Stop this path with `QueryError('read failed or deadline exceeded', query_id=que
                             "read failed or deadline exceeded", query_id=query_id
 ```
 
-Stop this path with `QueryError('read failed or deadline exceeded', query_id=query_id)`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `QueryError(                             "read failed or deadline exceeded", query_id=query_id                         )`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 105
 
@@ -870,7 +870,7 @@ Handle `Exception` failures in the bounded recovery path. Within `query`.
                     raise QueryError("read rejected by database", query_id=query_id) from None
 ```
 
-Stop this path with `QueryError('read rejected by database', query_id=query_id)`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `QueryError("read rejected by database", query_id=query_id)`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 109
 
@@ -878,7 +878,7 @@ Stop this path with `QueryError('read rejected by database', query_id=query_id)`
         raise AssertionError("unreachable")
 ```
 
-Stop this path with `AssertionError('unreachable')`; preserve the failure rather than reporting success. Within `query`.
+Stop this path with `AssertionError("unreachable")`; preserve the failure rather than reporting success. Within `query`.
 
 ### Line 110
 
@@ -926,7 +926,7 @@ Set `query_id` from `str(uuid4())`. Within `command`.
         with operation("command"):
 ```
 
-Enter resource context `operation('command')` and run its cleanup on exit. Within `command`.
+Enter resource context `operation("command")` and run its cleanup on exit. Within `command`.
 
 ### Line 116
 
@@ -942,7 +942,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
                 self._transport.command(sql, parameters=parameters, settings={"query_id": query_id})
 ```
 
-Evaluate `self._transport.command(sql, parameters=parameters, settings={'query_id': query_id})` for its documented operation or side effect. Within `command`.
+Evaluate `self._transport.command(sql, parameters=parameters, settings={"query_id": query_id})` for its documented operation or side effect. Within `command`.
 
 ### Line 118
 
@@ -958,7 +958,7 @@ Handle `Exception` failures in the bounded recovery path. Within `command`.
                 raise AmbiguousWriteError("command outcome unknown", query_id=query_id) from None
 ```
 
-Stop this path with `AmbiguousWriteError('command outcome unknown', query_id=query_id)`; preserve the failure rather than reporting success. Within `command`.
+Stop this path with `AmbiguousWriteError("command outcome unknown", query_id=query_id)`; preserve the failure rather than reporting success. Within `command`.
 
 ### Line 120
 
@@ -1070,7 +1070,7 @@ Select the branch using `not columns`. Within `insert_rows`.
             raise ValueError("column_names cannot be empty")
 ```
 
-Stop this path with `ValueError('column_names cannot be empty')`; preserve the failure rather than reporting success. Within `insert_rows`.
+Stop this path with `ValueError("column_names cannot be empty")`; preserve the failure rather than reporting success. Within `insert_rows`.
 
 ### Line 134
 
@@ -1078,7 +1078,7 @@ Stop this path with `ValueError('column_names cannot be empty')`; preserve the f
         count, batches = 0, 0
 ```
 
-Set `(count, batches)` from `(0, 0)`. Within `insert_rows`.
+Set `count, batches` from `0, 0`. Within `insert_rows`.
 
 ### Line 135
 
@@ -1142,7 +1142,7 @@ Enter a protected operation with explicit exception or cleanup handling. Within 
                 with operation("insert"):
 ```
 
-Enter resource context `operation('insert')` and run its cleanup on exit. Within `flush`.
+Enter resource context `operation("insert")` and run its cleanup on exit. Within `flush`.
 
 ### Line 143
 
@@ -1150,7 +1150,7 @@ Enter resource context `operation('insert')` and run its cleanup on exit. Within
                     self._transport.insert(
 ```
 
-Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'query_id': query_id, 'async_insert': 0})` for its documented operation or side effect. Within `flush`.
+Evaluate `self._transport.insert(                         table,                         batch,                         column_names=columns,                         settings={"query_id": query_id, "async_insert": 0},                     )` for its documented operation or side effect. Within `flush`.
 
 ### Line 144
 
@@ -1158,7 +1158,7 @@ Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'
                         table,
 ```
 
-Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'query_id': query_id, 'async_insert': 0})` for its documented operation or side effect. Within `flush`.
+Evaluate `self._transport.insert(                         table,                         batch,                         column_names=columns,                         settings={"query_id": query_id, "async_insert": 0},                     )` for its documented operation or side effect. Within `flush`.
 
 ### Line 145
 
@@ -1166,7 +1166,7 @@ Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'
                         batch,
 ```
 
-Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'query_id': query_id, 'async_insert': 0})` for its documented operation or side effect. Within `flush`.
+Evaluate `self._transport.insert(                         table,                         batch,                         column_names=columns,                         settings={"query_id": query_id, "async_insert": 0},                     )` for its documented operation or side effect. Within `flush`.
 
 ### Line 146
 
@@ -1174,7 +1174,7 @@ Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'
                         column_names=columns,
 ```
 
-Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'query_id': query_id, 'async_insert': 0})` for its documented operation or side effect. Within `flush`.
+Evaluate `self._transport.insert(                         table,                         batch,                         column_names=columns,                         settings={"query_id": query_id, "async_insert": 0},                     )` for its documented operation or side effect. Within `flush`.
 
 ### Line 147
 
@@ -1182,7 +1182,7 @@ Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'
                         settings={"query_id": query_id, "async_insert": 0},
 ```
 
-Evaluate `self._transport.insert(table, batch, column_names=columns, settings={'query_id': query_id, 'async_insert': 0})` for its documented operation or side effect. Within `flush`.
+Evaluate `self._transport.insert(                         table,                         batch,                         column_names=columns,                         settings={"query_id": query_id, "async_insert": 0},                     )` for its documented operation or side effect. Within `flush`.
 
 ### Line 148
 
@@ -1206,7 +1206,7 @@ Handle `Exception` failures in the bounded recovery path. Within `flush`.
                 raise AmbiguousWriteError(
 ```
 
-Stop this path with `AmbiguousWriteError(f'batch outcome unknown; {count} earlier rows acknowledged', query_id=query_id)`; preserve the failure rather than reporting success. Within `flush`.
+Stop this path with `AmbiguousWriteError(                     f"batch outcome unknown; {count} earlier rows acknowledged", query_id=query_id                 )`; preserve the failure rather than reporting success. Within `flush`.
 
 ### Line 151
 
@@ -1214,7 +1214,7 @@ Stop this path with `AmbiguousWriteError(f'batch outcome unknown; {count} earlie
                     f"batch outcome unknown; {count} earlier rows acknowledged", query_id=query_id
 ```
 
-Stop this path with `AmbiguousWriteError(f'batch outcome unknown; {count} earlier rows acknowledged', query_id=query_id)`; preserve the failure rather than reporting success. Within `flush`.
+Stop this path with `AmbiguousWriteError(                     f"batch outcome unknown; {count} earlier rows acknowledged", query_id=query_id                 )`; preserve the failure rather than reporting success. Within `flush`.
 
 ### Line 152
 
@@ -1294,7 +1294,7 @@ Select the branch using `len(row) != len(columns)`. Within `insert_rows`.
                 raise ValueError(f"row width mismatch; {count} earlier rows acknowledged")
 ```
 
-Stop this path with `ValueError(f'row width mismatch; {count} earlier rows acknowledged')`; preserve the failure rather than reporting success. Within `insert_rows`.
+Stop this path with `ValueError(f"row width mismatch; {count} earlier rows acknowledged")`; preserve the failure rather than reporting success. Within `insert_rows`.
 
 ### Line 162
 
@@ -1398,7 +1398,7 @@ Set `frame` from `dataframe.astype(object).where(pd.notna(dataframe), None)`. Wi
         return self.insert_rows(
 ```
 
-Return `self.insert_rows(table, frame.itertuples(index=False, name=None), column_names=list(frame.columns))` to the caller. Within `insert_dataframe`.
+Return `self.insert_rows(             table, frame.itertuples(index=False, name=None), column_names=list(frame.columns)         )` to the caller. Within `insert_dataframe`.
 
 ### Line 175
 
@@ -1406,7 +1406,7 @@ Return `self.insert_rows(table, frame.itertuples(index=False, name=None), column
             table, frame.itertuples(index=False, name=None), column_names=list(frame.columns)
 ```
 
-Return `self.insert_rows(table, frame.itertuples(index=False, name=None), column_names=list(frame.columns))` to the caller. Within `insert_dataframe`.
+Return `self.insert_rows(             table, frame.itertuples(index=False, name=None), column_names=list(frame.columns)         )` to the caller. Within `insert_dataframe`.
 
 ### Line 176
 
@@ -1446,7 +1446,7 @@ Select the branch using `array.ndim != 2`. Within `insert_numpy`.
             raise ValueError("NumPy input must be two-dimensional")
 ```
 
-Stop this path with `ValueError('NumPy input must be two-dimensional')`; preserve the failure rather than reporting success. Within `insert_numpy`.
+Stop this path with `ValueError("NumPy input must be two-dimensional")`; preserve the failure rather than reporting success. Within `insert_numpy`.
 
 ### Line 181
 
@@ -1478,7 +1478,7 @@ Define `insert_arrow(self, table: str, arrow: Any)` with return type `InsertRece
         return self.insert_rows(
 ```
 
-Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()), column_names=arrow.column_names)` to the caller. Within `insert_arrow`.
+Return `self.insert_rows(             table,             (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()),             column_names=arrow.column_names,         )` to the caller. Within `insert_arrow`.
 
 ### Line 185
 
@@ -1486,7 +1486,7 @@ Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column
             table,
 ```
 
-Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()), column_names=arrow.column_names)` to the caller. Within `insert_arrow`.
+Return `self.insert_rows(             table,             (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()),             column_names=arrow.column_names,         )` to the caller. Within `insert_arrow`.
 
 ### Line 186
 
@@ -1494,7 +1494,7 @@ Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column
             ([row[name] for name in arrow.column_names] for row in arrow.to_pylist()),
 ```
 
-Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()), column_names=arrow.column_names)` to the caller. Within `insert_arrow`.
+Return `self.insert_rows(             table,             (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()),             column_names=arrow.column_names,         )` to the caller. Within `insert_arrow`.
 
 ### Line 187
 
@@ -1502,7 +1502,7 @@ Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column
             column_names=arrow.column_names,
 ```
 
-Return `self.insert_rows(table, (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()), column_names=arrow.column_names)` to the caller. Within `insert_arrow`.
+Return `self.insert_rows(             table,             (&#91;row&#91;name&#93; for name in arrow.column_names&#93; for row in arrow.to_pylist()),             column_names=arrow.column_names,         )` to the caller. Within `insert_arrow`.
 
 ### Line 188
 
@@ -1542,7 +1542,7 @@ Select the branch using `tenant_id != self.config.tenant_id`. Within `_scope`.
             raise TenantError("tenant does not match client scope")
 ```
 
-Stop this path with `TenantError('tenant does not match client scope')`; preserve the failure rather than reporting success. Within `_scope`.
+Stop this path with `TenantError("tenant does not match client scope")`; preserve the failure rather than reporting success. Within `_scope`.
 
 ### Line 193
 
@@ -1574,7 +1574,7 @@ Select the branch using `len(vector) != self.config.dimensions`. Within `_vector
             raise ValueError("embedding dimension mismatch")
 ```
 
-Stop this path with `ValueError('embedding dimension mismatch')`; preserve the failure rather than reporting success. Within `_vector`.
+Stop this path with `ValueError("embedding dimension mismatch")`; preserve the failure rather than reporting success. Within `_vector`.
 
 ### Line 197
 
@@ -1582,7 +1582,7 @@ Stop this path with `ValueError('embedding dimension mismatch')`; preserve the f
         if not all(math.isfinite(x) for x in vector) or not any(vector):
 ```
 
-Select the branch using `not all((math.isfinite(x) for x in vector)) or not any(vector)`. Within `_vector`.
+Select the branch using `not all(math.isfinite(x) for x in vector) or not any(vector)`. Within `_vector`.
 
 ### Line 198
 
@@ -1590,7 +1590,7 @@ Select the branch using `not all((math.isfinite(x) for x in vector)) or not any(
             raise ValueError("embedding must be finite and nonzero")
 ```
 
-Stop this path with `ValueError('embedding must be finite and nonzero')`; preserve the failure rather than reporting success. Within `_vector`.
+Stop this path with `ValueError("embedding must be finite and nonzero")`; preserve the failure rather than reporting success. Within `_vector`.
 
 ### Line 199
 
@@ -1646,7 +1646,7 @@ Select the branch using `doc.model_version != self.config.model_version`. Within
                 raise ValueError("embedding model version mismatch")
 ```
 
-Stop this path with `ValueError('embedding model version mismatch')`; preserve the failure rather than reporting success. Within `insert_documents`.
+Stop this path with `ValueError("embedding model version mismatch")`; preserve the failure rather than reporting success. Within `insert_documents`.
 
 ### Line 206
 
@@ -1662,7 +1662,7 @@ Set `columns` from `list(Document.model_fields)`. Within `insert_documents`.
         return self.insert_rows(
 ```
 
-Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in columns&#93; for doc in documents), column_names=columns)` to the caller. Within `insert_documents`.
+Return `self.insert_rows(             "documents",             (&#91;getattr(doc, name) for name in columns&#93; for doc in documents),             column_names=columns,         )` to the caller. Within `insert_documents`.
 
 ### Line 208
 
@@ -1670,7 +1670,7 @@ Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in colum
             "documents",
 ```
 
-Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in columns&#93; for doc in documents), column_names=columns)` to the caller. Within `insert_documents`.
+Return `self.insert_rows(             "documents",             (&#91;getattr(doc, name) for name in columns&#93; for doc in documents),             column_names=columns,         )` to the caller. Within `insert_documents`.
 
 ### Line 209
 
@@ -1678,7 +1678,7 @@ Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in colum
             ([getattr(doc, name) for name in columns] for doc in documents),
 ```
 
-Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in columns&#93; for doc in documents), column_names=columns)` to the caller. Within `insert_documents`.
+Return `self.insert_rows(             "documents",             (&#91;getattr(doc, name) for name in columns&#93; for doc in documents),             column_names=columns,         )` to the caller. Within `insert_documents`.
 
 ### Line 210
 
@@ -1686,7 +1686,7 @@ Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in colum
             column_names=columns,
 ```
 
-Return `self.insert_rows('documents', (&#91;getattr(doc, name) for name in columns&#93; for doc in documents), column_names=columns)` to the caller. Within `insert_documents`.
+Return `self.insert_rows(             "documents",             (&#91;getattr(doc, name) for name in columns&#93; for doc in documents),             column_names=columns,         )` to the caller. Within `insert_documents`.
 
 ### Line 211
 
@@ -1750,7 +1750,7 @@ Select the branch using `not 1 <= k <= 100`. Within `search_vectors`.
             raise ValueError("k must be between 1 and 100")
 ```
 
-Stop this path with `ValueError('k must be between 1 and 100')`; preserve the failure rather than reporting success. Within `search_vectors`.
+Stop this path with `ValueError("k must be between 1 and 100")`; preserve the failure rather than reporting success. Within `search_vectors`.
 
 ### Line 219
 
@@ -1758,7 +1758,7 @@ Stop this path with `ValueError('k must be between 1 and 100')`; preserve the fa
         params: dict[str, Any] = {
 ```
 
-Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant_id, 'model': self.config.model_version, 'vector': embedding, 'k': k}`. Within `search_vectors`.
+Declare `params` as `dict&#91;str, Any&#93;` with `{             "tenant": self.config.tenant_id,             "model": self.config.model_version,             "vector": embedding,             "k": k,         }`. Within `search_vectors`.
 
 ### Line 220
 
@@ -1766,7 +1766,7 @@ Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant
             "tenant": self.config.tenant_id,
 ```
 
-Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant_id, 'model': self.config.model_version, 'vector': embedding, 'k': k}`. Within `search_vectors`.
+Declare `params` as `dict&#91;str, Any&#93;` with `{             "tenant": self.config.tenant_id,             "model": self.config.model_version,             "vector": embedding,             "k": k,         }`. Within `search_vectors`.
 
 ### Line 221
 
@@ -1774,7 +1774,7 @@ Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant
             "model": self.config.model_version,
 ```
 
-Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant_id, 'model': self.config.model_version, 'vector': embedding, 'k': k}`. Within `search_vectors`.
+Declare `params` as `dict&#91;str, Any&#93;` with `{             "tenant": self.config.tenant_id,             "model": self.config.model_version,             "vector": embedding,             "k": k,         }`. Within `search_vectors`.
 
 ### Line 222
 
@@ -1782,7 +1782,7 @@ Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant
             "vector": embedding,
 ```
 
-Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant_id, 'model': self.config.model_version, 'vector': embedding, 'k': k}`. Within `search_vectors`.
+Declare `params` as `dict&#91;str, Any&#93;` with `{             "tenant": self.config.tenant_id,             "model": self.config.model_version,             "vector": embedding,             "k": k,         }`. Within `search_vectors`.
 
 ### Line 223
 
@@ -1790,7 +1790,7 @@ Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant
             "k": k,
 ```
 
-Declare `params` as `dict&#91;str, Any&#93;` with `{'tenant': self.config.tenant_id, 'model': self.config.model_version, 'vector': embedding, 'k': k}`. Within `search_vectors`.
+Declare `params` as `dict&#91;str, Any&#93;` with `{             "tenant": self.config.tenant_id,             "model": self.config.model_version,             "vector": embedding,             "k": k,         }`. Within `search_vectors`.
 
 ### Line 224
 
@@ -1814,7 +1814,7 @@ Set `filters` from `&#91;&#93;`. Within `search_vectors`.
         for index, (key, value) in enumerate((metadata or {}).items()):
 ```
 
-Process each `(index, (key, value))` from `enumerate((metadata or {}).items())`. Within `search_vectors`.
+Process each `index, (key, value)` from `enumerate((metadata or {}).items())`. Within `search_vectors`.
 
 ### Line 227
 
@@ -1822,7 +1822,7 @@ Process each `(index, (key, value))` from `enumerate((metadata or {}).items())`.
             params[f"key{index}"], params[f"value{index}"] = key, value
 ```
 
-Set `(params&#91;f'key{index}'&#93;, params&#91;f'value{index}'&#93;)` from `(key, value)`. Within `search_vectors`.
+Set `params&#91;f"key{index}"&#93;, params&#91;f"value{index}"&#93;` from `key, value`. Within `search_vectors`.
 
 ### Line 228
 
@@ -1830,7 +1830,7 @@ Set `(params&#91;f'key{index}'&#93;, params&#91;f'value{index}'&#93;)` from `(ke
             filters.append(f"AND metadata[{{key{index}:String}}] = {{value{index}:String}}")
 ```
 
-Evaluate `filters.append(f'AND metadata&#91;{{key{index}:String}}&#93; = {{value{index}:String}}')` for its documented operation or side effect. Within `search_vectors`.
+Evaluate `filters.append(f"AND metadata&#91;{{key{index}:String}}&#93; = {{value{index}:String}}")` for its documented operation or side effect. Within `search_vectors`.
 
 ### Line 229
 
@@ -1846,7 +1846,7 @@ Record the implementation rationale or boundary: Only generated placeholder name
         sql = f"""SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score
 ```
 
-Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score\n        FROM documents FINAL WHERE tenant_id = {{tenant:String}}\n        AND model_version = {{model:String}} {' '.join(filters)}\n        ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"`. Within `search_vectors`.
+Set `sql` from `f"""SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score         FROM documents FINAL WHERE tenant_id = {{tenant:String}}         AND model_version = {{model:String}} {" ".join(filters)}         ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"""`. Within `search_vectors`.
 
 ### Line 231
 
@@ -1854,7 +1854,7 @@ Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32
         FROM documents FINAL WHERE tenant_id = {{tenant:String}}
 ```
 
-Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score\n        FROM documents FINAL WHERE tenant_id = {{tenant:String}}\n        AND model_version = {{model:String}} {' '.join(filters)}\n        ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"`. Within `search_vectors`.
+Set `sql` from `f"""SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score         FROM documents FINAL WHERE tenant_id = {{tenant:String}}         AND model_version = {{model:String}} {" ".join(filters)}         ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"""`. Within `search_vectors`.
 
 ### Line 232
 
@@ -1862,7 +1862,7 @@ Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32
         AND model_version = {{model:String}} {" ".join(filters)}
 ```
 
-Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score\n        FROM documents FINAL WHERE tenant_id = {{tenant:String}}\n        AND model_version = {{model:String}} {' '.join(filters)}\n        ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"`. Within `search_vectors`.
+Set `sql` from `f"""SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score         FROM documents FINAL WHERE tenant_id = {{tenant:String}}         AND model_version = {{model:String}} {" ".join(filters)}         ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"""`. Within `search_vectors`.
 
 ### Line 233
 
@@ -1870,7 +1870,7 @@ Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32
         ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"""  # noqa: S608 -- placeholders only; values bound
 ```
 
-Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score\n        FROM documents FINAL WHERE tenant_id = {{tenant:String}}\n        AND model_version = {{model:String}} {' '.join(filters)}\n        ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"`. Within `search_vectors`.
+Set `sql` from `f"""SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32)}}) AS score         FROM documents FINAL WHERE tenant_id = {{tenant:String}}         AND model_version = {{model:String}} {" ".join(filters)}         ORDER BY score DESC, document_id, chunk_id LIMIT {{k:UInt32}}"""`. Within `search_vectors`.
 
 ### Line 234
 
@@ -1878,7 +1878,7 @@ Set `sql` from `f"SELECT *, 1 - cosineDistance(embedding, {{vector:Array(Float32
         return [
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 235
 
@@ -1886,7 +1886,7 @@ Return `&#91;SearchHit(document=Document.model_validate({key: value for key, val
             SearchHit(
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 236
 
@@ -1894,7 +1894,7 @@ Return `&#91;SearchHit(document=Document.model_validate({key: value for key, val
                 document=Document.model_validate(
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 237
 
@@ -1902,7 +1902,7 @@ Return `&#91;SearchHit(document=Document.model_validate({key: value for key, val
                     {key: value for key, value in row.items() if key != "score"}
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 238
 
@@ -1918,7 +1918,7 @@ Close the multi-line expression for the surrounding statement. Within `search_ve
                 score=row["score"],
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 240
 
@@ -1934,7 +1934,7 @@ Close the multi-line expression for the surrounding statement. Within `search_ve
             for row in self.query(sql, params).dictionaries()
 ```
 
-Return `&#91;SearchHit(document=Document.model_validate({key: value for key, value in row.items() if key != 'score'}), score=row&#91;'score'&#93;) for row in self.query(sql, params).dictionaries()&#93;` to the caller. Within `search_vectors`.
+Return `&#91;             SearchHit(                 document=Document.model_validate(                     {key: value for key, value in row.items() if key != "score"}                 ),                 score=row&#91;"score"&#93;,             )             for row in self.query(sql, params).dictionaries()         &#93;` to the caller. Within `search_vectors`.
 
 ### Line 242
 
@@ -1974,7 +1974,7 @@ Select the branch using `document_ids`. Within `delete_documents`.
             self.command(
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 247
 
@@ -1982,7 +1982,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 248
 
@@ -1990,7 +1990,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 249
 
@@ -1998,7 +1998,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                 "SETTINGS mutations_sync=1",
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 250
 
@@ -2006,7 +2006,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                 {
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 251
 
@@ -2014,7 +2014,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                     "tenant": self.config.tenant_id,
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 252
 
@@ -2022,7 +2022,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                     "model": self.config.model_version,
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 253
 
@@ -2030,7 +2030,7 @@ Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:S
                     "ids": document_ids,
 ```
 
-Evaluate `self.command('ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} AND model_version = {model:String} AND document_id IN {ids:Array(String)} SETTINGS mutations_sync=1', {'tenant': self.config.tenant_id, 'model': self.config.model_version, 'ids': document_ids})` for its documented operation or side effect. Within `delete_documents`.
+Evaluate `self.command(                 "ALTER TABLE documents DELETE WHERE tenant_id = {tenant:String} "                 "AND model_version = {model:String} AND document_id IN {ids:Array(String)} "                 "SETTINGS mutations_sync=1",                 {                     "tenant": self.config.tenant_id,                     "model": self.config.model_version,                     "ids": document_ids,                 },             )` for its documented operation or side effect. Within `delete_documents`.
 
 ### Line 254
 
@@ -2094,7 +2094,7 @@ Set `columns` from `list(FeatureEvent.model_fields)`. Within `insert_features`.
         return self.insert_rows(
 ```
 
-Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name in columns&#93; for event in events), column_names=columns)` to the caller. Within `insert_features`.
+Return `self.insert_rows(             "feature_events",             (&#91;getattr(event, name) for name in columns&#93; for event in events),             column_names=columns,         )` to the caller. Within `insert_features`.
 
 ### Line 262
 
@@ -2102,7 +2102,7 @@ Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name i
             "feature_events",
 ```
 
-Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name in columns&#93; for event in events), column_names=columns)` to the caller. Within `insert_features`.
+Return `self.insert_rows(             "feature_events",             (&#91;getattr(event, name) for name in columns&#93; for event in events),             column_names=columns,         )` to the caller. Within `insert_features`.
 
 ### Line 263
 
@@ -2110,7 +2110,7 @@ Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name i
             ([getattr(event, name) for name in columns] for event in events),
 ```
 
-Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name in columns&#93; for event in events), column_names=columns)` to the caller. Within `insert_features`.
+Return `self.insert_rows(             "feature_events",             (&#91;getattr(event, name) for name in columns&#93; for event in events),             column_names=columns,         )` to the caller. Within `insert_features`.
 
 ### Line 264
 
@@ -2118,7 +2118,7 @@ Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name i
             column_names=columns,
 ```
 
-Return `self.insert_rows('feature_events', (&#91;getattr(event, name) for name in columns&#93; for event in events), column_names=columns)` to the caller. Within `insert_features`.
+Return `self.insert_rows(             "feature_events",             (&#91;getattr(event, name) for name in columns&#93; for event in events),             column_names=columns,         )` to the caller. Within `insert_features`.
 
 ### Line 265
 
@@ -2230,7 +2230,7 @@ Select the branch using `at.tzinfo is None or cutoff.tzinfo is None`. Within `ge
             raise ValueError("cutoffs require timezones")
 ```
 
-Stop this path with `ValueError('cutoffs require timezones')`; preserve the failure rather than reporting success. Within `get_features_as_of`.
+Stop this path with `ValueError("cutoffs require timezones")`; preserve the failure rather than reporting success. Within `get_features_as_of`.
 
 ### Line 279
 
@@ -2246,7 +2246,7 @@ Select the branch using `max_age_seconds is not None and max_age_seconds < 0`. W
             raise ValueError("max_age_seconds cannot be negative")
 ```
 
-Stop this path with `ValueError('max_age_seconds cannot be negative')`; preserve the failure rather than reporting success. Within `get_features_as_of`.
+Stop this path with `ValueError("max_age_seconds cannot be negative")`; preserve the failure rather than reporting success. Within `get_features_as_of`.
 
 ### Line 281
 
@@ -2254,7 +2254,7 @@ Stop this path with `ValueError('max_age_seconds cannot be negative')`; preserve
         sql = """SELECT feature_name, value, event_time, available_at FROM feature_events FINAL
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 282
 
@@ -2262,7 +2262,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 283
 
@@ -2270,7 +2270,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 284
 
@@ -2278,7 +2278,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         AND available_at <= {available:DateTime64(6, 'UTC')}
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 285
 
@@ -2286,7 +2286,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 286
 
@@ -2294,7 +2294,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         LIMIT 1 BY feature_name"""
 ```
 
-Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM feature_events FINAL\n        WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}\n        AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}\n        AND available_at <= {available:DateTime64(6, 'UTC')}\n        ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC\n        LIMIT 1 BY feature_name"`. Within `get_features_as_of`.
+Set `sql` from `"""SELECT feature_name, value, event_time, available_at FROM feature_events FINAL         WHERE tenant_id = {tenant:String} AND entity_id = {entity:String}         AND feature_name IN {names:Array(String)} AND event_time <= {at:DateTime64(6, 'UTC')}         AND available_at <= {available:DateTime64(6, 'UTC')}         ORDER BY event_time DESC, available_at DESC, version DESC, event_id DESC         LIMIT 1 BY feature_name"""`. Within `get_features_as_of`.
 
 ### Line 287
 
@@ -2302,7 +2302,7 @@ Set `sql` from `"SELECT feature_name, value, event_time, available_at FROM featu
         rows = {
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 288
 
@@ -2310,7 +2310,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
             row["feature_name"]: row
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 289
 
@@ -2318,7 +2318,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
             for row in self.query(
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 290
 
@@ -2326,7 +2326,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                 sql,
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 291
 
@@ -2334,7 +2334,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                 {
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 292
 
@@ -2342,7 +2342,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                     "tenant": self.config.tenant_id,
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 293
 
@@ -2350,7 +2350,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                     "entity": entity_id,
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 294
 
@@ -2358,7 +2358,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                     "names": names,
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 295
 
@@ -2366,7 +2366,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                     "at": at.astimezone(UTC),
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 296
 
@@ -2374,7 +2374,7 @@ Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'
                     "available": cutoff.astimezone(UTC),
 ```
 
-Set `rows` from `{row&#91;'feature_name'&#93;: row for row in self.query(sql, {'tenant': self.config.tenant_id, 'entity': entity_id, 'names': names, 'at': at.astimezone(UTC), 'available': cutoff.astimezone(UTC)}).dictionaries()}`. Within `get_features_as_of`.
+Set `rows` from `{             row&#91;"feature_name"&#93;: row             for row in self.query(                 sql,                 {                     "tenant": self.config.tenant_id,                     "entity": entity_id,                     "names": names,                     "at": at.astimezone(UTC),                     "available": cutoff.astimezone(UTC),                 },             ).dictionaries()         }`. Within `get_features_as_of`.
 
 ### Line 297
 
@@ -2430,7 +2430,7 @@ Set `row` from `rows.get(name)`. Within `get_features_as_of`.
             stale = bool(
 ```
 
-Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'event_time'&#93;).total_seconds() > max_age_seconds))`. Within `get_features_as_of`.
+Set `stale` from `bool(                 row                 and max_age_seconds is not None                 and (at - row&#91;"event_time"&#93;).total_seconds() > max_age_seconds             )`. Within `get_features_as_of`.
 
 ### Line 304
 
@@ -2438,7 +2438,7 @@ Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'e
                 row
 ```
 
-Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'event_time'&#93;).total_seconds() > max_age_seconds))`. Within `get_features_as_of`.
+Set `stale` from `bool(                 row                 and max_age_seconds is not None                 and (at - row&#91;"event_time"&#93;).total_seconds() > max_age_seconds             )`. Within `get_features_as_of`.
 
 ### Line 305
 
@@ -2446,7 +2446,7 @@ Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'e
                 and max_age_seconds is not None
 ```
 
-Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'event_time'&#93;).total_seconds() > max_age_seconds))`. Within `get_features_as_of`.
+Set `stale` from `bool(                 row                 and max_age_seconds is not None                 and (at - row&#91;"event_time"&#93;).total_seconds() > max_age_seconds             )`. Within `get_features_as_of`.
 
 ### Line 306
 
@@ -2454,7 +2454,7 @@ Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'e
                 and (at - row["event_time"]).total_seconds() > max_age_seconds
 ```
 
-Set `stale` from `bool(row and max_age_seconds is not None and ((at - row&#91;'event_time'&#93;).total_seconds() > max_age_seconds))`. Within `get_features_as_of`.
+Set `stale` from `bool(                 row                 and max_age_seconds is not None                 and (at - row&#91;"event_time"&#93;).total_seconds() > max_age_seconds             )`. Within `get_features_as_of`.
 
 ### Line 307
 
@@ -2470,7 +2470,7 @@ Close the multi-line expression for the surrounding statement. Within `get_featu
             results.append(
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 309
 
@@ -2478,7 +2478,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                 FeatureValue(
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 310
 
@@ -2486,7 +2486,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                     feature_name=name,
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 311
 
@@ -2494,7 +2494,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                     value=row["value"] if row else None,
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 312
 
@@ -2502,7 +2502,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                     event_time=row["event_time"] if row else None,
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 313
 
@@ -2510,7 +2510,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                     available_at=row["available_at"] if row else None,
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 314
 
@@ -2518,7 +2518,7 @@ Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#
                     stale=stale,
 ```
 
-Evaluate `results.append(FeatureValue(feature_name=name, value=row&#91;'value'&#93; if row else None, event_time=row&#91;'event_time'&#93; if row else None, available_at=row&#91;'available_at'&#93; if row else None, stale=stale))` for its documented operation or side effect. Within `get_features_as_of`.
+Evaluate `results.append(                 FeatureValue(                     feature_name=name,                     value=row&#91;"value"&#93; if row else None,                     event_time=row&#91;"event_time"&#93; if row else None,                     available_at=row&#91;"available_at"&#93; if row else None,                     stale=stale,                 )             )` for its documented operation or side effect. Within `get_features_as_of`.
 
 ### Line 315
 

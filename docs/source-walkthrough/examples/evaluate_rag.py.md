@@ -94,7 +94,7 @@ Separate logical steps without changing execution.
 CORPUS = [
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 12
 
@@ -102,7 +102,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
     (
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 13
 
@@ -110,7 +110,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "features",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 14
 
@@ -118,7 +118,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Historical feature joins prevent future data leakage using event and "
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 15
 
@@ -126,7 +126,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "availability time cutoffs.",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 16
 
@@ -142,7 +142,7 @@ Close the multi-line expression for the surrounding statement. At module initial
     (
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 18
 
@@ -150,7 +150,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "streaming",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 19
 
@@ -158,7 +158,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Kafka transports messages through topics from producers to consumers. "
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Consumers acknowledge offsets after durable processing.",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 21
 
@@ -182,7 +182,7 @@ Close the multi-line expression for the surrounding statement. At module initial
     (
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "retrieval",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Semantic retrieval compares numerical document embeddings using cosine "
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 25
 
@@ -206,7 +206,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "similarity and returns source identifiers.",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 26
 
@@ -222,7 +222,7 @@ Close the multi-line expression for the surrounding statement. At module initial
     (
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "tenants",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Tenant authorization isolates each customer's documents and features. "
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future da
         "Server-side policies prevent cross-tenant data access.",
 ```
 
-Set `CORPUS` from `&#91;('features', 'Historical feature joins prevent future data leakage using event and availability time cutoffs.'), ('streaming', 'Kafka transports messages through topics from producers to consumers. Consumers acknowledge offsets after durable processing.'), ('retrieval', 'Semantic retrieval compares numerical document embeddings using cosine similarity and returns source identifiers.'), ('tenants', "Tenant authorization isolates each customer's documents and features. Server-side policies prevent cross-tenant data access.")&#93;`. At module initialization.
+Set `CORPUS` from `&#91;     (         "features",         "Historical feature joins prevent future data leakage using event and "         "availability time cutoffs.",     ),     (         "streaming",         "Kafka transports messages through topics from producers to consumers. "         "Consumers acknowledge offsets after durable processing.",     ),     (         "retrieval",         "Semantic retrieval compares numerical document embeddings using cosine "         "similarity and returns source identifiers.",     ),     (         "tenants",         "Tenant authorization isolates each customer's documents and features. "         "Server-side policies prevent cross-tenant data access.",     ), &#93;`. At module initialization.
 
 ### Line 31
 
@@ -270,7 +270,7 @@ Close the multi-line expression for the surrounding statement. At module initial
 QUESTIONS = [
 ```
 
-Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data leakage?', 'features'), ('How do Kafka producers deliver messages to consumers?', 'streaming'), ('How does semantic search rank embeddings?', 'retrieval'), ("How are different customers' documents kept isolated?", 'tenants')&#93;`. At module initialization.
+Set `QUESTIONS` from `&#91;     ("How do historical feature joins avoid future data leakage?", "features"),     ("How do Kafka producers deliver messages to consumers?", "streaming"),     ("How does semantic search rank embeddings?", "retrieval"),     ("How are different customers' documents kept isolated?", "tenants"), &#93;`. At module initialization.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data l
     ("How do historical feature joins avoid future data leakage?", "features"),
 ```
 
-Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data leakage?', 'features'), ('How do Kafka producers deliver messages to consumers?', 'streaming'), ('How does semantic search rank embeddings?', 'retrieval'), ("How are different customers' documents kept isolated?", 'tenants')&#93;`. At module initialization.
+Set `QUESTIONS` from `&#91;     ("How do historical feature joins avoid future data leakage?", "features"),     ("How do Kafka producers deliver messages to consumers?", "streaming"),     ("How does semantic search rank embeddings?", "retrieval"),     ("How are different customers' documents kept isolated?", "tenants"), &#93;`. At module initialization.
 
 ### Line 35
 
@@ -286,7 +286,7 @@ Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data l
     ("How do Kafka producers deliver messages to consumers?", "streaming"),
 ```
 
-Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data leakage?', 'features'), ('How do Kafka producers deliver messages to consumers?', 'streaming'), ('How does semantic search rank embeddings?', 'retrieval'), ("How are different customers' documents kept isolated?", 'tenants')&#93;`. At module initialization.
+Set `QUESTIONS` from `&#91;     ("How do historical feature joins avoid future data leakage?", "features"),     ("How do Kafka producers deliver messages to consumers?", "streaming"),     ("How does semantic search rank embeddings?", "retrieval"),     ("How are different customers' documents kept isolated?", "tenants"), &#93;`. At module initialization.
 
 ### Line 36
 
@@ -294,7 +294,7 @@ Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data l
     ("How does semantic search rank embeddings?", "retrieval"),
 ```
 
-Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data leakage?', 'features'), ('How do Kafka producers deliver messages to consumers?', 'streaming'), ('How does semantic search rank embeddings?', 'retrieval'), ("How are different customers' documents kept isolated?", 'tenants')&#93;`. At module initialization.
+Set `QUESTIONS` from `&#91;     ("How do historical feature joins avoid future data leakage?", "features"),     ("How do Kafka producers deliver messages to consumers?", "streaming"),     ("How does semantic search rank embeddings?", "retrieval"),     ("How are different customers' documents kept isolated?", "tenants"), &#93;`. At module initialization.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data l
     ("How are different customers' documents kept isolated?", "tenants"),
 ```
 
-Set `QUESTIONS` from `&#91;('How do historical feature joins avoid future data leakage?', 'features'), ('How do Kafka producers deliver messages to consumers?', 'streaming'), ('How does semantic search rank embeddings?', 'retrieval'), ("How are different customers' documents kept isolated?", 'tenants')&#93;`. At module initialization.
+Set `QUESTIONS` from `&#91;     ("How do historical feature joins avoid future data leakage?", "features"),     ("How do Kafka producers deliver messages to consumers?", "streaming"),     ("How does semantic search rank embeddings?", "retrieval"),     ("How are different customers' documents kept isolated?", "tenants"), &#93;`. At module initialization.
 
 ### Line 38
 
@@ -366,7 +366,7 @@ Set `queries` from `embedder.embed(&#91;question for question, _ in QUESTIONS&#9
     config = FabricConfig.from_env().model_copy(
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'dimensions': DIMENSIONS, 'model_version': MODEL_VERSION})`. Within `main`.
+Set `config` from `FabricConfig.from_env().model_copy(         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}     )`. Within `main`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `config` from `FabricConfig.from_env().model_copy(update={'dimensions': DIME
         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}
 ```
 
-Set `config` from `FabricConfig.from_env().model_copy(update={'dimensions': DIMENSIONS, 'model_version': MODEL_VERSION})`. Within `main`.
+Set `config` from `FabricConfig.from_env().model_copy(         update={"dimensions": DIMENSIONS, "model_version": MODEL_VERSION}     )`. Within `main`.
 
 ### Line 47
 
@@ -406,7 +406,7 @@ Enter resource context `FabricClient(config)` and run its cleanup on exit. Withi
         client.insert_documents(
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 51
 
@@ -414,7 +414,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
             [
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                 Document(
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 53
 
@@ -430,7 +430,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     tenant_id=config.tenant_id,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 54
 
@@ -438,7 +438,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     document_id=f"rag-eval-{doc_id}",
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 55
 
@@ -446,7 +446,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     text=text,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 56
 
@@ -454,7 +454,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     embedding=vector,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 57
 
@@ -462,7 +462,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     model_version=MODEL_VERSION,
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, docu
                     metadata={"evaluation": "rag-v1"},
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 59
 
@@ -486,7 +486,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)
 ```
 
-Evaluate `client.insert_documents(&#91;Document(tenant_id=config.tenant_id, document_id=f'rag-eval-{doc_id}', text=text, embedding=vector, model_version=MODEL_VERSION, metadata={'evaluation': 'rag-v1'}) for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)&#93;)` for its documented operation or side effect. Within `main`.
+Evaluate `client.insert_documents(             &#91;                 Document(                     tenant_id=config.tenant_id,                     document_id=f"rag-eval-{doc_id}",                     text=text,                     embedding=vector,                     model_version=MODEL_VERSION,                     metadata={"evaluation": "rag-v1"},                 )                 for (doc_id, text), vector in zip(CORPUS, vectors, strict=True)             &#93;         )` for its documented operation or side effect. Within `main`.
 
 ### Line 61
 
@@ -510,7 +510,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
         for (question, expected), vector in zip(QUESTIONS, queries, strict=True):
 ```
 
-Process each `((question, expected), vector)` from `zip(QUESTIONS, queries, strict=True)`. Within `main`.
+Process each `(question, expected), vector` from `zip(QUESTIONS, queries, strict=True)`. Within `main`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Process each `((question, expected), vector)` from `zip(QUESTIONS, queries, stri
             result = ExtractiveRag(client).answer(vector, k=3, metadata={"evaluation": "rag-v1"})
 ```
 
-Set `result` from `ExtractiveRag(client).answer(vector, k=3, metadata={'evaluation': 'rag-v1'})`. Within `main`.
+Set `result` from `ExtractiveRag(client).answer(vector, k=3, metadata={"evaluation": "rag-v1"})`. Within `main`.
 
 ### Line 65
 
@@ -534,7 +534,7 @@ Set `sources` from `&#91;hit.document.document_id for hit in result.sources&#93;
             records.append(
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                 {
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "question": question,
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "expected": f"rag-eval-{expected}",
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 70
 
@@ -566,7 +566,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "retrieved": sources,
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 71
 
@@ -574,7 +574,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "scores": [hit.score for hit in result.sources],
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "hit_at_1": bool(sources and sources[0] == f"rag-eval-{expected}"),
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected
                     "hit_at_3": f"rag-eval-{expected}" in sources,
 ```
 
-Evaluate `records.append({'question': question, 'expected': f'rag-eval-{expected}', 'retrieved': sources, 'scores': &#91;hit.score for hit in result.sources&#93;, 'hit_at_1': bool(sources and sources&#91;0&#93; == f'rag-eval-{expected}'), 'hit_at_3': f'rag-eval-{expected}' in sources})` for its documented operation or side effect. Within `main`.
+Evaluate `records.append(                 {                     "question": question,                     "expected": f"rag-eval-{expected}",                     "retrieved": sources,                     "scores": &#91;hit.score for hit in result.sources&#93;,                     "hit_at_1": bool(sources and sources&#91;0&#93; == f"rag-eval-{expected}"),                     "hit_at_3": f"rag-eval-{expected}" in sources,                 }             )` for its documented operation or side effect. Within `main`.
 
 ### Line 74
 
@@ -614,7 +614,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
     report = {
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 77
 
@@ -622,7 +622,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "dataset": "project-authored-rag-v1",
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 78
 
@@ -630,7 +630,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "model": MODEL_VERSION,
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 79
 
@@ -638,7 +638,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "dimensions": DIMENSIONS,
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 80
 
@@ -646,7 +646,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "corpus": CORPUS,
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 81
 
@@ -654,7 +654,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "queries": records,
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 82
 
@@ -662,7 +662,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "hit_at_1": sum(row["hit_at_1"] for row in records) / len(records),
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 83
 
@@ -670,7 +670,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "hit_at_3": sum(row["hit_at_3"] for row in records) / len(records),
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 84
 
@@ -678,7 +678,7 @@ Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION
         "limitations": "Four synthetic questions; no general quality claim.",
 ```
 
-Set `report` from `{'dataset': 'project-authored-rag-v1', 'model': MODEL_VERSION, 'dimensions': DIMENSIONS, 'corpus': CORPUS, 'queries': records, 'hit_at_1': sum((row&#91;'hit_at_1'&#93; for row in records)) / len(records), 'hit_at_3': sum((row&#91;'hit_at_3'&#93; for row in records)) / len(records), 'limitations': 'Four synthetic questions; no general quality claim.'}`. Within `main`.
+Set `report` from `{         "dataset": "project-authored-rag-v1",         "model": MODEL_VERSION,         "dimensions": DIMENSIONS,         "corpus": CORPUS,         "queries": records,         "hit_at_1": sum(row&#91;"hit_at_1"&#93; for row in records) / len(records),         "hit_at_3": sum(row&#91;"hit_at_3"&#93; for row in records) / len(records),         "limitations": "Four synthetic questions; no general quality claim.",     }`. Within `main`.
 
 ### Line 85
 
@@ -694,7 +694,7 @@ Close the multi-line expression for the surrounding statement. Within `main`.
     output = Path(".runtime/rag-evaluation.json")
 ```
 
-Set `output` from `Path('.runtime/rag-evaluation.json')`. Within `main`.
+Set `output` from `Path(".runtime/rag-evaluation.json")`. Within `main`.
 
 ### Line 87
 
@@ -710,7 +710,7 @@ Evaluate `output.parent.mkdir(parents=True, exist_ok=True)` for its documented o
     output.write_text(json.dumps(report, indent=2) + "\n")
 ```
 
-Evaluate `output.write_text(json.dumps(report, indent=2) + '\n')` for its documented operation or side effect. Within `main`.
+Evaluate `output.write_text(json.dumps(report, indent=2) + "\n")` for its documented operation or side effect. Within `main`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Evaluate `output.write_text(json.dumps(report, indent=2) + '\n')` for its docume
     print(
 ```
 
-Evaluate `print(json.dumps({'output': str(output), 'hit_at_1': report&#91;'hit_at_1'&#93;, 'hit_at_3': report&#91;'hit_at_3'&#93;}))` for its documented operation or side effect. Within `main`.
+Evaluate `print(         json.dumps(             {"output": str(output), "hit_at_1": report&#91;"hit_at_1"&#93;, "hit_at_3": report&#91;"hit_at_3"&#93;}         )     )` for its documented operation or side effect. Within `main`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Evaluate `print(json.dumps({'output': str(output), 'hit_at_1': report&#91;'hit_a
         json.dumps(
 ```
 
-Evaluate `print(json.dumps({'output': str(output), 'hit_at_1': report&#91;'hit_at_1'&#93;, 'hit_at_3': report&#91;'hit_at_3'&#93;}))` for its documented operation or side effect. Within `main`.
+Evaluate `print(         json.dumps(             {"output": str(output), "hit_at_1": report&#91;"hit_at_1"&#93;, "hit_at_3": report&#91;"hit_at_3"&#93;}         )     )` for its documented operation or side effect. Within `main`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Evaluate `print(json.dumps({'output': str(output), 'hit_at_1': report&#91;'hit_a
             {"output": str(output), "hit_at_1": report["hit_at_1"], "hit_at_3": report["hit_at_3"]}
 ```
 
-Evaluate `print(json.dumps({'output': str(output), 'hit_at_1': report&#91;'hit_at_1'&#93;, 'hit_at_3': report&#91;'hit_at_3'&#93;}))` for its documented operation or side effect. Within `main`.
+Evaluate `print(         json.dumps(             {"output": str(output), "hit_at_1": report&#91;"hit_at_1"&#93;, "hit_at_3": report&#91;"hit_at_3"&#93;}         )     )` for its documented operation or side effect. Within `main`.
 
 ### Line 92
 
@@ -774,7 +774,7 @@ Separate logical steps without changing execution.
 if __name__ == "__main__":
 ```
 
-Select the branch using `__name__ == '__main__'`. At module initialization.
+Select the branch using `__name__ == "__main__"`. At module initialization.
 
 ### Line 97
 

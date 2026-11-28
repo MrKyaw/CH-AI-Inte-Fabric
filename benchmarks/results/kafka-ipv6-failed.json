@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "suite_passed": 62,
+  "suite_failed": 1,
+  "seconds": 67.59,
+  "cause": "broker metadata advertised localhost, which intermittently resolved to IPv6 ::1 while host port was bound on IPv4",
+  "correction": "advertise explicit 127.0.0.1:19092; replay assertion unchanged"
+}

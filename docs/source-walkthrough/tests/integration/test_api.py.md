@@ -134,7 +134,7 @@ Set `pytestmark` from `pytest.mark.integration`. At module initialization.
 TOKEN = "synthetic-test-token-12345"
 ```
 
-Set `TOKEN` from `'synthetic-test-token-12345'`. At module initialization.
+Set `TOKEN` from `"synthetic-test-token-12345"`. At module initialization.
 
 ### Line 17
 
@@ -166,7 +166,7 @@ Define `test_http_ingest_search_rag_features_and_authorization(client: FabricCli
     app = create_app(
 ```
 
-Set `app` from `create_app(client.config, tokens={TOKEN: client.config.tenant_id, TOKEN + 'other': 'other'})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `app` from `create_app(         client.config, tokens={TOKEN: client.config.tenant_id, TOKEN + "other": "other"}     )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Set `app` from `create_app(client.config, tokens={TOKEN: client.config.tenant_id
         client.config, tokens={TOKEN: client.config.tenant_id, TOKEN + "other": "other"}
 ```
 
-Set `app` from `create_app(client.config, tokens={TOKEN: client.config.tenant_id, TOKEN + 'other': 'other'})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `app` from `create_app(         client.config, tokens={TOKEN: client.config.tenant_id, TOKEN + "other": "other"}     )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 22
 
@@ -190,7 +190,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
     headers = {"Authorization": "Bearer " + TOKEN}
 ```
 
-Set `headers` from `{'Authorization': 'Bearer ' + TOKEN}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `headers` from `{"Authorization": "Bearer " + TOKEN}`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 24
 
@@ -206,7 +206,7 @@ Enter resource context `TestClient(app)` and run its cleanup on exit. Within `te
         assert http.get("/health").json() == {"status": "ok"}
 ```
 
-Require `http.get('/health').json() == {'status': 'ok'}`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.get("/health").json() == {"status": "ok"}`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 26
 
@@ -214,7 +214,7 @@ Require `http.get('/health').json() == {'status': 'ok'}`; a false result fails t
         assert http.get("/ready").status_code == 401
 ```
 
-Require `http.get('/ready').status_code == 401`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.get("/ready").status_code == 401`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 27
 
@@ -222,7 +222,7 @@ Require `http.get('/ready').status_code == 401`; a false result fails this asser
         assert http.get("/ready", headers=headers).status_code == 200
 ```
 
-Require `http.get('/ready', headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.get("/ready", headers=headers).status_code == 200`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 28
 
@@ -230,7 +230,7 @@ Require `http.get('/ready', headers=headers).status_code == 200`; a false result
         assert http.get("/openapi.json").status_code == 200
 ```
 
-Require `http.get('/openapi.json').status_code == 200`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.get("/openapi.json").status_code == 200`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 29
 
@@ -238,7 +238,7 @@ Require `http.get('/openapi.json').status_code == 200`; a false result fails thi
         doc = Document(
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 30
 
@@ -246,7 +246,7 @@ Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', t
             tenant_id=client.config.tenant_id,
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', t
             document_id="api",
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 32
 
@@ -262,7 +262,7 @@ Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', t
             text="Cited source",
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 33
 
@@ -270,7 +270,7 @@ Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', t
             embedding=[1, 0, 0],
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 34
 
@@ -278,7 +278,7 @@ Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', t
             model_version="test",
 ```
 
-Set `doc` from `Document(tenant_id=client.config.tenant_id, document_id='api', text='Cited source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `doc` from `Document(             tenant_id=client.config.tenant_id,             document_id="api",             text="Cited source",             embedding=&#91;1, 0, 0&#93;,             model_version="test",         ).model_dump(mode="json")`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 35
 
@@ -294,7 +294,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
         assert (
 ```
 
-Require `http.post('/documents', headers=headers, json={'documents': &#91;doc&#93;}).json()&#91;'rows'&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/documents", headers=headers, json={"documents": &#91;doc&#93;}).json()&#91;"rows"&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 37
 
@@ -302,7 +302,7 @@ Require `http.post('/documents', headers=headers, json={'documents': &#91;doc&#9
             http.post("/documents", headers=headers, json={"documents": [doc]}).json()["rows"] == 1
 ```
 
-Require `http.post('/documents', headers=headers, json={'documents': &#91;doc&#93;}).json()&#91;'rows'&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/documents", headers=headers, json={"documents": &#91;doc&#93;}).json()&#91;"rows"&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 38
 
@@ -318,7 +318,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
         search = {"embedding": [1, 0, 0], "k": 5, "metadata": {}}
 ```
 
-Set `search` from `{'embedding': &#91;1, 0, 0&#93;, 'k': 5, 'metadata': {}}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `search` from `{"embedding": &#91;1, 0, 0&#93;, "k": 5, "metadata": {}}`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 40
 
@@ -326,7 +326,7 @@ Set `search` from `{'embedding': &#91;1, 0, 0&#93;, 'k': 5, 'metadata': {}}`. Wi
         result = http.post("/search", headers=headers, json=search)
 ```
 
-Set `result` from `http.post('/search', headers=headers, json=search)`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `result` from `http.post("/search", headers=headers, json=search)`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 41
 
@@ -342,7 +342,7 @@ Require `result.status_code == 200`; a false result fails this assertion. Within
         assert result.json()[0]["document"]["document_id"] == "api"
 ```
 
-Require `result.json()&#91;0&#93;&#91;'document'&#93;&#91;'document_id'&#93; == 'api'`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `result.json()&#91;0&#93;&#91;"document"&#93;&#91;"document_id"&#93; == "api"`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Require `result.json()&#91;0&#93;&#91;'document'&#93;&#91;'document_id'&#93; == 
         assert (
 ```
 
-Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'other'}, json=search).json() == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post(                 "/search", headers={"Authorization": "Bearer " + TOKEN + "other"}, json=search             ).json()             == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'oth
             http.post(
 ```
 
-Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'other'}, json=search).json() == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post(                 "/search", headers={"Authorization": "Bearer " + TOKEN + "other"}, json=search             ).json()             == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'oth
                 "/search", headers={"Authorization": "Bearer " + TOKEN + "other"}, json=search
 ```
 
-Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'other'}, json=search).json() == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post(                 "/search", headers={"Authorization": "Bearer " + TOKEN + "other"}, json=search             ).json()             == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 46
 
@@ -382,7 +382,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
             == []
 ```
 
-Require `http.post('/search', headers={'Authorization': 'Bearer ' + TOKEN + 'other'}, json=search).json() == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post(                 "/search", headers={"Authorization": "Bearer " + TOKEN + "other"}, json=search             ).json()             == &#91;&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 48
 
@@ -398,7 +398,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
         rag = http.post("/rag", headers=headers, json=search)
 ```
 
-Set `rag` from `http.post('/rag', headers=headers, json=search)`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `rag` from `http.post("/rag", headers=headers, json=search)`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 50
 
@@ -414,7 +414,7 @@ Require `rag.status_code == 200`; a false result fails this assertion. Within `t
         assert rag.json()["sources"][0]["document"]["document_id"] == "api"
 ```
 
-Require `rag.json()&#91;'sources'&#93;&#91;0&#93;&#91;'document'&#93;&#91;'document_id'&#93; == 'api'`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `rag.json()&#91;"sources"&#93;&#91;0&#93;&#91;"document"&#93;&#91;"document_id"&#93; == "api"`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 52
 
@@ -422,7 +422,7 @@ Require `rag.json()&#91;'sources'&#93;&#91;0&#93;&#91;'document'&#93;&#91;'docum
         assert "Cited source" in rag.json()["answer"]
 ```
 
-Require `'Cited source' in rag.json()&#91;'answer'&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `"Cited source" in rag.json()&#91;"answer"&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 53
 
@@ -430,7 +430,7 @@ Require `'Cited source' in rag.json()&#91;'answer'&#93;`; a false result fails t
         denied = http.post(
 ```
 
-Set `denied` from `http.post('/documents', headers=headers, json={'documents': &#91;doc | {'tenant_id': 'other'}&#93;})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `denied` from `http.post(             "/documents", headers=headers, json={"documents": &#91;doc | {"tenant_id": "other"}&#93;}         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 54
 
@@ -438,7 +438,7 @@ Set `denied` from `http.post('/documents', headers=headers, json={'documents': &
             "/documents", headers=headers, json={"documents": [doc | {"tenant_id": "other"}]}
 ```
 
-Set `denied` from `http.post('/documents', headers=headers, json={'documents': &#91;doc | {'tenant_id': 'other'}&#93;})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `denied` from `http.post(             "/documents", headers=headers, json={"documents": &#91;doc | {"tenant_id": "other"}&#93;}         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 55
 
@@ -462,7 +462,7 @@ Require `denied.status_code == 403`; a false result fails this assertion. Within
         assert (
 ```
 
-Require `http.post('/search', headers=headers, json=search | {'embedding': &#91;1, 0&#93;}).status_code == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/search", headers=headers, json=search | {"embedding": &#91;1, 0&#93;}).status_code             == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 58
 
@@ -470,7 +470,7 @@ Require `http.post('/search', headers=headers, json=search | {'embedding': &#91;
             http.post("/search", headers=headers, json=search | {"embedding": [1, 0]}).status_code
 ```
 
-Require `http.post('/search', headers=headers, json=search | {'embedding': &#91;1, 0&#93;}).status_code == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/search", headers=headers, json=search | {"embedding": &#91;1, 0&#93;}).status_code             == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 59
 
@@ -478,7 +478,7 @@ Require `http.post('/search', headers=headers, json=search | {'embedding': &#91;
             == 422
 ```
 
-Require `http.post('/search', headers=headers, json=search | {'embedding': &#91;1, 0&#93;}).status_code == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/search", headers=headers, json=search | {"embedding": &#91;1, 0&#93;}).status_code             == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 60
 
@@ -494,7 +494,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
         assert http.post("/search", headers=headers, json=search | {"k": 0}).status_code == 422
 ```
 
-Require `http.post('/search', headers=headers, json=search | {'k': 0}).status_code == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/search", headers=headers, json=search | {"k": 0}).status_code == 422`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 62
 
@@ -510,7 +510,7 @@ Set `at` from `datetime(2025, 1, 1, tzinfo=UTC).isoformat()`. Within `test_http_
         event = {
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 64
 
@@ -518,7 +518,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "tenant_id": client.config.tenant_id,
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 65
 
@@ -526,7 +526,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "entity_id": "e",
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 66
 
@@ -534,7 +534,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "feature_name": "x",
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 67
 
@@ -542,7 +542,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "event_time": at,
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 68
 
@@ -550,7 +550,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "available_at": at,
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 69
 
@@ -558,7 +558,7 @@ Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feat
             "value": 7,
 ```
 
-Set `event` from `{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': at, 'available_at': at, 'value': 7}`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `event` from `{             "tenant_id": client.config.tenant_id,             "entity_id": "e",             "feature_name": "x",             "event_time": at,             "available_at": at,             "value": 7,         }`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 70
 
@@ -574,7 +574,7 @@ Close the multi-line expression for the surrounding statement. Within `test_http
         assert http.post("/features", headers=headers, json={"events": [event]}).json()["rows"] == 1
 ```
 
-Require `http.post('/features', headers=headers, json={'events': &#91;event&#93;}).json()&#91;'rows'&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `http.post("/features", headers=headers, json={"events": &#91;event&#93;}).json()&#91;"rows"&#93; == 1`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 72
 
@@ -582,7 +582,7 @@ Require `http.post('/features', headers=headers, json={'events': &#91;event&#93;
         result = http.post(
 ```
 
-Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_id': 'e', 'names': &#91;'x', 'missing'&#93;, 'at': at})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `result` from `http.post(             "/features/as-of",             headers=headers,             json={"entity_id": "e", "names": &#91;"x", "missing"&#93;, "at": at},         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 73
 
@@ -590,7 +590,7 @@ Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_i
             "/features/as-of",
 ```
 
-Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_id': 'e', 'names': &#91;'x', 'missing'&#93;, 'at': at})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `result` from `http.post(             "/features/as-of",             headers=headers,             json={"entity_id": "e", "names": &#91;"x", "missing"&#93;, "at": at},         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 74
 
@@ -598,7 +598,7 @@ Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_i
             headers=headers,
 ```
 
-Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_id': 'e', 'names': &#91;'x', 'missing'&#93;, 'at': at})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `result` from `http.post(             "/features/as-of",             headers=headers,             json={"entity_id": "e", "names": &#91;"x", "missing"&#93;, "at": at},         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 75
 
@@ -606,7 +606,7 @@ Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_i
             json={"entity_id": "e", "names": ["x", "missing"], "at": at},
 ```
 
-Set `result` from `http.post('/features/as-of', headers=headers, json={'entity_id': 'e', 'names': &#91;'x', 'missing'&#93;, 'at': at})`. Within `test_http_ingest_search_rag_features_and_authorization`.
+Set `result` from `http.post(             "/features/as-of",             headers=headers,             json={"entity_id": "e", "names": &#91;"x", "missing"&#93;, "at": at},         )`. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 76
 
@@ -630,7 +630,7 @@ Require `result.status_code == 200`; a false result fails this assertion. Within
         assert [r["value"] for r in result.json()] == [7, None]
 ```
 
-Require `&#91;r&#91;'value'&#93; for r in result.json()&#93; == &#91;7, None&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
+Require `&#91;r&#91;"value"&#93; for r in result.json()&#93; == &#91;7, None&#93;`; a false result fails this assertion. Within `test_http_ingest_search_rag_features_and_authorization`.
 
 ### Line 79
 
@@ -702,7 +702,7 @@ Close the multi-line expression for the surrounding statement. Within `test_cli_
     for key, value in client.config.model_dump(exclude={"password"}).items():
 ```
 
-Process each `(key, value)` from `client.config.model_dump(exclude={'password'}).items()`. Within `test_cli_json_workflow`.
+Process each `key, value` from `client.config.model_dump(exclude={"password"}).items()`. Within `test_cli_json_workflow`.
 
 ### Line 88
 
@@ -710,7 +710,7 @@ Process each `(key, value)` from `client.config.model_dump(exclude={'password'})
         monkeypatch.setenv("FABRIC_" + key.upper(), str(value))
 ```
 
-Evaluate `monkeypatch.setenv('FABRIC_' + key.upper(), str(value))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setenv("FABRIC_" + key.upper(), str(value))` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 89
 
@@ -718,7 +718,7 @@ Evaluate `monkeypatch.setenv('FABRIC_' + key.upper(), str(value))` for its docum
     data = tmp_path / "synthetic.json"
 ```
 
-Set `data` from `tmp_path / 'synthetic.json'`. Within `test_cli_json_workflow`.
+Set `data` from `tmp_path / "synthetic.json"`. Within `test_cli_json_workflow`.
 
 ### Line 90
 
@@ -726,7 +726,7 @@ Set `data` from `tmp_path / 'synthetic.json'`. Within `test_cli_json_workflow`.
     data.write_text(
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 91
 
@@ -734,7 +734,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
         json.dumps(
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 92
 
@@ -742,7 +742,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
             [
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 93
 
@@ -750,7 +750,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                 Document(
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 94
 
@@ -758,7 +758,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                     tenant_id=client.config.tenant_id,
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 95
 
@@ -766,7 +766,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                     document_id="cli",
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 96
 
@@ -774,7 +774,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                     text="CLI source",
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 97
 
@@ -782,7 +782,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                     embedding=[1, 0, 0],
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 98
 
@@ -790,7 +790,7 @@ Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenan
                     model_version="test",
 ```
 
-Evaluate `data.write_text(json.dumps(&#91;Document(tenant_id=client.config.tenant_id, document_id='cli', text='CLI source', embedding=&#91;1, 0, 0&#93;, model_version='test').model_dump(mode='json')&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `data.write_text(         json.dumps(             &#91;                 Document(                     tenant_id=client.config.tenant_id,                     document_id="cli",                     text="CLI source",                     embedding=&#91;1, 0, 0&#93;,                     model_version="test",                 ).model_dump(mode="json")             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 99
 
@@ -830,7 +830,7 @@ Close the multi-line expression for the surrounding statement. Within `test_cli_
     for arguments, expected in [
 ```
 
-Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'), (&#91;'ingest', str(data)&#93;, 'query_ids'), (&#91;'search', '--vector', '&#91;1,0,0&#93;'&#93;, 'cli'), (&#91;'rag', '--vector', '&#91;1,0,0&#93;'&#93;, 'CLI source')&#93;`. Within `test_cli_json_workflow`.
+Process each `arguments, expected` from `&#91;         (&#91;"init"&#93;, "initialized"),         (&#91;"ingest", str(data)&#93;, "query_ids"),         (&#91;"search", "--vector", "&#91;1,0,0&#93;"&#93;, "cli"),         (&#91;"rag", "--vector", "&#91;1,0,0&#93;"&#93;, "CLI source"),     &#93;`. Within `test_cli_json_workflow`.
 
 ### Line 104
 
@@ -838,7 +838,7 @@ Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'
         (["init"], "initialized"),
 ```
 
-Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'), (&#91;'ingest', str(data)&#93;, 'query_ids'), (&#91;'search', '--vector', '&#91;1,0,0&#93;'&#93;, 'cli'), (&#91;'rag', '--vector', '&#91;1,0,0&#93;'&#93;, 'CLI source')&#93;`. Within `test_cli_json_workflow`.
+Process each `arguments, expected` from `&#91;         (&#91;"init"&#93;, "initialized"),         (&#91;"ingest", str(data)&#93;, "query_ids"),         (&#91;"search", "--vector", "&#91;1,0,0&#93;"&#93;, "cli"),         (&#91;"rag", "--vector", "&#91;1,0,0&#93;"&#93;, "CLI source"),     &#93;`. Within `test_cli_json_workflow`.
 
 ### Line 105
 
@@ -846,7 +846,7 @@ Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'
         (["ingest", str(data)], "query_ids"),
 ```
 
-Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'), (&#91;'ingest', str(data)&#93;, 'query_ids'), (&#91;'search', '--vector', '&#91;1,0,0&#93;'&#93;, 'cli'), (&#91;'rag', '--vector', '&#91;1,0,0&#93;'&#93;, 'CLI source')&#93;`. Within `test_cli_json_workflow`.
+Process each `arguments, expected` from `&#91;         (&#91;"init"&#93;, "initialized"),         (&#91;"ingest", str(data)&#93;, "query_ids"),         (&#91;"search", "--vector", "&#91;1,0,0&#93;"&#93;, "cli"),         (&#91;"rag", "--vector", "&#91;1,0,0&#93;"&#93;, "CLI source"),     &#93;`. Within `test_cli_json_workflow`.
 
 ### Line 106
 
@@ -854,7 +854,7 @@ Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'
         (["search", "--vector", "[1,0,0]"], "cli"),
 ```
 
-Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'), (&#91;'ingest', str(data)&#93;, 'query_ids'), (&#91;'search', '--vector', '&#91;1,0,0&#93;'&#93;, 'cli'), (&#91;'rag', '--vector', '&#91;1,0,0&#93;'&#93;, 'CLI source')&#93;`. Within `test_cli_json_workflow`.
+Process each `arguments, expected` from `&#91;         (&#91;"init"&#93;, "initialized"),         (&#91;"ingest", str(data)&#93;, "query_ids"),         (&#91;"search", "--vector", "&#91;1,0,0&#93;"&#93;, "cli"),         (&#91;"rag", "--vector", "&#91;1,0,0&#93;"&#93;, "CLI source"),     &#93;`. Within `test_cli_json_workflow`.
 
 ### Line 107
 
@@ -862,7 +862,7 @@ Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'
         (["rag", "--vector", "[1,0,0]"], "CLI source"),
 ```
 
-Process each `(arguments, expected)` from `&#91;(&#91;'init'&#93;, 'initialized'), (&#91;'ingest', str(data)&#93;, 'query_ids'), (&#91;'search', '--vector', '&#91;1,0,0&#93;'&#93;, 'cli'), (&#91;'rag', '--vector', '&#91;1,0,0&#93;'&#93;, 'CLI source')&#93;`. Within `test_cli_json_workflow`.
+Process each `arguments, expected` from `&#91;         (&#91;"init"&#93;, "initialized"),         (&#91;"ingest", str(data)&#93;, "query_ids"),         (&#91;"search", "--vector", "&#91;1,0,0&#93;"&#93;, "cli"),         (&#91;"rag", "--vector", "&#91;1,0,0&#93;"&#93;, "CLI source"),     &#93;`. Within `test_cli_json_workflow`.
 
 ### Line 108
 
@@ -878,7 +878,7 @@ Close the multi-line expression for the surrounding statement. Within `test_cli_
         monkeypatch.setattr(sys, "argv", ["fabric", *arguments])
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', *arguments&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(sys, "argv", &#91;"fabric", *arguments&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 110
 
@@ -902,7 +902,7 @@ Require `expected in capsys.readouterr().out`; a false result fails this asserti
     event_file = tmp_path / "features.json"
 ```
 
-Set `event_file` from `tmp_path / 'features.json'`. Within `test_cli_json_workflow`.
+Set `event_file` from `tmp_path / "features.json"`. Within `test_cli_json_workflow`.
 
 ### Line 113
 
@@ -910,7 +910,7 @@ Set `event_file` from `tmp_path / 'features.json'`. Within `test_cli_json_workfl
     event_file.write_text(
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 114
 
@@ -918,7 +918,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
         json.dumps(
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 115
 
@@ -926,7 +926,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
             [
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 116
 
@@ -934,7 +934,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                 {
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 117
 
@@ -942,7 +942,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "tenant_id": client.config.tenant_id,
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 118
 
@@ -950,7 +950,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "entity_id": "e",
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 119
 
@@ -958,7 +958,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "feature_name": "x",
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 120
 
@@ -966,7 +966,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "event_time": "2025-01-01T00:00:00Z",
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 121
 
@@ -974,7 +974,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "available_at": "2025-01-01T00:00:00Z",
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 122
 
@@ -982,7 +982,7 @@ Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tena
                     "value": 7,
 ```
 
-Evaluate `event_file.write_text(json.dumps(&#91;{'tenant_id': client.config.tenant_id, 'entity_id': 'e', 'feature_name': 'x', 'event_time': '2025-01-01T00:00:00Z', 'available_at': '2025-01-01T00:00:00Z', 'value': 7}&#93;))` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `event_file.write_text(         json.dumps(             &#91;                 {                     "tenant_id": client.config.tenant_id,                     "entity_id": "e",                     "feature_name": "x",                     "event_time": "2025-01-01T00:00:00Z",                     "available_at": "2025-01-01T00:00:00Z",                     "value": 7,                 }             &#93;         )     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 123
 
@@ -1022,7 +1022,7 @@ Close the multi-line expression for the surrounding statement. Within `test_cli_
     monkeypatch.setattr(sys, "argv", ["fabric", "features-load", str(event_file)])
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-load', str(event_file)&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(sys, "argv", &#91;"fabric", "features-load", str(event_file)&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 128
 
@@ -1038,7 +1038,7 @@ Evaluate `main()` for its documented operation or side effect. Within `test_cli_
     assert json.loads(capsys.readouterr().out)["rows"] == 1
 ```
 
-Require `json.loads(capsys.readouterr().out)&#91;'rows'&#93; == 1`; a false result fails this assertion. Within `test_cli_json_workflow`.
+Require `json.loads(capsys.readouterr().out)&#91;"rows"&#93; == 1`; a false result fails this assertion. Within `test_cli_json_workflow`.
 
 ### Line 130
 
@@ -1046,7 +1046,7 @@ Require `json.loads(capsys.readouterr().out)&#91;'rows'&#93; == 1`; a false resu
     monkeypatch.setattr(
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 131
 
@@ -1054,7 +1054,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
         sys,
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 132
 
@@ -1062,7 +1062,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
         "argv",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 133
 
@@ -1070,7 +1070,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
         [
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 134
 
@@ -1078,7 +1078,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "fabric",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 135
 
@@ -1086,7 +1086,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "features-as-of",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 136
 
@@ -1094,7 +1094,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "--entity",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 137
 
@@ -1102,7 +1102,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "e",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 138
 
@@ -1110,7 +1110,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "--at",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 139
 
@@ -1118,7 +1118,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "2025-01-02T00:00:00Z",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 140
 
@@ -1126,7 +1126,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "--names",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 141
 
@@ -1134,7 +1134,7 @@ Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--e
             "x",
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'features-as-of', '--entity', 'e', '--at', '2025-01-02T00:00:00Z', '--names', 'x'&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(         sys,         "argv",         &#91;             "fabric",             "features-as-of",             "--entity",             "e",             "--at",             "2025-01-02T00:00:00Z",             "--names",             "x",         &#93;,     )` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 142
 
@@ -1166,7 +1166,7 @@ Evaluate `main()` for its documented operation or side effect. Within `test_cli_
     assert json.loads(capsys.readouterr().out)[0]["value"] == 7
 ```
 
-Require `json.loads(capsys.readouterr().out)&#91;0&#93;&#91;'value'&#93; == 7`; a false result fails this assertion. Within `test_cli_json_workflow`.
+Require `json.loads(capsys.readouterr().out)&#91;0&#93;&#91;"value"&#93; == 7`; a false result fails this assertion. Within `test_cli_json_workflow`.
 
 ### Line 146
 
@@ -1174,7 +1174,7 @@ Require `json.loads(capsys.readouterr().out)&#91;0&#93;&#91;'value'&#93; == 7`; 
     monkeypatch.setattr(sys, "argv", ["fabric", "ingest", str(tmp_path / "absent")])
 ```
 
-Evaluate `monkeypatch.setattr(sys, 'argv', &#91;'fabric', 'ingest', str(tmp_path / 'absent')&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
+Evaluate `monkeypatch.setattr(sys, "argv", &#91;"fabric", "ingest", str(tmp_path / "absent")&#93;)` for its documented operation or side effect. Within `test_cli_json_workflow`.
 
 ### Line 147
 
@@ -1206,4 +1206,4 @@ Require `failure.value.code == 1`; a false result fails this assertion. Within `
     assert "operation failed" in capsys.readouterr().err
 ```
 
-Require `'operation failed' in capsys.readouterr().err`; a false result fails this assertion. Within `test_cli_json_workflow`.
+Require `"operation failed" in capsys.readouterr().err`; a false result fails this assertion. Within `test_cli_json_workflow`.

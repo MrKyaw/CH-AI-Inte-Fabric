@@ -86,7 +86,7 @@ Define `identifier(value: str)` with return type `str`.
     if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]{0,62}", value):
 ```
 
-Select the branch using `not re.fullmatch('&#91;A-Za-z_&#93;&#91;A-Za-z0-9_&#93;{0,62}', value)`. Within `identifier`.
+Select the branch using `not re.fullmatch(r"&#91;A-Za-z_&#93;&#91;A-Za-z0-9_&#93;{0,62}", value)`. Within `identifier`.
 
 ### Line 11
 
@@ -94,7 +94,7 @@ Select the branch using `not re.fullmatch('&#91;A-Za-z_&#93;&#91;A-Za-z0-9_&#93;
         raise ValueError("identifier must contain only letters, digits, and underscores")
 ```
 
-Stop this path with `ValueError('identifier must contain only letters, digits, and underscores')`; preserve the failure rather than reporting success. Within `identifier`.
+Stop this path with `ValueError("identifier must contain only letters, digits, and underscores")`; preserve the failure rather than reporting success. Within `identifier`.
 
 ### Line 12
 
@@ -134,7 +134,7 @@ Define `FabricConfig` with base contract `BaseModel`.
     model_config = ConfigDict(extra="forbid", frozen=True)
 ```
 
-Set `model_config` from `ConfigDict(extra='forbid', frozen=True)`. Within `FabricConfig`.
+Set `model_config` from `ConfigDict(extra="forbid", frozen=True)`. Within `FabricConfig`.
 
 ### Line 17
 
@@ -142,7 +142,7 @@ Set `model_config` from `ConfigDict(extra='forbid', frozen=True)`. Within `Fabri
     host: str = "127.0.0.1"
 ```
 
-Declare `host` as `str` with `'127.0.0.1'`. Within `FabricConfig`.
+Declare `host` as `str` with `"127.0.0.1"`. Within `FabricConfig`.
 
 ### Line 18
 
@@ -158,7 +158,7 @@ Declare `port` as `int` with `Field(default=18123, ge=1, le=65535)`. Within `Fab
     username: str = "default"
 ```
 
-Declare `username` as `str` with `'default'`. Within `FabricConfig`.
+Declare `username` as `str` with `"default"`. Within `FabricConfig`.
 
 ### Line 20
 
@@ -166,7 +166,7 @@ Declare `username` as `str` with `'default'`. Within `FabricConfig`.
     password: SecretStr = SecretStr("")
 ```
 
-Declare `password` as `SecretStr` with `SecretStr('')`. Within `FabricConfig`.
+Declare `password` as `SecretStr` with `SecretStr("")`. Within `FabricConfig`.
 
 ### Line 21
 
@@ -174,7 +174,7 @@ Declare `password` as `SecretStr` with `SecretStr('')`. Within `FabricConfig`.
     database: str = "fabric"
 ```
 
-Declare `database` as `str` with `'fabric'`. Within `FabricConfig`.
+Declare `database` as `str` with `"fabric"`. Within `FabricConfig`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Declare `database` as `str` with `'fabric'`. Within `FabricConfig`.
     tenant_id: str = Field(default="demo", min_length=1, max_length=128)
 ```
 
-Declare `tenant_id` as `str` with `Field(default='demo', min_length=1, max_length=128)`. Within `FabricConfig`.
+Declare `tenant_id` as `str` with `Field(default="demo", min_length=1, max_length=128)`. Within `FabricConfig`.
 
 ### Line 23
 
@@ -222,7 +222,7 @@ Declare `read_retries` as `int` with `Field(default=2, ge=0, le=5)`. Within `Fab
     batch_size: int = Field(default=1000, ge=1, le=100_000)
 ```
 
-Declare `batch_size` as `int` with `Field(default=1000, ge=1, le=100000)`. Within `FabricConfig`.
+Declare `batch_size` as `int` with `Field(default=1000, ge=1, le=100_000)`. Within `FabricConfig`.
 
 ### Line 28
 
@@ -262,7 +262,7 @@ Declare `dimensions` as `int` with `Field(default=384, ge=1, le=4096)`. Within `
     model_version: str = "BAAI/bge-small-en-v1.5@aa8f8b060edb00e03bfdd08813a2949946c8ba55"
 ```
 
-Declare `model_version` as `str` with `'BAAI/bge-small-en-v1.5@aa8f8b060edb00e03bfdd08813a2949946c8ba55'`. Within `FabricConfig`.
+Declare `model_version` as `str` with `"BAAI/bge-small-en-v1.5@aa8f8b060edb00e03bfdd08813a2949946c8ba55"`. Within `FabricConfig`.
 
 ### Line 33
 
@@ -286,7 +286,7 @@ Apply a decorator to register or transform the following definition: `model_vali
     def validate_config(self) -> "FabricConfig":
 ```
 
-Define `validate_config(self)` with return type `'FabricConfig'`.
+Define `validate_config(self)` with return type `"FabricConfig"`.
 
 ### Line 36
 
@@ -302,7 +302,7 @@ Evaluate `identifier(self.database)` for its documented operation or side effect
         if self.host not in {"localhost", "127.0.0.1", "::1", "database"} and not self.secure:
 ```
 
-Select the branch using `self.host not in {'localhost', '127.0.0.1', '::1', 'database'} and (not self.secure)`. Within `validate_config`.
+Select the branch using `self.host not in {"localhost", "127.0.0.1", "::1", "database"} and not self.secure`. Within `validate_config`.
 
 ### Line 38
 
@@ -310,7 +310,7 @@ Select the branch using `self.host not in {'localhost', '127.0.0.1', '::1', 'dat
             raise ValueError("remote connections require verified TLS")
 ```
 
-Stop this path with `ValueError('remote connections require verified TLS')`; preserve the failure rather than reporting success. Within `validate_config`.
+Stop this path with `ValueError("remote connections require verified TLS")`; preserve the failure rather than reporting success. Within `validate_config`.
 
 ### Line 39
 
@@ -342,7 +342,7 @@ Apply a decorator to register or transform the following definition: `classmetho
     def from_env(cls) -> "FabricConfig":
 ```
 
-Define `from_env(cls)` with return type `'FabricConfig'`.
+Define `from_env(cls)` with return type `"FabricConfig"`.
 
 ### Line 43
 
@@ -350,7 +350,7 @@ Define `from_env(cls)` with return type `'FabricConfig'`.
         mapping = {
 ```
 
-Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in cls.model_fields if f'FABRIC_{key.upper()}' in os.environ}`. Within `from_env`.
+Set `mapping` from `{             key: os.environ&#91;f"FABRIC_{key.upper()}"&#93;             for key in cls.model_fields             if f"FABRIC_{key.upper()}" in os.environ         }`. Within `from_env`.
 
 ### Line 44
 
@@ -358,7 +358,7 @@ Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in
             key: os.environ[f"FABRIC_{key.upper()}"]
 ```
 
-Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in cls.model_fields if f'FABRIC_{key.upper()}' in os.environ}`. Within `from_env`.
+Set `mapping` from `{             key: os.environ&#91;f"FABRIC_{key.upper()}"&#93;             for key in cls.model_fields             if f"FABRIC_{key.upper()}" in os.environ         }`. Within `from_env`.
 
 ### Line 45
 
@@ -366,7 +366,7 @@ Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in
             for key in cls.model_fields
 ```
 
-Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in cls.model_fields if f'FABRIC_{key.upper()}' in os.environ}`. Within `from_env`.
+Set `mapping` from `{             key: os.environ&#91;f"FABRIC_{key.upper()}"&#93;             for key in cls.model_fields             if f"FABRIC_{key.upper()}" in os.environ         }`. Within `from_env`.
 
 ### Line 46
 
@@ -374,7 +374,7 @@ Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in
             if f"FABRIC_{key.upper()}" in os.environ
 ```
 
-Set `mapping` from `{key: os.environ&#91;f'FABRIC_{key.upper()}'&#93; for key in cls.model_fields if f'FABRIC_{key.upper()}' in os.environ}`. Within `from_env`.
+Set `mapping` from `{             key: os.environ&#91;f"FABRIC_{key.upper()}"&#93;             for key in cls.model_fields             if f"FABRIC_{key.upper()}" in os.environ         }`. Within `from_env`.
 
 ### Line 47
 

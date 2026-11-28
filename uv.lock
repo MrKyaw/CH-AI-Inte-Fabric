@@ -7,7 +7,6 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "clickhouse-connect" },
-    { name = "numpy" },
     { name = "opentelemetry-api" },
     { name = "pydantic" },
 ]
@@ -23,6 +22,7 @@ api = [
     { name = "uvicorn" },
 ]
 data = [
+    { name = "numpy" },
     { name = "pandas" },
     { name = "pyarrow" },
 ]
@@ -60,7 +60,7 @@ requires-dist = [
     { name = "huggingface-hub", marker = "extra == 'embeddings'", specifier = ">=1,<2" },
     { name = "langchain-core", marker = "extra == 'adapters'", specifier = ">=1,<2" },
     { name = "llama-index-core", marker = "extra == 'adapters'", specifier = ">=0.14,<0.15" },
-    { name = "numpy", specifier = ">=2,<3" },
+    { name = "numpy", marker = "extra == 'data'", specifier = ">=2,<3" },
     { name = "opentelemetry-api", specifier = ">=1.30,<2" },
     { name = "opentelemetry-exporter-otlp-proto-http", marker = "extra == 'telemetry'", specifier = ">=1.30,<2" },
     { name = "opentelemetry-sdk", marker = "extra == 'telemetry'", specifier = ">=1.30,<2" },

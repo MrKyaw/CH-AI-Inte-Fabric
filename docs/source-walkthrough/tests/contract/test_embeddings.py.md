@@ -118,7 +118,7 @@ Define `test_offline_missing_model_is_actionable(tmp_path: Path)` with return ty
     with pytest.raises(FabricError, match="download it once"):
 ```
 
-Enter resource context `pytest.raises(FabricError, match='download it once')` and run its cleanup on exit. Within `test_offline_missing_model_is_actionable`.
+Enter resource context `pytest.raises(FabricError, match="download it once")` and run its cleanup on exit. Within `test_offline_missing_model_is_actionable`.
 
 ### Line 15
 
@@ -174,7 +174,7 @@ Require `embedder.embed(&#91;&#93;) == &#91;&#93;`; a false result fails this as
     with pytest.raises(ValueError, match="characters"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='characters')` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Enter resource context `pytest.raises(ValueError, match="characters")` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 22
 
@@ -182,7 +182,7 @@ Enter resource context `pytest.raises(ValueError, match='characters')` and run i
         embedder.embed([" " * 10])
 ```
 
-Evaluate `embedder.embed(&#91;' ' * 10&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Evaluate `embedder.embed(&#91;" " * 10&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 23
 
@@ -190,7 +190,7 @@ Evaluate `embedder.embed(&#91;' ' * 10&#93;)` for its documented operation or si
     with pytest.raises(ValueError, match="characters"):
 ```
 
-Enter resource context `pytest.raises(ValueError, match='characters')` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Enter resource context `pytest.raises(ValueError, match="characters")` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 24
 
@@ -198,7 +198,7 @@ Enter resource context `pytest.raises(ValueError, match='characters')` and run i
         embedder.embed(["x" * 100_001])
 ```
 
-Evaluate `embedder.embed(&#91;'x' * 100001&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Evaluate `embedder.embed(&#91;"x" * 100_001&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 25
 
@@ -222,7 +222,7 @@ Define `failed(*args: Any, **kwargs: Any)` with return type `Any`.
         raise RuntimeError("private inference details")
 ```
 
-Stop this path with `RuntimeError('private inference details')`; preserve the failure rather than reporting success. Within `failed`.
+Stop this path with `RuntimeError("private inference details")`; preserve the failure rather than reporting success. Within `failed`.
 
 ### Line 28
 
@@ -246,7 +246,7 @@ Set `embedder._model` from `SimpleNamespace(embed=failed)`. Within `test_invalid
     with pytest.raises(FabricError, match="computation failed") as error:
 ```
 
-Enter resource context `pytest.raises(FabricError, match='computation failed')` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Enter resource context `pytest.raises(FabricError, match="computation failed")` and run its cleanup on exit. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 31
 
@@ -254,7 +254,7 @@ Enter resource context `pytest.raises(FabricError, match='computation failed')` 
         embedder.embed(["valid input"])
 ```
 
-Evaluate `embedder.embed(&#91;'valid input'&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Evaluate `embedder.embed(&#91;"valid input"&#93;)` for its documented operation or side effect. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
 
 ### Line 32
 
@@ -262,4 +262,4 @@ Evaluate `embedder.embed(&#91;'valid input'&#93;)` for its documented operation 
     assert "private" not in str(error.value)
 ```
 
-Require `'private' not in str(error.value)`; a false result fails this assertion. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
+Require `"private" not in str(error.value)`; a false result fails this assertion. Within `test_invalid_inputs_and_computation_failure_are_bounded`.
