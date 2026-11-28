@@ -26,7 +26,7 @@ Host: macOS on ARM64, Python 3.12.13, Docker 28.3.2. Docker's VM had 4 GiB memor
 | Build and clean installation | Final `uv build` passed; a fresh core-only wheel installation queried the real database successfully without NumPy or AI frameworks, including default `max_query_threads == 2` |
 | Locked runtime dependency audit | 110 dependencies audited, **0 known reported vulnerabilities** in the final scan; raw [audit report](../benchmarks/results/dependency-audit.json) |
 | Source documentation | Walkthrough generation/check and local Markdown destination validation passed; regenerate after executable/configuration changes |
-| GitHub Actions | Initial run passed 60 tests but rejected patch-dependent generated pages; corrected follow-up verification pending; see [verify workflow runs](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/workflows/ci.yml). A local pass is not a CI pass |
+| GitHub Actions | [Linux verification passed](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/runs/46110640088) for runtime revision `74c3e8f`: all 63 tests, documentation, dependency audit, builds, core-only database access, API container, and actual n8n workflow; [raw CI record](../benchmarks/results/ci.json) |
 
 The full-suite command used the already synchronized Python environment. Reproduction through uv is `FABRIC_INTEGRATION=1 uv run pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85 -q`, after starting the real database/Kafka and satisfying model-download prerequisites. See [testing](testing.md) for setup and focused commands.
 
@@ -66,4 +66,4 @@ The query plan names `vector_idx` as a skip index but retains all five candidate
 
 Optional Ollama generation was contract-tested but not exercised with a real downloaded language model. Verified remote TLS behavior was not tested against an external live endpoint; local configuration/transport checks do not substitute for that test. The 100,000/1,000,000-row scales were not benchmarked. No production deployment, independent security review, cloud integration, compliance assessment, package release, or universal correctness guarantee is asserted.
 
-The implementation was pushed to `main` as commit `9670223`. The subsequent portability, optional-dependency, and advertised-address corrections retain their independent regression evidence; their GitHub Actions verdict is recorded separately from the local pass.
+The implementation and corrections were pushed to `main` as commits `9670223` and `74c3e8f`. Linux CI used Python 3.12.3 and passed the complete verification workflow for `74c3e8f`; the local full-suite result above used Python 3.12.13. The repository preserves the earlier failures and the successful follow-up rather than treating local and CI evidence as interchangeable. See [current branch workflow runs](https://github.com/MrKyaw/CH-AI-Inte-Fabric/actions/workflows/ci.yml) for later documentation-only revisions.
