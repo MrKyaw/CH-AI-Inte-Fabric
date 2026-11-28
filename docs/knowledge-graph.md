@@ -1,11 +1,11 @@
 # Repository knowledge graph
 
 Graphify maps authored source, tests, examples, infrastructure, and canonical documentation.
-The committed [graph data](../graphify-out/graph.json), [report](../graphify-out/GRAPH_REPORT.md),
-and [interactive HTML](../graphify-out/graph.html) are navigation indexes. Confirm conclusions
+The local `graphify-out/graph.json`, `graphify-out/GRAPH_REPORT.md`, and
+`graphify-out/graph.html` are navigation indexes. The entire `graphify-out/` directory is
+ignored by Git and is not published to GitHub. Existing local files are retained. Confirm conclusions
 against their cited source; extracted or inferred relationships never grant authority.
-Download/open the HTML locally, or serve the repository on loopback. GitHub displays its source
-rather than hosting it as an interactive application. The visualization loads its pinned,
+Open the HTML locally, or serve the repository on loopback. The visualization loads its pinned,
 integrity-checked vis-network JavaScript asset from unpkg; that asset requires network access.
 
 ## Isolated setup
@@ -20,6 +20,11 @@ setup does not overwrite that skill, global configuration, or Git hooks. The off
 is `graphifyy` (double y); its CLI is named `graphify`.
 
 ## Manual navigation and refresh
+
+A fresh clone has no graph artifacts or semantic snapshot. Ask the assistant to read the
+canonical documents completely and create `graphify-out/semantic.json` with extracted nodes,
+edges, coverage, and source hashes, then run `build`. Setup alone installs the tool; it does
+not create the semantic snapshot. Until a local graph exists, navigate source directly.
 
 ```sh
 uv run python tools/knowledge_graph.py check
@@ -51,8 +56,8 @@ and recursive indexes. The source-walkthrough generator separately excludes `gra
 
 The default undirected Graphify navigation graph groups communities and records confidence
 labels. Raw extractor references can remain unresolved, and multiple relationships on one
-node pair can collapse during normalization. The [raw extraction](../graphify-out/extraction.json)
-and [diagnostic counts](../graphify-out/diagnostics.json) retain that evidence. The normalized
+node pair can collapse during normalization. Local `graphify-out/extraction.json`
+and `graphify-out/diagnostics.json` retain that evidence. The normalized
 graph is checked for missing endpoints; it is not a complete runtime call graph or proof
 of behavior. Corpus files such as `pyproject.toml` may yield no modeled symbols.
 
@@ -65,6 +70,7 @@ uv run python tools/documentation.py check
 uv run pytest tests/unit/test_knowledge_graph.py
 ```
 
-The graph checker requires only Python's standard library, so CI can validate committed
-sources/artifacts without installing Graphify or invoking an external model. Graph updates
-remain an explicit, reviewable action. Runtime SDK/API behavior is unchanged by this setup.
+The graph checker requires only Python's standard library. Run freshness and artifact
+checks locally; CI has no local graph artifacts and instead exercises the checker's isolated
+fixtures in the normal test suite. Graph updates remain an explicit local action. Runtime
+SDK/API behavior is unchanged by this setup.

@@ -9,8 +9,8 @@ The automated explanation names syntax, scope, and values. Read it alongside the
 Regenerate with `python tools/documentation.py generate`; verify with `python tools/documentation.py check`.
 
 - [`.dockerignore`](.dockerignore.md) — 11 lines.
-- [`.github/workflows/ci.yml`](.github/workflows/ci.yml.md) — 44 lines.
-- [`.gitignore`](.gitignore.md) — 25 lines.
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml.md) — 43 lines.
+- [`.gitignore`](.gitignore.md) — 17 lines.
 - [`.graphifyignore`](.graphifyignore.md) — 13 lines.
 - [`.python-version`](.python-version.md) — 1 lines.
 - [`CODEOWNERS`](CODEOWNERS.md) — 3 lines.

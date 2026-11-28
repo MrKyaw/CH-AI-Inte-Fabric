@@ -23,7 +23,6 @@ jobs:
       - run: docker compose -f infra/compose.yaml --profile streaming up -d --wait
       - run: uv run pytest --cov=ai_fabric --cov-report=term-missing --cov-report=xml --cov-fail-under=85
       - run: uv run python tools/documentation.py check
-      - run: uv run python tools/knowledge_graph.py check
       - run: uv export --locked --all-extras --no-dev --format requirements-txt --no-hashes --no-emit-project --output-file /tmp/fabric-requirements.txt
       - run: uv run pip-audit --disable-pip --no-deps -r /tmp/fabric-requirements.txt
       - run: uv build

@@ -8,13 +8,13 @@
     },
     {
       "source": ".github/workflows/ci.yml",
-      "sha256": "f66390c58b5b8faa78849968bdcd25410c8818445e4d9700bc8da35cba7d49f3",
-      "lines": 44
+      "sha256": "24d100b3d9c2b584bacbde975a1db9aa02e9f757cf4d6ca832617ecda56db64b",
+      "lines": 43
     },
     {
       "source": ".gitignore",
-      "sha256": "983b9e0ca8200edb806ea29051fc108f3400787bc6fbbf6a5a86e2544a0605d1",
-      "lines": 25
+      "sha256": "152c0ef6dfe3face934ebd65fa8496e16ec42b9dd3e5124cb6d617751d82d132",
+      "lines": 17
     },
     {
       "source": ".graphifyignore",
