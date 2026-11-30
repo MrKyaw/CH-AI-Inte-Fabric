@@ -41,3 +41,28 @@ def test_unlocated_signature_and_missing_expression() -> None:
     assert isinstance(function, ast.FunctionDef)
     assert tool.expression(function.args) == "value: int=2"
     assert tool.expression(None) == "no value"
+
+
+def test_local_generation_and_stale_output_detection(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    tool = generator()
+    source = tmp_path / "sample.py"
+    source.write_text("value = 1\n")
+    (tmp_path / "README.md").write_text("[Source](sample.py)\n")
+    output = tmp_path / "docs" / "source-walkthrough"
+    monkeypatch.setattr(tool, "ROOT", tmp_path)
+    monkeypatch.setattr(tool, "OUTPUT", output)
+    monkeypatch.setattr(tool.sys, "argv", ["documentation.py", "check"])
+    assert tool.main() == 1
+    assert "stale or missing" in capsys.readouterr().err
+
+    monkeypatch.setattr(tool.sys, "argv", ["documentation.py", "generate"])
+    assert tool.main() == 0
+    assert (output / "index.md").is_file()
+    monkeypatch.setattr(tool.sys, "argv", ["documentation.py", "check"])
+    assert tool.main() == 0
+
+    source.write_text("value = 2\n")
+    assert tool.main() == 1
+    assert "stale or missing" in capsys.readouterr().err

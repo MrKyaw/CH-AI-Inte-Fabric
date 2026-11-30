@@ -2,7 +2,7 @@
 
 Local verification completed for the initial prototype during the 2026-11-27–28 America/Toronto session. The full acceptance suite passed with no skipped tests. Results below describe this local environment and the declared synthetic scenarios; they are not a universal correctness guarantee or production-readiness claim.
 
-Source identities are recorded in the [blueprint inventory](blueprint-inventory.md) and generated [source manifest](source-walkthrough/manifest.json). Dependency versions are locked in `uv.lock`; service images are pinned by digest in `infra/compose.yaml`.
+Source identities are recorded in the [blueprint inventory](blueprint-inventory.md) and [locally generated source manifest](testing.md#local-source-walkthrough). Dependency versions are locked in `uv.lock`; service images are pinned by digest in `infra/compose.yaml`.
 
 ## Environment and executed checks
 

@@ -19,6 +19,7 @@ uv run ruff check .
 uv run mypy
 uv run pytest
 uv run pytest tests/unit/test_core.py
+uv run python tools/documentation.py generate
 uv run python tools/documentation.py check
 uv build
 ```
@@ -40,12 +41,16 @@ FABRIC_INTEGRATION=1 uv run pytest --cov=ai_fabric --cov-report=term-missing --c
 
 This run can download the embedding model and needs the real Kafka broker at loopback port 19092. For focused iteration, `FABRIC_INTEGRATION=1 uv run pytest tests/integration/test_core.py` exercises database behavior; `FABRIC_INTEGRATION=1 uv run pytest tests/integration/test_services.py` exercises broker/model scenarios. Keep their outcomes distinct from the default run's skipped prerequisites.
 
-Regenerate source documentation after every code/configuration edit:
+## Local source walkthrough
+
+Generated pages under `docs/source-walkthrough/` and their `manifest.json` stay local and are ignored by Git. They are absent from fresh clones. Generate them after every code/configuration edit and before checking documentation:
 
 ```sh
 uv run python tools/documentation.py generate
 uv run python tools/documentation.py check
 ```
+
+Open `docs/source-walkthrough/index.md` locally after generation. CI generates the same output before checking it; these pages are not committed or uploaded. Source excerpts retain required technical identifiers, including upstream dependency names.
 
 The generator preserves authored expression spelling instead of relying on patch-specific AST f-string printing; regressions cover this boundary. It is checked under Python 3.12.3 and 3.12.13. The generator explains each authored line, binds it to its source SHA-256 and line count, detects missing/stale/orphaned walkthroughs, and checks local Markdown destinations. External links require network review. Generated explanatory prose describes syntax/context and complements the design guides; it does not prove the code is correct.
 

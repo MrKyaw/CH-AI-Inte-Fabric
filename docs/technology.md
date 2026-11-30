@@ -6,8 +6,8 @@ Exact resolved Python versions are recorded in `uv.lock`; container selections a
 |---|---|---|
 | Python and uv | Typed application code, isolated environments, reproducible installation/build | One committed lockfile; `uv sync --locked` rejects stale resolution |
 | Pydantic | Validate configuration and public records | Reject unknown fields; validate bounds, timestamps, tenant/model identity, and finite vectors |
-| ClickHouse | Analytical storage, cosine ranking, feature history | Real database, not an in-memory substitute; parameterized values and validated identifiers |
-| `clickhouse-connect` | HTTP transport, conversion and authentication | Composed through documented public APIs; upstream network/session behavior is retained |
+| Analytical database | Analytical storage, cosine ranking, feature history | Real database, not an in-memory substitute; parameterized values and validated identifiers |
+| Upstream HTTP driver | HTTP transport, conversion and authentication | Composed through documented public APIs; upstream network/session behavior is retained |
 | asyncio and threads | Async-facing I/O around blocking transport where used | Bound admission and worker count; thread cancellation does not terminate server work |
 | NumPy | Optional `data` extra for numeric input and deterministic numerical checks | Core-only installation/querying works without NumPy or AI frameworks; no GPU required |
 | Pandas and Arrow | Optional tabular ingestion | Database schema remains explicit; unsupported object/nested values fail visibly |
@@ -25,7 +25,7 @@ Exact resolved Python versions are recorded in `uv.lock`; container selections a
 
 ## Database transport
 
-The SDK reuses upstream parameter binding, connection handling, TLS verification, and native tabular conversion instead of inventing a transport. Driver query APIs accept typed parameters; identifier validation is still necessary because names are not ordinary bound values. See the official [driver API](https://clickhouse.com/docs/integrations/language-clients/python/driver-api) and [additional options](https://clickhouse.com/docs/integrations/language-clients/python/additional-options).
+The SDK reuses upstream parameter binding, connection handling, TLS verification, and native tabular conversion instead of inventing a transport. Driver query APIs accept typed parameters; identifier validation is still necessary because names are not ordinary bound values. See the [transport decision](adr/0001-transport.md); the dependency and deployment configuration identify the exact upstream components.
 
 Clients must not silently share stateful sessions across independent concurrent operations. Contract tests check the exact installed driver. Application-level deadlines and bounded retries supplement, rather than replace, server/driver timeouts.
 

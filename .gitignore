@@ -15,3 +15,6 @@ dist/
 
 # Keep generated Graphify indexes and caches local.
 graphify-out/
+
+# Keep generated source explanations local.
+docs/source-walkthrough/

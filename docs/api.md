@@ -1,6 +1,6 @@
 # API, configuration, and data contracts
 
-The executable definitions in `src/ai_fabric` and the installed OpenAPI schema are authoritative. The [source walkthrough](source-walkthrough/index.md) explains each line. This is a prototype API: consumers should pin the distribution version and review changes before upgrading.
+The executable definitions in `src/ai_fabric` and the installed OpenAPI schema are authoritative. The [locally generated source walkthrough](testing.md#local-source-walkthrough) explains each line. This is a prototype API: consumers should pin the distribution version and review changes before upgrading.
 
 ## Configuration
 

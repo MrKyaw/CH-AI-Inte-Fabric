@@ -4,7 +4,7 @@
 
 A typed Python SDK, CLI, and HTTP API for analytical ingestion, vector retrieval, cited retrieval-augmented answers, and historical feature access. The project composes an existing database driver; it does not introduce a database engine or wire protocol.
 
-The user-facing product and package names are vendor-neutral. The underlying ClickHouse database and `clickhouse-connect` driver remain real, documented dependencies. This independent project has no vendor affiliation.
+The product and package names are vendor-neutral. The analytical database and upstream HTTP driver are real dependencies declared in the dependency and deployment configuration. This independent project has no vendor affiliation.
 
 **Documentation:** [User guide](docs/user-guide.md) · [Repository knowledge graph](docs/knowledge-graph.md)
 
@@ -124,7 +124,7 @@ Continue with the [user walkthrough](docs/user-guide.md). The [verification repo
 | Understand technology choices and integration boundaries | [Technology and integrations](docs/technology.md) |
 | Use configuration, SDK, CLI, and API | [API and contracts](docs/api.md) |
 | Explore source and documentation relationships | [Repository knowledge graph](docs/knowledge-graph.md) |
-| Understand each source line | [Generated source walkthrough](docs/source-walkthrough/index.md) |
+| Understand each source line | [Local source walkthrough instructions](docs/testing.md#local-source-walkthrough) |
 | Trace the complete blueprint | [Source inventory](docs/blueprint-inventory.md) and [requirements matrix](docs/requirements.md) |
 | Run checks and interpret evidence | [Testing](docs/testing.md), [benchmarks](docs/benchmarks.md), [verification](docs/verification.md) |
 | Operate and diagnose the local prototype | [Operations](docs/operations.md) |
@@ -138,6 +138,7 @@ uv run ruff format --check .
 uv run ruff check .
 uv run mypy
 uv run pytest
+uv run python tools/documentation.py generate
 uv run python tools/documentation.py check
 uv build
 ```
